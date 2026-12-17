@@ -1,0 +1,953 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Informatika Semester 2 Kelas 8 - Yelfiyani, S.Pd., Gr</title>
+    <meta name="description" content="Buku Informatika Semester 2 Kelas 8 oleh Yelfiyani, S.Pd., Gr dari SMP IT ABI CENTER. Membahas Jejak Digital, Media Sosial, Cyberbullying, Sistem Komputer, Jaringan, dan Internet Aman.">
+    <style>
+        :root {
+            --primary: #1a365d;
+            --secondary: #2b6cb0;
+            --accent: #ed8936;
+            --light: #ebf8ff;
+            --dark: #1a202c;
+            --gray: #718096;
+            --success: #38a169;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            line-height: 1.6;
+            color: var(--dark);
+            background: #f7fafc;
+        }
+
+        /* Navigation */
+        nav {
+            background: var(--primary);
+            padding: 1rem 0;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        nav .container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+
+        nav .logo {
+            color: white;
+            font-size: 1.3rem;
+            font-weight: bold;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: 1.5rem;
+            flex-wrap: wrap;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            transition: color 0.3s;
+            font-size: 0.95rem;
+        }
+
+        nav a:hover {
+            color: var(--accent);
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 2rem;
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(135deg, var(--primary) 0%, var(--secondary) 100%);
+            color: white;
+            padding: 4rem 0;
+            text-align: center;
+        }
+
+        .hero-content {
+            display: grid;
+            grid-template-columns: 1fr 2fr;
+            gap: 3rem;
+            align-items: center;
+            text-align: left;
+        }
+
+        .hero-cover {
+            position: relative;
+        }
+
+        .hero-cover img {
+            width: 100%;
+            max-width: 320px;
+            border-radius: 12px;
+            box-shadow: 0 20px 50px rgba(0,0,0,0.3);
+            transition: transform 0.3s;
+        }
+
+        .hero-cover img:hover {
+            transform: translateY(-10px);
+        }
+
+        .hero h1 {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+            line-height: 1.2;
+        }
+
+        .hero .subtitle {
+            font-size: 1.2rem;
+            opacity: 0.95;
+            margin-bottom: 1.5rem;
+        }
+
+        .hero .author-info {
+            font-size: 1rem;
+            opacity: 0.9;
+            margin-bottom: 2rem;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 0.9rem 2rem;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: all 0.3s;
+            margin: 0.3rem;
+            border: none;
+            cursor: pointer;
+            font-size: 1rem;
+        }
+
+        .btn-primary {
+            background: var(--accent);
+            color: white;
+        }
+
+        .btn-primary:hover {
+            background: #dd7825;
+            transform: translateY(-2px);
+            box-shadow: 0 10px 20px rgba(237, 137, 54, 0.3);
+        }
+
+        .btn-secondary {
+            background: transparent;
+            color: white;
+            border: 2px solid white;
+        }
+
+        .btn-secondary:hover {
+            background: white;
+            color: var(--primary);
+        }
+
+        .btn-success {
+            background: var(--success);
+            color: white;
+        }
+
+        .btn-success:hover {
+            background: #2f855a;
+            transform: translateY(-2px);
+        }
+
+        /* Sections */
+        section {
+            padding: 4rem 0;
+        }
+
+        section h2 {
+            font-size: 2rem;
+            color: var(--primary);
+            margin-bottom: 2rem;
+            text-align: center;
+            position: relative;
+        }
+
+        section h2::after {
+            content: '';
+            display: block;
+            width: 80px;
+            height: 4px;
+            background: var(--accent);
+            margin: 0.8rem auto 0;
+            border-radius: 2px;
+        }
+
+        /* About Section */
+        .about {
+            background: white;
+        }
+
+        .about-content {
+            max-width: 900px;
+            margin: 0 auto;
+            text-align: center;
+        }
+
+        .about-content p {
+            font-size: 1.05rem;
+            margin-bottom: 1rem;
+            color: var(--dark);
+        }
+
+        .features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+
+        .feature-card {
+            background: var(--light);
+            padding: 2rem;
+            border-radius: 12px;
+            text-align: center;
+            transition: transform 0.3s;
+            border-top: 4px solid var(--accent);
+        }
+
+        .feature-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .feature-icon {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .feature-card h3 {
+            color: var(--primary);
+            margin-bottom: 0.8rem;
+        }
+
+        /* Book Details Table */
+        .details {
+            background: #f7fafc;
+        }
+
+        .details-table {
+            max-width: 700px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+        }
+
+        .details-table table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        .details-table th,
+        .details-table td {
+            padding: 1rem 1.5rem;
+            text-align: left;
+            border-bottom: 1px solid #e2e8f0;
+        }
+
+        .details-table th {
+            background: var(--primary);
+            color: white;
+            width: 35%;
+            font-weight: 600;
+        }
+
+        .details-table tr:last-child th,
+        .details-table tr:last-child td {
+            border-bottom: none;
+        }
+
+        /* Author Section */
+        .author {
+            background: white;
+        }
+
+        .author-content {
+            display: grid;
+            grid-template-columns: 1fr 2fr;
+            gap: 3rem;
+            align-items: center;
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        .author-photo {
+            text-align: center;
+        }
+
+        .author-photo img {
+            width: 250px;
+            height: 250px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 5px solid var(--accent);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+        }
+
+        .author-info h3 {
+            color: var(--primary);
+            font-size: 1.8rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .author-info .title {
+            color: var(--accent);
+            font-weight: 600;
+            margin-bottom: 1rem;
+        }
+
+        .author-info p {
+            margin-bottom: 1rem;
+            color: var(--gray);
+        }
+
+        .author-contact {
+            margin-top: 1rem;
+        }
+
+        .author-contact a {
+            color: var(--secondary);
+            text-decoration: none;
+            margin-right: 1rem;
+        }
+
+        /* Table of Contents */
+        .toc {
+            background: var(--light);
+        }
+
+        .toc-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 1rem;
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        .toc-item {
+            background: white;
+            padding: 1.2rem 1.5rem;
+            border-radius: 10px;
+            border-left: 4px solid var(--secondary);
+            transition: all 0.3s;
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+        }
+
+        .toc-item:hover {
+            transform: translateX(5px);
+            border-left-color: var(--accent);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+
+        .toc-item.uts {
+            border-left-color: var(--accent);
+            background: linear-gradient(135deg, #fff5eb 0%, white 100%);
+        }
+
+        .toc-item.uas {
+            border-left-color: var(--success);
+            background: linear-gradient(135deg, #f0fff4 0%, white 100%);
+        }
+
+        .toc-number {
+            background: var(--secondary);
+            color: white;
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            flex-shrink: 0;
+        }
+
+        .toc-item.uts .toc-number {
+            background: var(--accent);
+        }
+
+        .toc-item.uas .toc-number {
+            background: var(--success);
+        }
+
+        .toc-text {
+            flex: 1;
+        }
+
+        .toc-text a {
+            color: var(--primary);
+            text-decoration: none;
+            font-weight: 600;
+            display: block;
+        }
+
+        .toc-text a:hover {
+            color: var(--accent);
+        }
+
+        .toc-text .topic {
+            font-size: 0.9rem;
+            color: var(--gray);
+            margin-top: 0.2rem;
+        }
+
+        .toc-badge {
+            font-size: 0.7rem;
+            padding: 0.2rem 0.6rem;
+            border-radius: 20px;
+            font-weight: bold;
+            text-transform: uppercase;
+        }
+
+        .badge-uts {
+            background: var(--accent);
+            color: white;
+        }
+
+        .badge-uas {
+            background: var(--success);
+            color: white;
+        }
+
+        /* Preview Section */
+        .preview {
+            background: white;
+        }
+
+        .preview-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+        }
+
+        .preview-card {
+            background: var(--light);
+            padding: 2rem;
+            border-radius: 12px;
+            text-align: center;
+            border-bottom: 4px solid var(--secondary);
+        }
+
+        .preview-icon {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+        }
+
+        .preview-card h3 {
+            color: var(--primary);
+            margin-bottom: 0.8rem;
+        }
+
+        /* Testimonials */
+        .testimonials {
+            background: var(--light);
+        }
+
+        .testi-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+
+        .testi-card {
+            background: white;
+            padding: 2rem;
+            border-radius: 12px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+            position: relative;
+        }
+
+        .testi-card::before {
+            content: '"';
+            font-size: 4rem;
+            color: var(--accent);
+            position: absolute;
+            top: -10px;
+            left: 20px;
+            opacity: 0.3;
+            font-family: Georgia, serif;
+        }
+
+        .testi-card p {
+            font-style: italic;
+            margin-bottom: 1rem;
+            color: var(--dark);
+        }
+
+        .testi-author {
+            font-weight: 600;
+            color: var(--primary);
+        }
+
+        .testi-role {
+            font-size: 0.9rem;
+            color: var(--gray);
+        }
+
+        /* CTA Section */
+        .cta {
+            background: linear-gradient(135deg, var(--primary) 0%, var(--secondary) 100%);
+            color: white;
+            text-align: center;
+        }
+
+        .cta h2 {
+            color: white;
+        }
+
+        .cta h2::after {
+            background: var(--accent);
+        }
+
+        .cta p {
+            font-size: 1.1rem;
+            margin-bottom: 2rem;
+            max-width: 700px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .cta-buttons {
+            display: flex;
+            gap: 1rem;
+            justify-content: center;
+            flex-wrap: wrap;
+            margin-bottom: 1.5rem;
+        }
+
+        .cta-note {
+            font-size: 0.95rem;
+            opacity: 0.9;
+        }
+
+        /* Reader Response Button */
+        .response-section {
+            background: #f7fafc;
+            text-align: center;
+            padding: 3rem 0;
+        }
+
+        .response-section p {
+            margin-bottom: 1rem;
+            color: var(--gray);
+        }
+
+        /* Footer */
+        footer {
+            background: var(--dark);
+            color: white;
+            padding: 2rem 0;
+            text-align: center;
+        }
+
+        footer p {
+            margin-bottom: 0.5rem;
+            opacity: 0.9;
+        }
+
+        footer a {
+            color: var(--accent);
+            text-decoration: none;
+        }
+
+        footer a:hover {
+            text-decoration: underline;
+        }
+
+        .footer-quote {
+            font-style: italic;
+            margin-top: 1rem;
+            opacity: 0.8;
+            font-size: 0.95rem;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .hero-content,
+            .author-content {
+                grid-template-columns: 1fr;
+                text-align: center;
+            }
+
+            .hero h1 {
+                font-size: 1.8rem;
+            }
+
+            nav ul {
+                justify-content: center;
+                margin-top: 1rem;
+            }
+
+            .hero-cover img {
+                max-width: 250px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav>
+        <div class="container">
+            <div class="logo">📘 Informatika Kls 8</div>
+            <ul>
+                <li><a href="#about">Tentang Buku</a></li>
+                <li><a href="#author">Penulis</a></li>
+                <li><a href="#toc">Daftar Isi</a></li>
+                <li><a href="#testi">Testimoni</a></li>
+                <li><a href="#response">Respon Pembaca</a></li>
+                <li><a href="#cta">Pesan Sekarang</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-cover">
+                    <img src="cover-buku.png" alt="Cover Buku Informatika Semester 2 Kelas 8" id="bookCover">
+                </div>
+                <div>
+                    <h1>Informatika Semester 2 Kelas 8</h1>
+                    <p class="subtitle">Jejak Digital, Media Sosial, Sistem Komputer, Jaringan, dan Internet Aman — Panduan Lengkap Kurikulum Merdeka untuk Generasi Digital yang Cerdas dan Bertanggung Jawab.</p>
+                    <p class="author-info">Oleh: <strong>Yelfiyani, S.Pd., Gr</strong><br>SMP IT ABI CENTER</p>
+                    <a href="#cta" class="btn btn-primary">📖 Pesan Buku Sekarang</a>
+                    <a href="#toc" class="btn btn-secondary">Baca Daftar Isi</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2>Tentang Buku</h2>
+            <div class="about-content">
+                <h3 style="color: var(--primary); margin-bottom: 1rem;">Mengapa Buku Ini Penting?</h3>
+                <p>Buku ini hadir sebagai pendamping belajar siswa kelas 8 SMP/MTs dalam mata pelajaran Informatika Semester 2, sesuai dengan kurikulum terbaru. Disusun secara sistematis, buku ini memandu siswa memahami dunia digital — mulai dari jejak digital, etika bermedia sosial, hingga keamanan berinternet.</p>
+                <p>Ditulis oleh <strong>Yelfiyani, S.Pd., Gr</strong>, seorang guru Informatika berpengalaman dari SMP IT ABI CENTER, buku ini memadukan teori informatika dengan praktik nyata yang relevan dengan kehidupan sehari-hari siswa di era digital. Setiap bab dilengkapi dengan ilustrasi, contoh kasus, dan aktivitas interaktif yang membuat belajar informatika menjadi menyenangkan.</p>
+                <p>Buku ini menjadi referensi esensial bagi siswa, guru, dan orang tua yang ingin membekali generasi muda dengan literasi digital yang kuat, aman, dan bertanggung jawab.</p>
+            </div>
+            <div class="features">
+                <div class="feature-card">
+                    <div class="feature-icon">💻</div>
+                    <h3>Materi Terkini</h3>
+                    <p>Materi disesuaikan dengan perkembangan teknologi dan kurikulum terbaru, relevan dengan dunia digital saat ini.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🎯</div>
+                    <h3>Praktik Terarah</h3>
+                    <p>Langkah-langkah konkret dan aktivitas interaktif yang mudah diikuti di lab komputer maupun perangkat pribadi.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🛡️</div>
+                    <h3>Literasi Digital</h3>
+                    <p>Penekanan pada etika, keamanan, dan tanggung jawab dalam menggunakan teknologi digital sehari-hari.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">📝</div>
+                    <h3>Latihan & Evaluasi</h3>
+                    <p>Soal latihan, UTS, dan UAS yang membantu siswa mengukur pemahaman dan kesiapan menghadapi ujian.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Book Details -->
+    <section class="details">
+        <div class="container">
+            <h2>Detail Buku</h2>
+            <div class="details-table">
+                <table>
+                    <tr>
+                        <th>Judul</th>
+                        <td>Informatika Semester 2 Kelas 8</td>
+                    </tr>
+                    <tr>
+                        <th>Penulis</th>
+                        <td>Yelfiyani, S.Pd., Gr</td>
+                    </tr>
+                    <tr>
+                        <th>Homebase</th>
+                        <td>SMP IT ABI CENTER</td>
+                    </tr>
+                    <tr>
+                        <th>Email</th>
+                        <td><a href="mailto:yelfiyani171@guru.sma.belajar.id" style="color: var(--secondary);">yelfiyani171@guru.sma.belajar.id</a></td>
+                    </tr>
+                    <tr>
+                        <th>Penerbit</th>
+                        <td>SMP IT ABI CENTER Press</td>
+                    </tr>
+                    <tr>
+                        <th>Tahun Terbit</th>
+                        <td>2026</td>
+                    </tr>
+                    <tr>
+                        <th>Tebal</th>
+                        <td>xii + 240 halaman</td>
+                    </tr>
+                    <tr>
+                        <th>Format</th>
+                        <td>Cetak & Digital (E-Book)</td>
+                    </tr>
+                    <tr>
+                        <th>Jumlah Bab</th>
+                        <td>2 Bab Komprehensif (10 Pertemuan)</td>
+                    </tr>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <!-- Author Section -->
+    <section id="author" class="author">
+        <div class="container">
+            <h2>Tentang Penulis</h2>
+            <div class="author-content">
+                <div class="author-photo">
+                    <img src="photo-penulis.jpg" alt="Yelfiyani, S.Pd., Gr" id="authorPhoto">
+                </div>
+                <div class="author-info">
+                    <h3>Yelfiyani, S.Pd., Gr</h3>
+                    <p class="title">Guru Informatika & Pendidik Literasi Digital</p>
+                    <p>Berbasis di <strong>SMP IT ABI CENTER</strong>, Yelfiyani telah mendedikasikan karirnya untuk mengajarkan Informatika dan literasi digital kepada generasi muda. Dengan latar belakang pendidikan yang kuat dan semangat mengajar yang tinggi, ia berhasil merumuskan materi informatika yang kompleks menjadi pembelajaran yang mudah dipahami dan menyenangkan bagi siswa.</p>
+                    <p>Selain mengajar, Yelfiyani aktif mengembangkan modul pembelajaran, mengadakan workshop literasi digital untuk siswa dan guru, serta menjadi penggerak integrasi teknologi dalam pendidikan Islam terpadu. Buku ini adalah kristalisasi dari pengalaman bertahun-tahun di ruang kelas dan laboratorium komputer.</p>
+                    <div class="author-contact">
+                        📧 <a href="mailto:yelfiyani171@guru.sma.belajar.id">yelfiyani171@guru.sma.belajar.id</a><br>
+                        🏛️ <strong>Institusi:</strong> SMP IT ABI CENTER
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Table of Contents -->
+    <section id="toc" class="toc">
+        <div class="container">
+            <h2>Daftar Isi</h2>
+            <p style="text-align: center; margin-bottom: 2rem; color: var(--gray);">Terdiri dari 2 Bab dengan 10 Pertemuan — klik untuk membaca tiap pertemuan (membuka di tab baru)</p>
+            <div class="toc-grid">
+                <!-- Bab 1: Literasi Digital -->
+                <div class="toc-item">
+                    <div class="toc-number">1</div>
+                    <div class="toc-text">
+                        <a href="1.html" target="_blank">Pertemuan 1</a>
+                        <div class="topic">Jejak Digital</div>
+                    </div>
+                </div>
+                <div class="toc-item">
+                    <div class="toc-number">2</div>
+                    <div class="toc-text">
+                        <a href="2.html" target="_blank">Pertemuan 2</a>
+                        <div class="topic">Media Sosial</div>
+                    </div>
+                </div>
+                <div class="toc-item">
+                    <div class="toc-number">3</div>
+                    <div class="toc-text">
+                        <a href="3.html" target="_blank">Pertemuan 3</a>
+                        <div class="topic">Etika Bermedia Digital</div>
+                    </div>
+                </div>
+                <div class="toc-item">
+                    <div class="toc-number">4</div>
+                    <div class="toc-text">
+                        <a href="4.html" target="_blank">Pertemuan 4</a>
+                        <div class="topic">Cyberbullying</div>
+                    </div>
+                </div>
+                <!-- Bab 2: Sistem Komputer & Jaringan -->
+                <div class="toc-item">
+                    <div class="toc-number">5</div>
+                    <div class="toc-text">
+                        <a href="5.html" target="_blank">Pertemuan 5</a>
+                        <div class="topic">Komponen Sistem Komputer</div>
+                    </div>
+                </div>
+                <div class="toc-item">
+                    <div class="toc-number">6</div>
+                    <div class="toc-text">
+                        <a href="6.html" target="_blank">Pertemuan 6</a>
+                        <div class="topic">Pengamatan Memori</div>
+                    </div>
+                </div>
+                <div class="toc-item">
+                    <div class="toc-number">7</div>
+                    <div class="toc-text">
+                        <a href="7.html" target="_blank">Pertemuan 7</a>
+                        <div class="topic">CPU (Central Processing Unit)</div>
+                    </div>
+                </div>
+                <div class="toc-item uts">
+                    <div class="toc-number">8</div>
+                    <div class="toc-text">
+                        <a href="8.html" target="_blank">Pertemuan 8</a>
+                        <div class="topic">Jaringan Komputer</div>
+                        <span class="toc-badge badge-uts">UTS</span>
+                    </div>
+                </div>
+                <div class="toc-item">
+                    <div class="toc-number">9</div>
+                    <div class="toc-text">
+                        <a href="9.html" target="_blank">Pertemuan 9</a>
+                        <div class="topic">Komunikasi Data pada Ponsel</div>
+                    </div>
+                </div>
+                <div class="toc-item uas">
+                    <div class="toc-number">10</div>
+                    <div class="toc-text">
+                        <a href="10.html" target="_blank">Pertemuan 10</a>
+                        <div class="topic">Terhubung ke Internet dengan Aman</div>
+                        <span class="toc-badge badge-uas">UAS</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Preview Section -->
+    <section class="preview">
+        <div class="container">
+            <h2>Cuplikan & Inspirasi Belajar</h2>
+            <p style="text-align: center; margin-bottom: 2rem; color: var(--gray);">Tonton sekilas materi dan penjelasan mendalam dari penulis</p>
+            <div class="preview-grid">
+                <div class="preview-card">
+                    <div class="preview-icon">🎬</div>
+                    <h3>Jejak Digital & Privasi</h3>
+                    <p>Penjelasan tentang bagaimana setiap aktivitas online meninggalkan jejak dan cara mengelolanya dengan bijak.</p>
+                </div>
+                <div class="preview-card">
+                    <div class="preview-icon">🎬</div>
+                    <h3>Mengenal CPU & Memori</h3>
+                    <p>Demonstrasi cara kerja otak komputer — dari ALU, CU, hingga Register — dengan analogi yang mudah dipahami.</p>
+                </div>
+                <div class="preview-card">
+                    <div class="preview-icon">🎬</div>
+                    <h3>Internet Aman untuk Remaja</h3>
+                    <p>Tips praktis mengenali hoaks, phishing, dan menjaga keamanan akun media sosial dari ancaman siber.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section id="testi" class="testimonials">
+        <div class="container">
+            <h2>Apa Kata Mereka?</h2>
+            <div class="testi-grid">
+                <div class="testi-card">
+                    <p>Buku yang sangat relevan dengan kehidupan siswa zaman sekarang! Penjelasan tentang jejak digital dan cyberbullying sangat membantu siswa saya memahami risiko dunia maya. Materi disajikan dengan bahasa yang mudah dipahami.</p>
+                    <div class="testi-author">Bu Siti Rahayu, S.Pd.</div>
+                    <div class="testi-role">Guru TIK SMP, Bandung</div>
+                </div>
+                <div class="testi-card">
+                    <p>Bab tentang CPU dan Memori adalah harta karun. Jarang ada buku sekolah yang membahas hardware komputer dengan sedetail dan seinteraktif ini. Siswa saya jadi lebih semangat belajar informatika!</p>
+                    <div class="testi-author">Pak Hendra Wijaya, M.Kom.</div>
+                    <div class="testi-role">Koordinator Informatika, Jakarta</div>
+                </div>
+                <div class="testi-card">
+                    <p>Selain materi teknis, saya sangat menghargai penekanan pada etika digital dan internet aman. Buku ini bukan sekadar buku pelajaran, tapi juga panduan menjadi warga digital yang bertanggung jawab. Sangat direkomendasikan!</p>
+                    <div class="testi-author">Dr. Ahmad Fauzi, M.Pd.</div>
+                    <div class="testi-role">Akademisi & Pengembang Kurikulum</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reader Response Section -->
+    <section id="response" class="response-section">
+        <div class="container">
+            <h2>💬 Respon Pembaca</h2>
+            <p>Punya masukan, pertanyaan, atau ingin berbagi pengalaman menggunakan buku ini? Kirimkan respon Anda melalui form berikut:</p>
+            <a href="respon-pembaca.html" target="_blank" class="btn btn-success">✉️ Kirim Respon Pembaca</a>
+            <p style="margin-top: 1rem; font-size: 0.9rem;">Respon Anda akan dikirim langsung ke email penulis via formSubmit.co</p>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section id="cta" class="cta">
+        <div class="container">
+            <h2>📘 Dapatkan Buku Ini Sekarang!</h2>
+            <p>Pesan buku "Informatika Semester 2 Kelas 8" dan mulai perjalanan Anda menguasai dunia digital dengan cerdas, aman, dan bertanggung jawab langsung dari ahlinya.</p>
+            <div class="cta-buttons">
+                <a href="mailto:yelfiyani171@guru.sma.belajar.id?subject=Pemesanan%20Buku%20Informatika%20Semester%202%20Kelas%208" class="btn btn-primary">🛒 Pesan via Email</a>
+                <a href="respon-pembaca.html" target="_blank" class="btn btn-secondary">💬 Kirim Respon</a>
+            </div>
+            <p class="cta-note">Tersedia dalam versi cetak dan digital. Gratis ongkir untuk wilayah sekitar SMP IT ABI CENTER.</p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>© 2026 Yelfiyani, S.Pd., Gr — SMP IT ABI CENTER</p>
+            <p>📧 <a href="mailto:yelfiyani171@guru.sma.belajar.id">yelfiyani171@guru.sma.belajar.id</a> | 
+               <a href="#">Kebijakan Privasi</a> | 
+               <a href="#">Kontak</a></p>
+            <p class="footer-quote">"Literasi digital adalah kunci membuka masa depan — ajarkan dengan cinta, praktikkan dengan bijak."</p>
+        </div>
+    </footer>
+
+    <!-- Script untuk memudahkan penggantian Cover Buku dan Photo Penulis -->
+    <script>
+        // ============================================================
+        // KONFIGURASI FILE COVER BUKU DAN PHOTO PENULIS
+        // ============================================================
+        // Untuk mengganti cover buku, cukup ubah nama file di bawah ini
+        // atau ganti file "cover-buku.png" di folder yang sama dengan file HTML ini.
+        const COVER_BUKU = "cover-buku.png";
+        
+        // Untuk mengganti photo penulis, cukup ubah nama file di bawah ini
+        // atau ganti file "photo-penulis.jpg" di folder yang sama dengan file HTML ini.
+        const PHOTO_PENULIS = "photo-penulis.jpg";
+        // ============================================================
+
+        // Terapkan konfigurasi ke elemen gambar
+        document.addEventListener('DOMContentLoaded', function() {
+            const bookCover = document.getElementById('bookCover');
+            const authorPhoto = document.getElementById('authorPhoto');
+            
+            if (bookCover) {
+                bookCover.src = COVER_BUKU;
+                bookCover.alt = "Cover Buku Informatika Semester 2 Kelas 8";
+            }
+            
+            if (authorPhoto) {
+                authorPhoto.src = PHOTO_PENULIS;
+                authorPhoto.alt = "Yelfiyani, S.Pd., Gr";
+            }
+            
+            console.log("✅ Konfigurasi gambar berhasil dimuat:");
+            console.log("   - Cover Buku:", COVER_BUKU);
+            console.log("   - Photo Penulis:", PHOTO_PENULIS);
+        });
+    </script>
+
+</body>
+</html>

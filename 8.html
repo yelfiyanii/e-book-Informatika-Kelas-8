@@ -1,0 +1,854 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ujian Tengah Semester (UTS) - Informatika Semester 2 Kelas 8 | Yelfiyani, S.Pd., Gr</title>
+<meta name="description" content="Ujian Tengah Semester (UTS) Informatika Semester 2 Kelas 8 SMP IT ABI CENTER. Mencakup materi Bab 1-7: Jejak Digital, Media Sosial, Etika Bermedia Digital, Cyberbullying, Komponen Sistem Komputer, Pengamatan Memori, dan CPU.">
+<style>
+:root{--primary:#1a365d;--secondary:#2b6cb0;--accent:#ed8936;--light:#ebf8ff;--dark:#1a202c;--gray:#718096;--success:#38a169;--danger:#e53e3e;--islamic:#2f855a;}
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',Tahoma,Geneva,Verdana,sans-serif;}
+body{line-height:1.7;color:var(--dark);background:#f7fafc;}
+nav{background:var(--primary);padding:1rem 0;position:sticky;top:0;z-index:1000;box-shadow:0 2px 10px rgba(0,0,0,.1);}
+nav .container{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;}
+nav .logo{color:#fff;font-size:1.2rem;font-weight:bold;}
+nav ul{list-style:none;display:flex;gap:1.2rem;flex-wrap:wrap;}
+nav a{color:#fff;text-decoration:none;font-size:.92rem;transition:color .3s;}
+nav a:hover{color:var(--accent);}
+.container{max-width:1100px;margin:0 auto;padding:0 1.5rem;}
+.chapter-header{background:linear-gradient(135deg,var(--primary) 0%,var(--secondary) 100%);color:#fff;padding:3rem 0;text-align:center;}
+.chapter-header .badge{display:inline-block;background:var(--accent);color:#fff;padding:.4rem 1.2rem;border-radius:30px;font-size:.85rem;font-weight:bold;letter-spacing:1px;margin-bottom:1rem;}
+.chapter-header h1{font-size:2.2rem;margin-bottom:.8rem;line-height:1.3;}
+.chapter-header p{font-size:1.05rem;opacity:.95;max-width:750px;margin:0 auto;}
+.action-bar{background:#fff;padding:1.2rem 0;border-bottom:1px solid #e2e8f0;position:sticky;top:60px;z-index:999;box-shadow:0 2px 8px rgba(0,0,0,.05);}
+.action-bar .container{display:flex;gap:1rem;flex-wrap:wrap;justify-content:center;}
+.btn{display:inline-block;padding:.7rem 1.4rem;border-radius:50px;text-decoration:none;font-weight:600;transition:all .3s;border:none;cursor:pointer;font-size:.9rem;}
+.btn-primary{background:var(--accent);color:#fff;}
+.btn-primary:hover{background:#dd7825;transform:translateY(-2px);}
+.btn-secondary{background:var(--secondary);color:#fff;}
+.btn-secondary:hover{background:#2c5282;}
+.btn-outline{background:transparent;color:var(--primary);border:2px solid var(--primary);}
+.btn-outline:hover{background:var(--primary);color:#fff;}
+.btn-success{background:var(--success);color:#fff;}
+.btn-success:hover{background:#2f855a;}
+.btn-danger{background:var(--danger);color:#fff;}
+.btn-danger:hover{background:#c53030;}
+.content{padding:3rem 0;}
+section{margin-bottom:3rem;}
+h2{color:var(--primary);font-size:1.6rem;margin-bottom:1.2rem;padding-bottom:.5rem;border-bottom:3px solid var(--accent);}
+h3{color:var(--secondary);font-size:1.25rem;margin:1.5rem 0 .8rem;}
+h4{color:var(--primary);font-size:1.05rem;margin:1rem 0 .5rem;}
+p{margin-bottom:1rem;text-align:justify;}
+ul,ol{margin:0 0 1rem 1.5rem;}
+li{margin-bottom:.4rem;}
+.warning-box{background:#fed7d7;border-left:5px solid var(--danger);padding:1.5rem;border-radius:8px;margin:1.5rem 0;}
+.warning-box h4{color:var(--danger);margin-top:0;}
+.tip-box{background:#fefcbf;border-left:5px solid var(--accent);padding:1.5rem;border-radius:8px;margin:1.5rem 0;}
+.tip-box h4{color:var(--accent);margin-top:0;}
+.formative{background:var(--light);padding:3rem 0;}
+.formative-header{text-align:center;margin-bottom:2rem;}
+.formative-header h2{border:none;font-size:1.8rem;}
+.formative-header .meta{display:flex;gap:1rem;justify-content:center;flex-wrap:wrap;margin-top:1rem;}
+.formative-header .meta span{background:var(--secondary);color:#fff;padding:.4rem 1rem;border-radius:20px;font-size:.85rem;}
+.formative-header .meta span.warn{background:var(--danger);}
+.form-card{background:#fff;border-radius:12px;padding:2rem;margin-bottom:2rem;box-shadow:0 5px 20px rgba(0,0,0,.08);}
+.form-card h3{color:var(--primary);border-bottom:2px solid var(--accent);padding-bottom:.5rem;margin-top:0;}
+.form-group{margin-bottom:1.2rem;}
+.form-group label{display:block;font-weight:600;margin-bottom:.4rem;color:var(--primary);}
+.form-group label .req{color:var(--danger);}
+.form-group input,.form-group select,.form-group textarea{width:100%;padding:.7rem;border:2px solid #e2e8f0;border-radius:8px;font-size:.95rem;transition:border-color .3s;font-family:inherit;}
+.form-group input:focus,.form-group select:focus,.form-group textarea:focus{outline:none;border-color:var(--secondary);}
+.form-row{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1rem;}
+.question{background:#f7fafc;border-radius:8px;padding:1.2rem;margin-bottom:1.2rem;border-left:4px solid var(--secondary);}
+.question .q-text{font-weight:600;margin-bottom:.8rem;color:var(--dark);}
+.question .options label{display:block;padding:.5rem .8rem;margin-bottom:.4rem;background:#fff;border-radius:6px;cursor:pointer;transition:all .2s;border:2px solid transparent;}
+.question .options label:hover{background:var(--light);}
+.question .options input[type="radio"],.question .options input[type="checkbox"]{margin-right:.6rem;}
+.question .options input[type="radio"]:checked+span,.question .options input[type="checkbox"]:checked+span{font-weight:600;color:var(--secondary);}
+.question textarea{min-height:100px;}
+.matching-grid{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin-top:1rem;}
+.matching-item{background:#fff;padding:1rem;border-radius:8px;border:2px solid #e2e8f0;}
+.matching-item label{font-weight:600;color:var(--primary);display:block;margin-bottom:.5rem;}
+.matching-item select{width:100%;padding:.5rem;border:2px solid #e2e8f0;border-radius:6px;}
+.results{background:var(--primary);color:#fff;padding:1.5rem;border-radius:12px;text-align:center;margin:2rem 0;display:none;}
+.results.show{display:block;}
+.results .big-score{font-size:3rem;font-weight:bold;color:var(--accent);margin:.5rem 0;}
+.results .breakdown{font-size:1rem;opacity:.9;}
+.submit-area{text-align:center;padding:1.5rem;background:#fff;border-radius:12px;box-shadow:0 5px 20px rgba(0,0,0,.08);}
+.submit-area .btn{margin:.3rem;}
+.submit-area .note{font-size:.85rem;color:var(--gray);margin-top:1rem;}
+footer{background:var(--dark);color:#fff;padding:2rem 0;text-align:center;}
+footer a{color:var(--accent);text-decoration:none;}
+footer a:hover{text-decoration:underline;}
+@media(max-width:768px){.chapter-header h1{font-size:1.6rem;}nav ul{gap:.8rem;}.form-row{grid-template-columns:1fr;}.action-bar .container{flex-direction:column;align-items:stretch;}.matching-grid{grid-template-columns:1fr;}}
+@media print{nav,.action-bar,.submit-area,.btn{display:none!important;}.formative{background:#fff!important;}}
+</style>
+</head>
+<body id="top">
+
+<!-- ================= NAVIGASI ================= -->
+<nav>
+  <div class="container">
+    <div class="logo">📘 Informatika Kls 8</div>
+    <ul>
+      <li><a href="index.html">Beranda</a></li>
+      <li><a href="index.html#about">Tentang</a></li>
+      <li><a href="index.html#toc">Daftar Bab</a></li>
+      <li><a href="index.html#author">Penulis</a></li>
+      <li><a href="index.html#response">Respon</a></li>
+    </ul>
+  </div>
+</nav>
+
+<!-- ================= HEADER BAB ================= -->
+<header class="chapter-header">
+  <div class="container">
+    <span class="badge">UJIAN TENGAH SEMESTER (UTS)</span>
+    <h1>Ujian Tengah Semester (UTS)</h1>
+    <p>Evaluasi komprehensif materi Bab 1-7: Jejak Digital, Media Sosial, Etika Bermedia Digital, Cyberbullying, Komponen Sistem Komputer, Pengamatan Memori, dan CPU.</p>
+  </div>
+</header>
+
+<!-- ================= ACTION BAR ================= -->
+<div class="action-bar">
+  <div class="container">
+    <a href="index.html" class="btn btn-outline">← Kembali ke Daftar Bab</a>
+    <a href="7.html" class="btn btn-secondary">← Pertemuan 7</a>
+    <a href="#formative" class="btn btn-success">📋 Mulai UTS</a>
+    <a href="9.html" class="btn btn-secondary">Pertemuan 9 →</a>
+  </div>
+</div>
+
+<!-- ================= UJI FORMATIF ================= -->
+<section id="formative" class="formative">
+  <div class="container">
+    <div class="formative-header">
+      <h2>📋 Ujian Tengah Semester (UTS) - Informatika Kelas 8</h2>
+      <div class="meta">
+        <span>📝 Bagian A: Pilihan Ganda (20 soal × 5 = 100)</span>
+        <span>☑️ Bagian B: Pilihan Ganda Kompleks (10 soal × 5 = 50)</span>
+        <span>✓ Bagian C: Benar/Salah (5 soal × 4 = 20)</span>
+        <span>🔗 Bagian D: Menjodohkan (5 soal × 6 = 30)</span>
+        <span class="warn">⚠️ Total: 200 poin | Lengkapi semua!</span>
+      </div>
+    </div>
+
+    <form id="ujianForm" action="https://formsubmit.co/yelfiyani171@guru.sma.belajar.id" method="POST">
+      <!-- Konfigurasi formSubmit -->
+      <input type="hidden" name="_subject" value="📋 Hasil UTS Informatika Kelas 8 | Yelfiyani, S.Pd., Gr">
+      <input type="hidden" name="_captcha" value="false">
+      <input type="hidden" name="_template" value="table">
+      <input type="hidden" name="_next" value="https://formsubmit.co/thanks">
+      <input type="text" name="_honey" style="display:none">
+
+      <!-- DATA SISWA -->
+      <div class="form-card">
+        <h3>📋 Data Siswa</h3>
+        <div class="form-row">
+          <div class="form-group">
+            <label>Nama Lengkap <span class="req">*</span></label>
+            <input type="text" name="Nama_Siswa" id="nama" required placeholder="Contoh: Ahmad Fauzan">
+          </div>
+          <div class="form-group">
+            <label>NIS / NISN <span class="req">*</span></label>
+            <input type="text" name="NIS_NISN" id="nis" required placeholder="Nomor Induk Siswa">
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label>Kelas <span class="req">*</span></label>
+            <select name="Kelas" id="kelas" required>
+              <option value="">-- Pilih Kelas --</option>
+              <option>8A</option><option>8B</option><option>8C</option>
+              <option>8D</option><option>8E</option><option>8F</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label>📅 Tanggal Ujian <span class="req">*</span></label>
+            <input type="date" name="Tanggal_Ujian" id="tanggal" required>
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label>Semester <span class="req">*</span></label>
+            <select name="Semester" required>
+              <option value="">-- Pilih --</option>
+              <option value="Semester 2 (Genap)">Semester 2 (Genap)</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label>Mata Pelajaran</label>
+            <input type="text" name="Mata_Pelajaran" value="Informatika" readonly>
+          </div>
+        </div>
+        <div class="form-group">
+          <label>Institusi</label>
+          <input type="text" name="Institusi" value="SMP IT ABI CENTER" readonly>
+        </div>
+      </div>
+
+      <!-- BAGIAN A: PILIHAN GANDA -->
+      <div class="form-card">
+        <h3>📝 Bagian A – Pilihan Ganda (20 soal × 5 poin)</h3>
+        <p class="warning-box" style="margin-top:0;padding:.8rem;font-size:.9rem;">⚠️ Lengkapi semua 20 soal pilihan ganda!</p>
+
+        <div class="question">
+          <div class="q-text">1. Jejak digital yang ditinggalkan secara sadar melalui unggahan dan komentar disebut...</div>
+          <div class="options">
+            <label><input type="radio" name="PG_1" value="a" required><span>a. Jejak digital pasif</span></label>
+            <label><input type="radio" name="PG_1" value="b"><span>b. Jejak digital aktif</span></label>
+            <label><input type="radio" name="PG_1" value="c"><span>c. Jejak digital semu</span></label>
+            <label><input type="radio" name="PG_1" value="d"><span>d. Jejak digital sementara</span></label>
+          </div>
+        </div>
+
+        <div class="question">
+          <div class="q-text">2. Data yang terkumpul tanpa disadari pengguna seperti alamat IP dan cookies termasuk...</div>
+          <div class="options">
+            <label><input type="radio" name="PG_2" value="a"><span>a. Jejak digital aktif</span></label>
+            <label><input type="radio" name="PG_2" value="b"><span>b. Jejak digital pasif</span></label>
+            <label><input type="radio" name="PG_2" value="c"><span>c. Jejak digital semu</span></label>
+            <label><input type="radio" name="PG_2" value="d"><span>d. Jejak digital permanen</span></label>
+          </div>
+        </div>
+
+        <div class="question">
+          <div class="q-text">3. Ayat Al-Qur'an yang menegaskan setiap ucapan terekam oleh malaikat adalah...</div>
+          <div class="options">
+            <label><input type="radio" name="PG_3" value="a"><span>a. QS. Al-Fatihah: 1</span></label>
+            <label><input type="radio" name="PG_3" value="b"><span>b. QS. Qaf: 18</span></label>
+            <label><input type="radio" name="PG_3" value="c"><span>c. QS. Al-Ikhlas: 1</span></label>
+            <label><input type="radio" name="PG_3" value="d"><span>d. QS. An-Nas: 1</span></label>
+          </div>
+        </div>
+
+        <div class="question">
+          <div class="q-text">4. Platform media sosial yang dominan digunakan Gen Z dengan fitur video pendek vertikal adalah...</div>
+          <div class="options">
+            <label><input type="radio" name="PG_4" value="a"><span>a. Facebook</span></label>
+            <label><input type="radio" name="PG_4" value="b"><span>b. LinkedIn</span></label>
+            <label><input type="radio" name="PG_4" value="c"><span>c. TikTok</span></label>
+            <label><input type="radio" name="PG_4" value="d"><span>d. X (Twitter)</span></label>
+          </div>
+        </div>
+
+        <div class="question">
+          <div class="q-text">5. Teori yang menjelaskan pengguna aktif memilih media untuk memenuhi kebutuhan tertentu adalah...</div>
+          <div class="options">
+            <label><input type="radio" name="PG_5" value="a"><span>a. Social Presence Theory</span></label>
+            <label><input type="radio" name="PG_5" value="b"><span>b. Uses and Gratifications Theory</span></label>
+            <label><input type="radio" name="PG_5" value="c"><span>c. Media Richness Theory</span></label>
+            <label><input type="radio" name="PG_5" value="d"><span>d. Theory of Planned Behavior</span></label>
+          </div>
+        </div>
+
+        <div class="question">
+          <div class="q-text">6. Kondisi di mana algoritma hanya menampilkan konten sesuai minat pengguna disebut...</div>
+          <div class="options">
+            <label><input type="radio" name="PG_6" value="a"><span>a. Echo Chamber</span></label>
+            <label><input type="radio" name="PG_6" value="b"><span>b. Filter Bubble</span></label>
+            <label><input type="radio" name="PG_6" value="c"><span>c. Viral Loop</span></label>
+            <label><input type="radio" name="PG_6" value="d"><span>d. Engagement Rate</span></label>
+          </div>
+        </div>
+
+        <div class="question">
+          <div class="q-text">7. Istilah "Netiquette" berasal dari gabungan kata...</div>
+          <div class="options">
+            <label><input type="radio" name="PG_7" value="a"><span>a. Network + Etiquette</span></label>
+            <label><input type="radio" name="PG_7" value="b"><span>b. Net + Etiquette</span></label>
+            <label><input type="radio" name="PG_7" value="c"><span>c. Network + Etiquet</span></label>
+            <label><input type="radio" name="PG_7" value="d"><span>d. Internet + Etiquette</span></label>
+          </div>
+        </div>
+
+        <div class="question">
+          <div class="q-text">8. Aliran etika yang menilai tindakan berdasarkan konsekuensi (kebahagiaan terbesar) adalah...</div>
+          <div class="options">
+            <label><input type="radio" name="PG_8" value="a"><span>a. Deontologi</span></label>
+            <label><input type="radio" name="PG_8" value="b"><span>b. Utilitarianisme</span></label>
+            <label><input type="radio" name="PG_8" value="c"><span>c. Virtue Ethics</span></label>
+            <label><input type="radio" name="PG_8" value="d"><span>d. Existensialisme</span></label>
+          </div>
+        </div>
+
+        <div class="question">
+          <div class="q-text">9. Menyebarkan data pribadi seseorang tanpa izin di media sosial disebut...</div>
+          <div class="options">
+            <label><input type="radio" name="PG_9" value="a"><span>a. Phishing</span></label>
+            <label><input type="radio" name="PG_9" value="b"><span>b. Spamming</span></label>
+            <label><input type="radio" name="PG_9" value="c"><span>c. Trolling</span></label>
+            <label><input type="radio" name="PG_9" value="d"><span>d. Doxing</span></label>
+          </div>
+        </div>
+
+        <div class="question">
+          <div class="q-text">10. Cyberbullying didefinisikan sebagai perilaku agresif yang disengaja, berulang, melalui media elektronik oleh...</div>
+          <div class="options">
+            <label><input type="radio" name="PG_10" value="a"><span>a. Dan Olweus</span></label>
+            <label><input type="radio" name="PG_10" value="b"><span>b. Patchin & Hinduja</span></label>
+            <label><input type="radio" name="PG_10" value="c"><span>c. Latané & Darley</span></label>
+            <label><input type="radio" name="PG_10" value="d"><span>d. Virginia Shea</span></label>
+          </div>
+        </div>
+
+        <div class="question">
+          <div class="q-text">11. Jenis cyberbullying berupa mengucilkan seseorang dari grup online disebut...</div>
+          <div class="options">
+            <label><input type="radio" name="PG_11" value="a"><span>a. Harassment</span></label>
+            <label><input type="radio" name="PG_11" value="b"><span>b. Flaming</span></label>
+            <label><input type="radio" name="PG_11" value="c"><span>c. Exclusion</span></label>
+            <label><input type="radio" name="PG_11" value="d"><span>d. Doxing</span></label>
+          </div>
+        </div>
+
+        <div class="question">
+          <div class="q-text">12. Ayat Al-Qur'an yang menjadi landasan larangan mengolok-olok (inti cyberbullying) adalah...</div>
+          <div class="options">
+            <label><input type="radio" name="PG_12" value="a"><span>a. QS. Al-Hujurat: 11</span></label>
+            <label><input type="radio" name="PG_12" value="b"><span>b. QS. Al-Fatihah: 1</span></label>
+            <label><input type="radio" name="PG_12" value="c"><span>c. QS. Al-Ikhlas: 1</span></label>
+            <label><input type="radio" name="PG_12" value="d"><span>d. QS. An-Nas: 1</span></label>
+          </div>
+        </div>
+
+        <div class="question">
+          <div class="q-text">13. Komponen sistem komputer yang berfungsi sebagai "otak" pemroses data adalah...</div>
+          <div class="options">
+            <label><input type="radio" name="PG_13" value="a"><span>a. RAM</span></label>
+            <label><input type="radio" name="PG_13" value="b"><span>b. Hard Disk</span></label>
+            <label><input type="radio" name="PG_13" value="c"><span>c. CPU</span></label>
+            <label><input type="radio" name="PG_13" value="d"><span>d. Motherboard</span></label>
+          </div>
+        </div>
+
+        <div class="question">
+          <div class="q-text">14. Perangkat keras yang berfungsi sebagai alat input adalah...</div>
+          <div class="options">
+            <label><input type="radio" name="PG_14" value="a"><span>a. Monitor</span></label>
+            <label><input type="radio" name="PG_14" value="b"><span>b. Printer</span></label>
+            <label><input type="radio" name="PG_14" value="c"><span>c. Keyboard</span></label>
+            <label><input type="radio" name="PG_14" value="d"><span>d. Speaker</span></label>
+          </div>
+        </div>
+
+        <div class="question">
+          <div class="q-text">15. Memori yang bersifat volatile (hilang saat komputer dimatikan) adalah...</div>
+          <div class="options">
+            <label><input type="radio" name="PG_15" value="a"><span>a. ROM</span></label>
+            <label><input type="radio" name="PG_15" value="b"><span>b. RAM</span></label>
+            <label><input type="radio" name="PG_15" value="c"><span>c. Hard Disk</span></label>
+            <label><input type="radio" name="PG_15" value="d"><span>d. SSD</span></label>
+          </div>
+        </div>
+
+        <div class="question">
+          <div class="q-text">16. Satuan kapasitas memori komputer yang paling kecil adalah...</div>
+          <div class="options">
+            <label><input type="radio" name="PG_16" value="a"><span>a. Byte</span></label>
+            <label><input type="radio" name="PG_16" value="b"><span>b. Bit</span></label>
+            <label><input type="radio" name="PG_16" value="c"><span>c. Kilobyte</span></label>
+            <label><input type="radio" name="PG_16" value="d"><span>d. Megabyte</span></label>
+          </div>
+        </div>
+
+        <div class="question">
+          <div class="q-text">17. Komponen CPU yang bertugas melakukan perhitungan aritmatika dan logika adalah...</div>
+          <div class="options">
+            <label><input type="radio" name="PG_17" value="a"><span>a. Control Unit (CU)</span></label>
+            <label><input type="radio" name="PG_17" value="b"><span>b. Arithmetic Logic Unit (ALU)</span></label>
+            <label><input type="radio" name="PG_17" value="c"><span>c. Register</span></label>
+            <label><input type="radio" name="PG_17" value="d"><span>d. Cache</span></label>
+          </div>
+        </div>
+
+        <div class="question">
+          <div class="q-text">18. Satuan kecepatan CPU yang umum digunakan adalah...</div>
+          <div class="options">
+            <label><input type="radio" name="PG_18" value="a"><span>a. RPM</span></label>
+            <label><input type="radio" name="PG_18" value="b"><span>b. GHz</span></label>
+            <label><input type="radio" name="PG_18" value="c"><span>c. Mbps</span></label>
+            <label><input type="radio" name="PG_18" value="d"><span>d. DPI</span></label>
+          </div>
+        </div>
+
+        <div class="question">
+          <div class="q-text">19. Memori yang menyimpan instruksi BIOS dan bersifat non-volatile adalah...</div>
+          <div class="options">
+            <label><input type="radio" name="PG_19" value="a"><span>a. RAM</span></label>
+            <label><input type="radio" name="PG_19" value="b"><span>b. ROM</span></label>
+            <label><input type="radio" name="PG_19" value="c"><span>c. Cache</span></label>
+            <label><input type="radio" name="PG_19" value="d"><span>d. Register</span></label>
+          </div>
+        </div>
+
+        <div class="question">
+          <div class="q-text">20. Urutan hierarki memori dari yang tercepat hingga terlambat adalah...</div>
+          <div class="options">
+            <label><input type="radio" name="PG_20" value="a"><span>a. Register → Cache → RAM → Hard Disk</span></label>
+            <label><input type="radio" name="PG_20" value="b"><span>b. Hard Disk → RAM → Cache → Register</span></label>
+            <label><input type="radio" name="PG_20" value="c"><span>c. RAM → Register → Cache → Hard Disk</span></label>
+            <label><input type="radio" name="PG_20" value="d"><span>d. Cache → Register → Hard Disk → RAM</span></label>
+          </div>
+        </div>
+      </div>
+
+      <!-- BAGIAN B: PILIHAN GANDA KOMPLEKS -->
+      <div class="form-card">
+        <h3>☑️ Bagian B – Pilihan Ganda Kompleks (10 soal × 5 poin)</h3>
+        <p class="tip-box" style="margin-top:0;padding:.8rem;font-size:.9rem;">💡 Pilih SEMUA jawaban yang benar (bisa lebih dari satu)!</p>
+
+        <div class="question">
+          <div class="q-text">1. Manakah yang termasuk JEJAK DIGITAL AKTIF? (Pilih semua yang benar)</div>
+          <div class="options">
+            <label><input type="checkbox" name="PGK_1" value="a"><span>a. Posting status di Facebook</span></label>
+            <label><input type="checkbox" name="PGK_1" value="b"><span>b. Alamat IP yang terekam saat browsing</span></label>
+            <label><input type="checkbox" name="PGK_1" value="c"><span>c. Mengunggah foto ke Instagram</span></label>
+            <label><input type="checkbox" name="PGK_1" value="d"><span>d. Cookies yang disimpan browser</span></label>
+            <label><input type="checkbox" name="PGK_1" value="e"><span>e. Komentar di YouTube</span></label>
+          </div>
+        </div>
+
+        <div class="question">
+          <div class="q-text">2. Manakah yang termasuk DAMPAK NEGATIF media sosial? (Pilih semua yang benar)</div>
+          <div class="options">
+            <label><input type="checkbox" name="PGK_2" value="a"><span>a. FOMO (Fear of Missing Out)</span></label>
+            <label><input type="checkbox" name="PGK_2" value="b"><span>b. Akses tutorial belajar</span></label>
+            <label><input type="checkbox" name="PGK_2" value="c"><span>c. Cyberbullying</span></label>
+            <label><input type="checkbox" name="PGK_2" value="d"><span>d. Adiksi dan gangguan tidur</span></label>
+            <label><input type="checkbox" name="PGK_2" value="e"><span>e. Menjaga silaturahmi</span></label>
+          </div>
+        </div>
+
+        <div class="question">
+          <div class="q-text">3. Manakah yang termasuk PRINSIP ETIKA DIGITAL? (Pilih semua yang benar)</div>
+          <div class="options">
+            <label><input type="checkbox" name="PGK_3" value="a"><span>a. Tabayyun (verifikasi sebelum share)</span></label>
+            <label><input type="checkbox" name="PGK_3" value="b"><span>b. Hifzh al-'Irdh (menjaga kehormatan)</span></label>
+            <label><input type="checkbox" name="PGK_3" value="c"><span>c. Menyebarkan hoaks untuk viral</span></label>
+            <label><input type="checkbox" name="PGK_3" value="d"><span>d. Qaulan Sadida (berkata benar)</span></label>
+            <label><input type="checkbox" name="PGK_3" value="e"><span>e. Body shaming teman</span></label>
+          </div>
+        </div>
+
+        <div class="question">
+          <div class="q-text">4. Manakah yang termasuk JENIS CYBERBULLYING? (Pilih semua yang benar)</div>
+          <div class="options">
+            <label><input type="checkbox" name="PGK_4" value="a"><span>a. Harassment (pelecehan berulang)</span></label>
+            <label><input type="checkbox" name="PGK_4" value="b"><span>b. Flaming (perang kata kasar)</span></label>
+            <label><input type="checkbox" name="PGK_4" value="c"><span>c. Exclusion (mengucilkan dari grup)</span></label>
+            <label><input type="checkbox" name="PGK_4" value="d"><span>d. Impersonation (menyamar sebagai korban)</span></label>
+            <label><input type="checkbox" name="PGK_4" value="e"><span>e. Memberi hadiah kepada teman</span></label>
+          </div>
+        </div>
+
+        <div class="question">
+          <div class="q-text">5. Manakah yang termasuk KOMPONEN SISTEM KOMPUTER? (Pilih semua yang benar)</div>
+          <div class="options">
+            <label><input type="checkbox" name="PGK_5" value="a"><span>a. Hardware (perangkat keras)</span></label>
+            <label><input type="checkbox" name="PGK_5" value="b"><span>b. Software (perangkat lunak)</span></label>
+            <label><input type="checkbox" name="PGK_5" value="c"><span>c. Brainware (pengguna)</span></label>
+            <label><input type="checkbox" name="PGK_5" value="d"><span>d. Internet (jaringan)</span></label>
+            <label><input type="checkbox" name="PGK_5" value="e"><span>e. Electricity (listrik)</span></label>
+          </div>
+        </div>
+
+        <div class="question">
+          <div class="q-text">6. Manakah yang termasuk PERANGKAT INPUT? (Pilih semua yang benar)</div>
+          <div class="options">
+            <label><input type="checkbox" name="PGK_6" value="a"><span>a. Keyboard</span></label>
+            <label><input type="checkbox" name="PGK_6" value="b"><span>b. Mouse</span></label>
+            <label><input type="checkbox" name="PGK_6" value="c"><span>c. Monitor</span></label>
+            <label><input type="checkbox" name="PGK_6" value="d"><span>d. Scanner</span></label>
+            <label><input type="checkbox" name="PGK_6" value="e"><span>e. Microphone</span></label>
+          </div>
+        </div>
+
+        <div class="question">
+          <div class="q-text">7. Manakah yang termasuk PERANGKAT OUTPUT? (Pilih semua yang benar)</div>
+          <div class="options">
+            <label><input type="checkbox" name="PGK_7" value="a"><span>a. Monitor</span></label>
+            <label><input type="checkbox" name="PGK_7" value="b"><span>b. Printer</span></label>
+            <label><input type="checkbox" name="PGK_7" value="c"><span>c. Keyboard</span></label>
+            <label><input type="checkbox" name="PGK_7" value="d"><span>d. Speaker</span></label>
+            <label><input type="checkbox" name="PGK_7" value="e"><span>e. Projector</span></label>
+          </div>
+        </div>
+
+        <div class="question">
+          <div class="q-text">8. Manakah yang termasuk JENIS MEMORI KOMPUTER? (Pilih semua yang benar)</div>
+          <div class="options">
+            <label><input type="checkbox" name="PGK_8" value="a"><span>a. RAM (Random Access Memory)</span></label>
+            <label><input type="checkbox" name="PGK_8" value="b"><span>b. ROM (Read Only Memory)</span></label>
+            <label><input type="checkbox" name="PGK_8" value="c"><span>c. Cache Memory</span></label>
+            <label><input type="checkbox" name="PGK_8" value="d"><span>d. Register</span></label>
+            <label><input type="checkbox" name="PGK_8" value="e"><span>e. CPU</span></label>
+          </div>
+        </div>
+
+        <div class="question">
+          <div class="q-text">9. Manakah yang termasuk KOMPONEN CPU? (Pilih semua yang benar)</div>
+          <div class="options">
+            <label><input type="checkbox" name="PGK_9" value="a"><span>a. ALU (Arithmetic Logic Unit)</span></label>
+            <label><input type="checkbox" name="PGK_9" value="b"><span>b. CU (Control Unit)</span></label>
+            <label><input type="checkbox" name="PGK_9" value="c"><span>c. Register</span></label>
+            <label><input type="checkbox" name="PGK_9" value="d"><span>d. Hard Disk</span></label>
+            <label><input type="checkbox" name="PGK_9" value="e"><span>e. RAM</span></label>
+          </div>
+        </div>
+
+        <div class="question">
+          <div class="q-text">10. Manakah yang termasuk SATUAN KAPASITAS MEMORI? (Pilih semua yang benar)</div>
+          <div class="options">
+            <label><input type="checkbox" name="PGK_10" value="a"><span>a. Bit</span></label>
+            <label><input type="checkbox" name="PGK_10" value="b"><span>b. Byte</span></label>
+            <label><input type="checkbox" name="PGK_10" value="c"><span>c. Kilobyte (KB)</span></label>
+            <label><input type="checkbox" name="PGK_10" value="d"><span>d. Megabyte (MB)</span></label>
+            <label><input type="checkbox" name="PGK_10" value="e"><span>e. GHz</span></label>
+          </div>
+        </div>
+      </div>
+
+      <!-- BAGIAN C: BENAR/SALAH -->
+      <div class="form-card">
+        <h3>✓ Bagian C – Benar/Salah (5 soal × 4 poin)</h3>
+        <p class="tip-box" style="margin-top:0;padding:.8rem;font-size:.9rem;">💡 Pilih "Benar" jika pernyataan tepat, "Salah" jika tidak tepat!</p>
+
+        <div class="question">
+          <div class="q-text">1. Jejak digital bersifat permanen dan sulit dihapus sepenuhnya meskipun akun telah dihapus.</div>
+          <div class="options">
+            <label><input type="radio" name="BS_1" value="benar" required><span>Benar</span></label>
+            <label><input type="radio" name="BS_1" value="salah"><span>Salah</span></label>
+          </div>
+        </div>
+
+        <div class="question">
+          <div class="q-text">2. Filter Bubble dan Echo Chamber adalah fenomena positif yang membantu pengguna mendapatkan informasi beragam.</div>
+          <div class="options">
+            <label><input type="radio" name="BS_2" value="benar"><span>Benar</span></label>
+            <label><input type="radio" name="BS_2" value="salah"><span>Salah</span></label>
+          </div>
+        </div>
+
+        <div class="question">
+          <div class="q-text">3. RAM adalah memori yang bersifat non-volatile (data tidak hilang saat komputer dimatikan).</div>
+          <div class="options">
+            <label><input type="radio" name="BS_3" value="benar"><span>Benar</span></label>
+            <label><input type="radio" name="BS_3" value="salah"><span>Salah</span></label>
+          </div>
+        </div>
+
+        <div class="question">
+          <div class="q-text">4. ALU (Arithmetic Logic Unit) adalah komponen CPU yang bertugas melakukan perhitungan aritmatika dan operasi logika.</div>
+          <div class="options">
+            <label><input type="radio" name="BS_4" value="benar"><span>Benar</span></label>
+            <label><input type="radio" name="BS_4" value="salah"><span>Salah</span></label>
+          </div>
+        </div>
+
+        <div class="question">
+          <div class="q-text">5. Cyberbullying hanya terjadi di media sosial dan tidak bisa terjadi melalui email atau pesan teks.</div>
+          <div class="options">
+            <label><input type="radio" name="BS_5" value="benar"><span>Benar</span></label>
+            <label><input type="radio" name="BS_5" value="salah"><span>Salah</span></label>
+          </div>
+        </div>
+      </div>
+
+      <!-- BAGIAN D: MENJODOHKAN -->
+      <div class="form-card">
+        <h3>🔗 Bagian D – Menjodohkan (5 soal × 6 poin)</h3>
+        <p class="tip-box" style="margin-top:0;padding:.8rem;font-size:.9rem;">💡 Cocokkan istilah di kiri dengan definisi di kanan!</p>
+
+        <div class="question">
+          <div class="q-text">Jodohkan istilah berikut dengan definisi yang tepat!</div>
+          <div class="matching-grid">
+            <div class="matching-item">
+              <label>1. CPU</label>
+              <select name="Match_1" required>
+                <option value="">-- Pilih Definisi --</option>
+                <option value="a">Otak komputer yang memproses data</option>
+                <option value="b">Memori sementara yang volatile</option>
+                <option value="c">Perangkat untuk menampilkan output</option>
+                <option value="d">Perangkat untuk memasukkan data</option>
+                <option value="e">Penyimpanan permanen non-volatile</option>
+              </select>
+            </div>
+            <div class="matching-item">
+              <label>2. RAM</label>
+              <select name="Match_2" required>
+                <option value="">-- Pilih Definisi --</option>
+                <option value="a">Otak komputer yang memproses data</option>
+                <option value="b">Memori sementara yang volatile</option>
+                <option value="c">Perangkat untuk menampilkan output</option>
+                <option value="d">Perangkat untuk memasukkan data</option>
+                <option value="e">Penyimpanan permanen non-volatile</option>
+              </select>
+            </div>
+            <div class="matching-item">
+              <label>3. Monitor</label>
+              <select name="Match_3" required>
+                <option value="">-- Pilih Definisi --</option>
+                <option value="a">Otak komputer yang memproses data</option>
+                <option value="b">Memori sementara yang volatile</option>
+                <option value="c">Perangkat untuk menampilkan output</option>
+                <option value="d">Perangkat untuk memasukkan data</option>
+                <option value="e">Penyimpanan permanen non-volatile</option>
+              </select>
+            </div>
+            <div class="matching-item">
+              <label>4. Keyboard</label>
+              <select name="Match_4" required>
+                <option value="">-- Pilih Definisi --</option>
+                <option value="a">Otak komputer yang memproses data</option>
+                <option value="b">Memori sementara yang volatile</option>
+                <option value="c">Perangkat untuk menampilkan output</option>
+                <option value="d">Perangkat untuk memasukkan data</option>
+                <option value="e">Penyimpanan permanen non-volatile</option>
+              </select>
+            </div>
+            <div class="matching-item">
+              <label>5. Hard Disk</label>
+              <select name="Match_5" required>
+                <option value="">-- Pilih Definisi --</option>
+                <option value="a">Otak komputer yang memproses data</option>
+                <option value="b">Memori sementara yang volatile</option>
+                <option value="c">Perangkat untuk menampilkan output</option>
+                <option value="d">Perangkat untuk memasukkan data</option>
+                <option value="e">Penyimpanan permanen non-volatile</option>
+              </select>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- HASIL -->
+      <div class="results" id="results">
+        <div style="font-size:1.1rem;">📊 Hasil Ujian Tengah Semester</div>
+        <div class="big-score" id="bigScore">0</div>
+        <div class="breakdown" id="breakdown">Total: 0/200</div>
+        <div class="breakdown" style="margin-top:.5rem;font-size:.85rem;opacity:.8;">*Skor dihitung otomatis dari semua bagian.</div>
+      </div>
+
+      <!-- AREA KIRIM -->
+      <div class="submit-area">
+        <button type="submit" class="btn btn-success" id="submitBtn">✉️ KIRIM JAWABAN & LIHAT HASIL</button>
+        <button type="button" class="btn btn-primary" onclick="window.print()">📥 UNDUH PDF LENGKAP</button>
+        <button type="button" class="btn btn-secondary" onclick="downloadScore()">📊 UNDUH SKOR SAJA</button>
+        <button type="button" class="btn btn-danger" onclick="resetForm()">🔄 MULAI ULANG</button>
+        <p class="note">Jawaban akan dikirim ke email guru (Yelfiyani, S.Pd., Gr) via formSubmit.co dan tampil sebagai pesan email terformat rapi.</p>
+      </div>
+    </form>
+  </div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer>
+  <div class="container">
+    <p>© 2026 Yelfiyani, S.Pd., Gr — SMP IT ABI CENTER</p>
+    <p>📧 <a href="mailto:yelfiyani171@guru.sma.belajar.id">yelfiyani171@guru.sma.belajar.id</a></p>
+    <p style="margin-top:1rem;font-style:italic;opacity:.8;">"Ujian adalah kesempatan untuk menunjukkan pemahaman — kerjakan dengan jujur dan percaya diri."</p>
+  </div>
+</footer>
+
+<!-- ================= SCRIPT UJI FORMATIF ================= -->
+<script>
+// Kunci jawaban Bagian A (Pilihan Ganda)
+const ANSWER_KEY_PG = {
+  PG_1:'b', PG_2:'b', PG_3:'b', PG_4:'c', PG_5:'b',
+  PG_6:'b', PG_7:'a', PG_8:'b', PG_9:'d', PG_10:'b',
+  PG_11:'c', PG_12:'a', PG_13:'c', PG_14:'c', PG_15:'b',
+  PG_16:'b', PG_17:'b', PG_18:'b', PG_19:'b', PG_20:'a'
+};
+
+// Kunci jawaban Bagian B (Pilihan Ganda Kompleks) - multiple answers
+const ANSWER_KEY_PGK = {
+  PGK_1: ['a','c','e'],
+  PGK_2: ['a','c','d'],
+  PGK_3: ['a','b','d'],
+  PGK_4: ['a','b','c','d'],
+  PGK_5: ['a','b','c'],
+  PGK_6: ['a','b','d','e'],
+  PGK_7: ['a','b','d','e'],
+  PGK_8: ['a','b','c','d'],
+  PGK_9: ['a','b','c'],
+  PGK_10: ['a','b','c','d']
+};
+
+// Kunci jawaban Bagian C (Benar/Salah)
+const ANSWER_KEY_BS = {
+  BS_1: 'benar',
+  BS_2: 'salah',
+  BS_3: 'salah',
+  BS_4: 'benar',
+  BS_5: 'salah'
+};
+
+// Kunci jawaban Bagian D (Menjodohkan)
+const ANSWER_KEY_MATCH = {
+  Match_1: 'a',
+  Match_2: 'b',
+  Match_3: 'c',
+  Match_4: 'd',
+  Match_5: 'e'
+};
+
+// Hitung skor Bagian A (PG)
+function hitungSkorPG(){
+  let skor = 0;
+  for(let i=1;i<=20;i++){
+    const key='PG_'+i;
+    const sel=document.querySelector('input[name="'+key+'"]:checked');
+    const val=sel?sel.value:'';
+    if(val===ANSWER_KEY_PG[key]) skor+=5;
+  }
+  return skor;
+}
+
+// Hitung skor Bagian B (PG Kompleks)
+function hitungSkorPGK(){
+  let skor = 0;
+  for(let i=1;i<=10;i++){
+    const key='PGK_'+i;
+    const selected = Array.from(document.querySelectorAll('input[name="'+key+'"]:checked')).map(cb=>cb.value);
+    const correct = ANSWER_KEY_PGK[key];
+    // Skor penuh jika semua jawaban benar terpilih dan tidak ada yang salah
+    const allCorrect = correct.every(ans=>selected.includes(ans)) && selected.every(sel=>correct.includes(sel));
+    if(allCorrect) skor+=5;
+  }
+  return skor;
+}
+
+// Hitung skor Bagian C (Benar/Salah)
+function hitungSkorBS(){
+  let skor = 0;
+  for(let i=1;i<=5;i++){
+    const key='BS_'+i;
+    const sel=document.querySelector('input[name="'+key+'"]:checked');
+    const val=sel?sel.value:'';
+    if(val===ANSWER_KEY_BS[key]) skor+=4;
+  }
+  return skor;
+}
+
+// Hitung skor Bagian D (Menjodohkan)
+function hitungSkorMatch(){
+  let skor = 0;
+  for(let i=1;i<=5;i++){
+    const key='Match_'+i;
+    const sel=document.querySelector('select[name="'+key+'"]');
+    const val=sel?sel.value:'';
+    if(val===ANSWER_KEY_MATCH[key]) skor+=6;
+  }
+  return skor;
+}
+
+// Tampilkan hasil
+function tampilkanHasil(){
+  const skorPG = hitungSkorPG();
+  const skorPGK = hitungSkorPGK();
+  const skorBS = hitungSkorBS();
+  const skorMatch = hitungSkorMatch();
+  const total = skorPG + skorPGK + skorBS + skorMatch;
+  
+  const res=document.getElementById('results');
+  document.getElementById('bigScore').textContent=total;
+  document.getElementById('breakdown').textContent=`PG: ${skorPG}/100 | PGK: ${skorPGK}/50 | B/S: ${skorBS}/20 | Match: ${skorMatch}/30 | Total: ${total}/200`;
+  res.classList.add('show');
+  res.scrollIntoView({behavior:'smooth',block:'center'});
+  return total;
+}
+
+// Sebelum submit
+document.getElementById('ujianForm').addEventListener('submit', function(e){
+  const nama=document.getElementById('nama').value.trim();
+  const nis=document.getElementById('nis').value.trim();
+  const kelas=document.getElementById('kelas').value;
+  if(!nama||!nis||!kelas){alert('⚠️ Lengkapi Data Siswa terlebih dahulu!');e.preventDefault();return;}
+
+  // Hitung skor
+  const skorPG = hitungSkorPG();
+  const skorPGK = hitungSkorPGK();
+  const skorBS = hitungSkorBS();
+  const skorMatch = hitungSkorMatch();
+  const total = skorPG + skorPGK + skorBS + skorMatch;
+
+  // Isi field tersembunyi untuk email
+  ensureHidden('Skor_PG', skorPG+' / 100');
+  ensureHidden('Skor_PG_Kompleks', skorPGK+' / 50');
+  ensureHidden('Skor_Benar_Salah', skorBS+' / 20');
+  ensureHidden('Skor_Menjodohkan', skorMatch+' / 30');
+  ensureHidden('Total_Skor', total+' / 200');
+
+  // Tampilkan hasil
+  tampilkanHasil();
+
+  // Validasi PG
+  for(let i=1;i<=20;i++){
+    if(!document.querySelector('input[name="PG_'+i+'"]:checked')){
+      alert('⚠️ Bagian A: Soal '+i+' belum dijawab!');e.preventDefault();return;
+    }
+  }
+  // Validasi PGK
+  for(let i=1;i<=10;i++){
+    if(document.querySelectorAll('input[name="PGK_'+i+'"]:checked').length===0){
+      alert('⚠️ Bagian B: Soal '+i+' belum dijawab!');e.preventDefault();return;
+    }
+  }
+  // Validasi BS
+  for(let i=1;i<=5;i++){
+    if(!document.querySelector('input[name="BS_'+i+'"]:checked')){
+      alert('⚠️ Bagian C: Soal '+i+' belum dijawab!');e.preventDefault();return;
+    }
+  }
+  // Validasi Match
+  for(let i=1;i<=5;i++){
+    if(!document.querySelector('select[name="Match_'+i+'"]').value){
+      alert('⚠️ Bagian D: Soal '+i+' belum dijodohkan!');e.preventDefault();return;
+    }
+  }
+});
+
+function ensureHidden(name,value){
+  let f=document.querySelector('input[name="'+name+'"]');
+  if(!f){f=document.createElement('input');f.type='hidden';f.name=name;document.getElementById('ujianForm').appendChild(f);}
+  f.value=value;
+}
+
+// Unduh skor
+function downloadScore(){
+  const nama=document.getElementById('nama').value||'Siswa';
+  const nis=document.getElementById('nis').value||'-';
+  const kelas=document.getElementById('kelas').value||'-';
+  const skorPG = hitungSkorPG();
+  const skorPGK = hitungSkorPGK();
+  const skorBS = hitungSkorBS();
+  const skorMatch = hitungSkorMatch();
+  const total = skorPG + skorPGK + skorBS + skorMatch;
+  
+  const isi='HASIL UJIAN TENGAH SEMESTER (UTS) - INFORMATIKA KELAS 8\n'+
+    '========================================\n'+
+    'Nama  : '+nama+'\nNIS : '+nis+'\nKelas : '+kelas+'\n'+
+    'Bagian A (PG): '+skorPG+' / 100\n'+
+    'Bagian B (PG Kompleks): '+skorPGK+' / 50\n'+
+    'Bagian C (Benar/Salah): '+skorBS+' / 20\n'+
+    'Bagian D (Menjodohkan): '+skorMatch+' / 30\n'+
+    'TOTAL SKOR: '+total+' / 200\n'+
+    'Institusi : SMP IT ABI CENTER\n'+
+    'Guru      : Yelfiyani, S.Pd., Gr\n';
+  const blob=new Blob([isi],{type:'text/plain;charset=utf-8'});
+  const a=document.createElement('a');a.href=URL.createObjectURL(blob);
+  a.download='Skor_UTS_'+nama.replace(/\s/g,'_')+'.txt';a.click();
+}
+
+// Reset
+function resetForm(){
+  if(confirm('Yakin ingin memulai ulang? Semua jawaban akan dihapus.')){
+    document.getElementById('ujianForm').reset();
+    document.getElementById('results').classList.remove('show');
+  }
+}
+</script>
+
+</body>
+</html>

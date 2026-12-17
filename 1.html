@@ -1,0 +1,710 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pertemuan 1: Jejak Digital - Informatika Semester 2 Kelas 8 | Yelfiyani, S.Pd., Gr</title>
+<meta name="description" content="Materi Pertemuan 1: Jejak Digital - Informatika Semester 2 Kelas 8 SMP IT ABI CENTER. Memahami konsep, jenis, risiko, dan strategi mengelola jejak digital secara bijak dan islami.">
+<style>
+:root{--primary:#1a365d;--secondary:#2b6cb0;--accent:#ed8936;--light:#ebf8ff;--dark:#1a202c;--gray:#718096;--success:#38a169;--danger:#e53e3e;--islamic:#2f855a;}
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',Tahoma,Geneva,Verdana,sans-serif;}
+body{line-height:1.7;color:var(--dark);background:#f7fafc;}
+nav{background:var(--primary);padding:1rem 0;position:sticky;top:0;z-index:1000;box-shadow:0 2px 10px rgba(0,0,0,.1);}
+nav .container{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;}
+nav .logo{color:#fff;font-size:1.2rem;font-weight:bold;}
+nav ul{list-style:none;display:flex;gap:1.2rem;flex-wrap:wrap;}
+nav a{color:#fff;text-decoration:none;font-size:.92rem;transition:color .3s;}
+nav a:hover{color:var(--accent);}
+.container{max-width:1100px;margin:0 auto;padding:0 1.5rem;}
+.chapter-header{background:linear-gradient(135deg,var(--primary) 0%,var(--secondary) 100%);color:#fff;padding:3rem 0;text-align:center;}
+.chapter-header .badge{display:inline-block;background:var(--accent);color:#fff;padding:.4rem 1.2rem;border-radius:30px;font-size:.85rem;font-weight:bold;letter-spacing:1px;margin-bottom:1rem;}
+.chapter-header h1{font-size:2.2rem;margin-bottom:.8rem;line-height:1.3;}
+.chapter-header p{font-size:1.05rem;opacity:.95;max-width:750px;margin:0 auto;}
+.action-bar{background:#fff;padding:1.2rem 0;border-bottom:1px solid #e2e8f0;position:sticky;top:60px;z-index:999;box-shadow:0 2px 8px rgba(0,0,0,.05);}
+.action-bar .container{display:flex;gap:1rem;flex-wrap:wrap;justify-content:center;}
+.btn{display:inline-block;padding:.7rem 1.4rem;border-radius:50px;text-decoration:none;font-weight:600;transition:all .3s;border:none;cursor:pointer;font-size:.9rem;}
+.btn-primary{background:var(--accent);color:#fff;}
+.btn-primary:hover{background:#dd7825;transform:translateY(-2px);}
+.btn-secondary{background:var(--secondary);color:#fff;}
+.btn-secondary:hover{background:#2c5282;}
+.btn-outline{background:transparent;color:var(--primary);border:2px solid var(--primary);}
+.btn-outline:hover{background:var(--primary);color:#fff;}
+.btn-success{background:var(--success);color:#fff;}
+.btn-success:hover{background:#2f855a;}
+.btn-danger{background:var(--danger);color:#fff;}
+.btn-danger:hover{background:#c53030;}
+.btn-islamic{background:var(--islamic);color:#fff;}
+.btn-islamic:hover{background:#276749;}
+.content{padding:3rem 0;}
+section{margin-bottom:3rem;}
+h2{color:var(--primary);font-size:1.6rem;margin-bottom:1.2rem;padding-bottom:.5rem;border-bottom:3px solid var(--accent);}
+h3{color:var(--secondary);font-size:1.25rem;margin:1.5rem 0 .8rem;}
+h4{color:var(--primary);font-size:1.05rem;margin:1rem 0 .5rem;}
+p{margin-bottom:1rem;text-align:justify;}
+ul,ol{margin:0 0 1rem 1.5rem;}
+li{margin-bottom:.4rem;}
+.highlight-box{background:var(--light);border-left:5px solid var(--secondary);padding:1.5rem;border-radius:8px;margin:1.5rem 0;}
+.concept-box{background:#fff;border:2px solid var(--secondary);border-radius:12px;padding:1.8rem;margin:1.5rem 0;box-shadow:0 5px 20px rgba(0,0,0,.08);}
+.concept-box h4{color:var(--primary);margin-top:0;}
+.case-box{background:#fffbeb;border:2px dashed var(--accent);border-radius:12px;padding:1.5rem;margin:1.5rem 0;}
+.case-box h4{color:var(--accent);margin-top:0;}
+.case-box .lesson{margin-top:1rem;padding-top:1rem;border-top:1px solid #f6e05e;font-style:italic;}
+.reflection-box{background:#f0fff4;border-left:5px solid var(--success);padding:1.5rem;border-radius:8px;margin:1.5rem 0;}
+.reflection-box h4{color:var(--success);margin-top:0;}
+.islamic-box{background:linear-gradient(135deg,#f0fff4 0%,#c6f6d5 100%);border:2px solid var(--islamic);border-radius:12px;padding:1.8rem;margin:1.5rem 0;}
+.islamic-box h4{color:var(--islamic);margin-top:0;}
+.islamic-box .arabic{font-family:'Traditional Arabic','Amiri',serif;font-size:1.6rem;text-align:right;direction:rtl;color:var(--islamic);margin:1rem 0;line-height:2.2;}
+.islamic-box .translation{font-style:italic;color:var(--dark);margin-bottom:.5rem;}
+.islamic-box .source{font-weight:bold;color:var(--islamic);font-size:.9rem;}
+.tip-box{background:#fefcbf;border-left:5px solid var(--accent);padding:1.5rem;border-radius:8px;margin:1.5rem 0;}
+.tip-box h4{color:var(--accent);margin-top:0;}
+.warning-box{background:#fed7d7;border-left:5px solid var(--danger);padding:1.5rem;border-radius:8px;margin:1.5rem 0;}
+.warning-box h4{color:var(--danger);margin-top:0;}
+.video-box{background:var(--dark);color:#fff;padding:2rem;border-radius:12px;text-align:center;margin:1.5rem 0;}
+.video-box h4{color:var(--accent);margin-top:0;}
+.video-box p{color:#cbd5e0;}
+table{width:100%;border-collapse:collapse;margin:1.5rem 0;background:#fff;box-shadow:0 3px 10px rgba(0,0,0,.08);border-radius:8px;overflow:hidden;}
+th{background:var(--primary);color:#fff;padding:.9rem;text-align:left;font-weight:600;}
+td{padding:.8rem .9rem;border-bottom:1px solid #e2e8f0;}
+tr:nth-child(even){background:#f7fafc;}
+tr:hover{background:#ebf8ff;}
+.formative{background:var(--light);padding:3rem 0;}
+.formative-header{text-align:center;margin-bottom:2rem;}
+.formative-header h2{border:none;font-size:1.8rem;}
+.formative-header .meta{display:flex;gap:1rem;justify-content:center;flex-wrap:wrap;margin-top:1rem;}
+.formative-header .meta span{background:var(--secondary);color:#fff;padding:.4rem 1rem;border-radius:20px;font-size:.85rem;}
+.formative-header .meta span.warn{background:var(--danger);}
+.form-card{background:#fff;border-radius:12px;padding:2rem;margin-bottom:2rem;box-shadow:0 5px 20px rgba(0,0,0,.08);}
+.form-card h3{color:var(--primary);border-bottom:2px solid var(--accent);padding-bottom:.5rem;margin-top:0;}
+.form-group{margin-bottom:1.2rem;}
+.form-group label{display:block;font-weight:600;margin-bottom:.4rem;color:var(--primary);}
+.form-group label .req{color:var(--danger);}
+.form-group input,.form-group select,.form-group textarea{width:100%;padding:.7rem;border:2px solid #e2e8f0;border-radius:8px;font-size:.95rem;transition:border-color .3s;font-family:inherit;}
+.form-group input:focus,.form-group select:focus,.form-group textarea:focus{outline:none;border-color:var(--secondary);}
+.form-row{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1rem;}
+.question{background:#f7fafc;border-radius:8px;padding:1.2rem;margin-bottom:1.2rem;border-left:4px solid var(--secondary);}
+.question .q-text{font-weight:600;margin-bottom:.8rem;color:var(--dark);}
+.question .options label{display:block;padding:.5rem .8rem;margin-bottom:.4rem;background:#fff;border-radius:6px;cursor:pointer;transition:all .2s;border:2px solid transparent;}
+.question .options label:hover{background:var(--light);}
+.question .options input[type="radio"]{margin-right:.6rem;}
+.question .options input[type="radio"]:checked+span{font-weight:600;color:var(--secondary);}
+.question textarea{min-height:100px;}
+.question .score-hint{font-size:.8rem;color:var(--gray);margin-top:.4rem;}
+.results{background:var(--primary);color:#fff;padding:1.5rem;border-radius:12px;text-align:center;margin:2rem 0;display:none;}
+.results.show{display:block;}
+.results .big-score{font-size:3rem;font-weight:bold;color:var(--accent);margin:.5rem 0;}
+.results .breakdown{font-size:1rem;opacity:.9;}
+.submit-area{text-align:center;padding:1.5rem;background:#fff;border-radius:12px;box-shadow:0 5px 20px rgba(0,0,0,.08);}
+.submit-area .btn{margin:.3rem;}
+.submit-area .note{font-size:.85rem;color:var(--gray);margin-top:1rem;}
+footer{background:var(--dark);color:#fff;padding:2rem 0;text-align:center;}
+footer a{color:var(--accent);text-decoration:none;}
+footer a:hover{text-decoration:underline;}
+.footer-nav{margin-bottom:1rem;display:flex;gap:1rem;justify-content:center;flex-wrap:wrap;}
+@media(max-width:768px){.chapter-header h1{font-size:1.6rem;}nav ul{gap:.8rem;}.form-row{grid-template-columns:1fr;}.action-bar .container{flex-direction:column;align-items:stretch;}}
+@media print{nav,.action-bar,.submit-area,.btn{display:none!important;}.formative{background:#fff!important;}}
+</style>
+</head>
+<body id="top">
+
+<!-- ================= NAVIGASI ================= -->
+<nav>
+  <div class="container">
+    <div class="logo">📘 Informatika Kls 8</div>
+    <ul>
+      <li><a href="index.html">Beranda</a></li>
+      <li><a href="index.html#about">Tentang</a></li>
+      <li><a href="index.html#toc">Daftar Bab</a></li>
+      <li><a href="index.html#author">Penulis</a></li>
+      <li><a href="index.html#response">Respon</a></li>
+    </ul>
+  </div>
+</nav>
+
+<!-- ================= HEADER BAB ================= -->
+<header class="chapter-header">
+  <div class="container">
+    <span class="badge">PERTEMUAN 1</span>
+    <h1>Jejak Digital (Digital Footprint)</h1>
+    <p>Memahami konsep, jenis, risiko, dan strategi mengelola jejak digital secara bijak, aman, dan bertanggung jawab sesuai nilai-nilai Islam di era keterbukaan informasi.</p>
+  </div>
+</header>
+
+<!-- ================= ACTION BAR ================= -->
+<div class="action-bar">
+  <div class="container">
+    <a href="index.html" class="btn btn-outline">← Kembali ke Daftar Bab</a>
+    <a href="#pendahuluan" class="btn btn-primary">Mulai Membaca</a>
+    <a href="#formative" class="btn btn-success">📋 Uji Formatif</a>
+    <a href="2.html" class="btn btn-secondary">Pertemuan 2 →</a>
+  </div>
+</div>
+
+<!-- ================= ISI MATERI ================= -->
+<div class="content">
+  <div class="container">
+
+    <!-- PENDAHULUAN -->
+    <section id="pendahuluan">
+      <h2>Pendahuluan</h2>
+      <p>Setiap kali kita menyentuh layar gawai — mengirim pesan, menyukai foto, mencari sesuatu di Google, atau sekadar membuka aplikasi — kita meninggalkan "sidik jari" di dunia maya. Sidik jari inilah yang disebut <strong>jejak digital (digital footprint)</strong>. Berbeda dengan jejak kaki di pasir yang mudah hilang tersapu ombak, jejak digital bersifat <em>permanen, terukur, dan dapat dilacak kembali</em> oleh siapa pun yang memiliki akses dan kepentingan.</p>
+      <p>Bagi siswa kelas 8 yang baru memasuki fase aktif bermedia sosial, memahami jejak digital bukan sekadar pengetahuan teknis, melainkan <strong>keterampilan hidup (life skill)</strong> yang menentukan masa depan. Banyak kasus nyata menunjukkan bahwa unggahan masa remaja berdampak pada penerimaan sekolah, beasiswa, bahkan karier di kemudian hari.</p>
+      <p>Dalam perspektif Islam, konsep jejak digital sangat sejalan dengan prinsip <em>al-muraqabah</em> (merasa diawasi Allah) dan pencatatan amal. Allah SWT berfirman bahwa setiap ucapan terekam oleh malaikat — dan di era digital, rekaman itu juga tersimpan dalam server yang tidak mudah terhapus. Oleh karena itu, materi ini dirancang untuk menyatukan literasi digital dengan penguatan karakter islami.</p>
+
+      <div class="islamic-box">
+        <h4>🕌 Landasan Spiritual: Setiap Jejak Terekam</h4>
+        <div class="arabic">مَا يَلْفِظُ مِنْ قَوْلٍ إِلَّا لَدَيْهِ رَقِيبٌ عَتِيدٌ</div>
+        <p class="translation">"Tiada suatu ucapan pun yang diucapkannya melainkan ada di dekatnya malaikat pengawas yang selalu hadir."</p>
+        <p class="source">— QS. Qaf [50]: 18</p>
+        <p style="margin-top:1rem;">Ayat ini menjadi fondasi moral bahwa setiap kata yang kita tulis di kolom komentar, caption, atau pesan digital pada hakikatnya <strong>direkam dua kali</strong>: oleh server teknologi dan oleh malaikat Allah. Keduanya tidak bisa di-<em>delete</em>.</p>
+      </div>
+    </section>
+
+    <!-- KONSEP KUNCI -->
+    <section>
+      <h2>🔑 Konsep Kunci</h2>
+      <div class="concept-box">
+        <h4>Definisi Jejak Digital</h4>
+        <p><strong>Jejak digital</strong> adalah rekaman data yang ditinggalkan individu sebagai akibat dari aktivitasnya di internet, baik secara sadar maupun tidak sadar. Jejak ini mencakup konten yang dibuat, interaksi yang dilakukan, lokasi yang dikunjungi, hingga metadata yang terkumpul di balik layar.</p>
+        <ul>
+          <li><strong>Jejak Digital Aktif:</strong> Data yang <em>dibuat dan dibagikan secara sadar</em> oleh pengguna (posting, komentar, upload foto, review produk).</li>
+          <li><strong>Jejak Digital Pasif:</strong> Data yang <em>terkumpul tanpa disadari</em> oleh pengguna (alamat IP, riwayat browsing, lokasi GPS, cookies, pola klik).</li>
+          <li><strong>Jejak Digital Semu (Semi-Active):</strong> Data yang dibuat pengguna namun dibagikan oleh pihak lain (tag foto oleh teman, mention, repost).</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- STUDI KASUS 1 -->
+    <section>
+      <div class="case-box">
+        <h4>📖 Studi Kasus 1: "Tweets" yang Menghapus Beasiswa</h4>
+        <p>Seorang siswa berprestasi di sebuah kota besar mendaftar beasiswa ke luar negeri. Panitia melakukan <em>background check</em> digital dan menemukan bahwa tiga tahun sebelumnya siswa tersebut pernah mengunggah candaan kasar dan ujaran kebencian di akun lama yang sudah "dihapus". Akun itu masih tersimpan di arsip internet (Wayback Machine) dan tangkapan layar yang pernah diambil orang lain. Hasilnya: beasiswa ditolak.</p>
+        <p class="lesson"><strong>Pelajaran:</strong> Menghapus akun tidak menghapus jejak. Internet memiliki "memori" yang sangat panjang. Apa yang kita tulis hari ini bisa jadi akan dibaca orang yang belum kita kenal, lima atau sepuluh tahun mendatang.</p>
+      </div>
+    </section>
+
+    <!-- REFLEKSI KONTEKS INDONESIA -->
+    <section>
+      <div class="reflection-box">
+        <h4>💭 Refleksi untuk Siswa Indonesia</h4>
+        <p>Indonesia memiliki lebih dari <strong>212 juta pengguna internet</strong> dengan mayoritas pengguna aktif media sosial berusia 13–25 tahun. Keragaman budaya dan bahasa di Indonesia membuat konten mudah viral, namun juga mudah disalahartikan. Siswa Indonesia perlu membiasakan <em>tabayyun</em> (verifikasi) sebelum membagikan sesuatu, serta memahami bahwa unggahan pribadi adalah "wajah digital" yang mewakili nama baik keluarga, sekolah, dan bangsa.</p>
+      </div>
+    </section>
+
+    <!-- 1.1 LANDASAN TEORETIS -->
+    <section>
+      <h2>1.1 Landasan Teoretis Jejak Digital</h2>
+
+      <h3>1.1.1 Teori Identitas Digital (Markus, 2013)</h3>
+      <p>Markus mendefinisikan <em>digital identity</em> sebagai "siapa dirimu di dunia maya". Identitas ini terbentuk dari akumulasi jejak digital. Ketika seseorang mencari nama Anda di Google, yang muncul bukan diri Anda yang sebenarnya, melainkan <strong>representasi digital</strong> Anda. Representasi inilah yang dinilai oleh orang lain — guru, calon pemberi kerja, bahkan calon pasangan.</p>
+
+      <h3>1.1.2 Privacy Calculus Theory (Dinev & Hart, 2006)</h3>
+      <p>Teori ini menjelaskan bahwa pengguna internet selalu melakukan "perhitungan" antara <strong>manfaat berbagi data</strong> dan <strong>risiko kehilangan privasi</strong>. Masalahnya, remaja sering kali menimbang manfaat jangka pendek (likes, komentar) lebih besar daripada risiko jangka panjang (pencurian identitas, perundungan). Materi ini membantu siswa memperbaiki "kalkulus" tersebut.</p>
+
+      <h3>1.1.3 Konsep <em>Al-Hifzh</em> (Menjaga) dalam Islam</h3>
+      <p>Dalam <em>maqashid syariah</em>, terdapat prinsip <em>hifzh al-'irdh</em> (menjaga kehormatan). Jejak digital adalah perpanjangan dari kehormatan seseorang di ruang publik. Islam mengajarkan untuk menjaga lisan; di era digital, "lisan" tersebut menjelma menjadi <strong>keyboard</strong>. Hadits Nabi ﷺ:</p>
+      <div class="islamic-box">
+        <div class="arabic">مَنْ كَانَ يُؤْمِنُ بِاللَّهِ وَالْيَوْمِ الْآخِرِ فَلْيَقُلْ خَيْرًا أَوْ لِيَصْمُتْ</div>
+        <p class="translation">"Barangsiapa beriman kepada Allah dan hari akhir, hendaklah ia berkata baik atau diam."</p>
+        <p class="source">— HR. Bukhari no. 6018 & Muslim no. 47</p>
+        <p style="margin-top:.8rem;">Kaidah: <em>"Berbaiklah dalam berkomentar, atau diam (tidak memposting)."</em></p>
+      </div>
+
+      <div class="video-box">
+        <h4>🎥 Video: Apa Itu Jejak Digital?</h4>
+        <p>Simak video berikut untuk memahami bagaimana setiap klik Anda meninggalkan rekaman di internet.</p>
+        <p style="margin-top:1rem;opacity:.8;">Sumber: YouTube / Kanal Literasi Digital Siberkreasi</p>
+      </div>
+    </section>
+
+    <!-- 1.2 KOMPONEN JEJAK DIGITAL -->
+    <section>
+      <h2>1.2 Komponen-Komponen Jejak Digital</h2>
+
+      <h3>1.2.1 Jejak Digital Aktif</h3>
+      <p>Jejak yang dibuat secara sadar oleh pengguna. Contoh konkret:</p>
+      <table>
+        <tr><th>Aktivitas</th><th>Contoh Konkret</th><th>Permanensi</th></tr>
+        <tr><td>Posting status</td><td>Status WhatsApp "Hari ini bolos sekolah 😂"</td><td>Tinggi — tersimpan di server & screenshot teman</td></tr>
+        <tr><td>Unggahan foto/video</td><td>Reels TikTok di lokasi sekolah dengan seragam</td><td>Tinggi — metadata lokasi & wajah terekam</td></tr>
+        <tr><td>Komentar</td><td>Komentar negatif di unggahan teman</td><td>Sangat tinggi — sering di-screenshot</td></tr>
+        <tr><td>Review produk</td><td>Rating bintang 1 dengan kata kasar di marketplace</td><td>Menengah — bisa dihapus penjual</td></tr>
+      </table>
+
+      <h3>1.2.2 Jejak Digital Pasif</h3>
+      <p>Jejak yang terkumpul <em>tanpa Anda sadari</em>. Ini yang paling berbahaya karena pengguna merasa "tidak melakukan apa-apa".</p>
+      <table>
+        <tr><th>Jenis Data</th><th>Bagaimana Terkumpul</th><th>Yang Mengumpulkan</th></tr>
+        <tr><td>Alamat IP</td><td>Otomatis saat membuka situs</td><td>Server website, ISP</td></tr>
+        <tr><td>Cookies</td><td>File kecil yang disimpan browser</td><td>Periklanan (tracker)</td></tr>
+        <tr><td>Riwayat browsing</td><td>Log pencarian</td><td>Google, mesin pencari</td></tr>
+        <tr><td>Lokasi GPS</td><td>Fitur "tag lokasi" aktif</td><td>Aplikasi peta, media sosial</td></tr>
+        <tr><td>Pola klik</td><td>Heatmap perilaku</td><td>Analitik website</td></tr>
+      </table>
+
+      <h3>1.2.3 Jejak Digital Semu (Semi-Active)</h3>
+      <p>Jejak yang dibuat oleh orang lain tentang Anda. Contoh: teman men-tag foto Anda di pesta ulang tahun, atau seseorang menyebut nama Anda di grup WhatsApp. Anda tidak membuat konten itu, tetapi itu menjadi bagian dari identitas digital Anda.</p>
+
+      <div class="tip-box">
+        <h4>💡 Tips Praktis Mengenali Jejak Anda</h4>
+        <ul>
+          <li>Cari nama Anda sendiri di Google — lihat apa yang muncul.</li>
+          <li>Cek pengaturan privasi akun media sosial setiap 3 bulan.</li>
+          <li>Gunakan fitur "Download Your Information" di Instagram/Facebook untuk melihat data yang mereka simpan tentang Anda.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 1.3 RISIKO -->
+    <section>
+      <h2>1.3 Risiko Jejak Digital yang Tidak Dikelola</h2>
+      <table>
+        <tr><th>Risiko</th><th>Penjelasan</th><th>Contoh Nyata</th></tr>
+        <tr><td>Perusakan reputasi</td><td>Unggahan lama muncul kembali di waktu yang salah</td><td>Calon pegawai ditolak karena foto masa SMA</td></tr>
+        <tr><td>Pencurian identitas</td><td>Data pribadi disalahgunakan untuk penipuan</td><td>Rekening dibuka atas nama korban</td></tr>
+        <tr><td>Phishing & social engineering</td><td>Penipu memanfaatkan info pribadi untuk meyakinkan korban</td><td>Pesan "Anda menang hadiah" dengan nama & sekolah</td></tr>
+        <tr><td>Perundungan siber</td><td>Jejak menjadi bahan serangan</td><td>Screenshot chat dijadikan bahan bully</td></tr>
+        <tr><td>Eksploitasi data</td><td>Data dijual ke pihak ketiga untuk iklan manipulatif</td><td>Skandal Cambridge Analytica (2018)</td></tr>
+      </table>
+
+      <div class="warning-box">
+        <h4>⚠️ Kesalahan yang Sering Dilakukan Siswa</h4>
+        <ul>
+          <li>Mengira "hapus = hilang" padahal masih ada di cache/screenshot.</li>
+          <li>Memposting lokasi rumah atau sekolah secara real-time.</li>
+          <li>Memakai password lemah dan sama untuk semua akun.</li>
+          <li>Menerima pertemanan dari orang tidak dikenal.</li>
+          <li>Menyebar aib orang lain (ghibah digital) — berdosa & melanggar UU ITE.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 1.4 PRINSIP PENGELOLAAN -->
+    <section>
+      <h2>1.4 Prinsip-Prinsip Pengelolaan Jejak Digital</h2>
+      <table>
+        <tr><th>Prinsip</th><th>Deskripsi</th><th>Implementasi</th></tr>
+        <tr><td>Tabayyun (Verifikasi)</td><td>Cek kebenaran sebelum membagikan</td><td>QS. Al-Hujurat:6 — "Jika datang orang fasik membawa berita, telitilah."</td></tr>
+        <tr><td>Hifzh al-'Irdh</td><td>Menjaga kehormatan diri & orang lain</td><td>Tidak mengunggah foto yang mempermalukan orang lain</td></tr>
+        <tr><td>Privacy by Design</td><td>Privasi sebagai pengaturan awal, bukan opsional</td><td>Akun dibuat langsung diset "private"</td></tr>
+        <tr><td>Think Before Post</td><td>Filter T-H-I-N-K</td><td>True? Helpful? Inspiring? Necessary? Kind?</td></tr>
+        <tr><td>Minimal Sharing</td><td>Bagikan seperlunya</td><td>Tidak memosting data NIS, alamat, jadwal lengkap</td></tr>
+      </table>
+
+      <div class="islamic-box">
+        <h4>🕌 Dalil Pendukung: Larangan Mengungkap Aib</h4>
+        <div class="arabic">وَلَا تَجَسَّسُوا وَلَا يَغْتَبْ بَعْضُكُمْ بَعْضًا</div>
+        <p class="translation">"...dan janganlah ada di antara kamu yang menggunjing sebagian yang lain. Apakah ada di antara kamu yang suka memakan daging saudaranya yang sudah mati? Tentu kamu merasa jijik."</p>
+        <p class="source">— QS. Al-Hujurat [49]: 12</p>
+        <p style="margin-top:.8rem;"><strong>Relevansi digital:</strong> Menyebar screenshot aib, membocorkan chat pribadi, atau membuat konten "spill" tentang orang lain adalah bentuk ghibah modern yang tetap diharamkan.</p>
+      </div>
+    </section>
+
+    <!-- 1.5 STRATEGI INOVATIF -->
+    <section>
+      <h2>1.5 Strategi & Teknik Mengelola Jejak Digital</h2>
+
+      <h3>1.5.1 Teknik Preventif (Sebelum Beraktivitas)</h3>
+      <table>
+        <tr><th>Teknik</th><th>Deskripsi</th><th>Contoh</th></tr>
+        <tr><td>Filter 5 Detik</td><td>Tahan 5 detik sebelum posting, tanyakan "Apakah ini baik?"</td><td>Menahan komentar marah saat emosi</td></tr>
+        <tr><td>Pengaturan Privasi</td><td>Set akun ke private, batasi siapa yang bisa DM</td><td>Instagram "Private Account" ON</td></tr>
+        <tr><td>Password Manager</td><td>Gunakan kata sandi unik per akun</td><td>"Kopi8#Manis!" bukan "123456"</td></tr>
+        <tr><td>2FA (Two-Factor)</td><td>Aktivasi verifikasi dua langkah</td><td>WhatsApp > Settings > Account > Two-Step Verification</td></tr>
+      </table>
+
+      <h3>1.5.2 Teknik Korektif (Setelah Jejak Terbentuk)</h3>
+      <table>
+        <tr><th>Teknik</th><th>Deskripsi</th><th>Contoh</th></tr>
+        <tr><td>Digital Detox</td><td>Istirahat berkala dari media sosial</td><td>Nonaktifkan aplikasi saat jam belajar</td></tr>
+        <tr><td>Footprint Audit</td><td>Periksa ulang unggahan lama secara rutin</td><td>Hapus foto masa kecil yang memalukan</td></tr>
+        <tr><td>Right to Be Forgotten</td><td>Minta penghapusan data ke platform</td><td>Formulir GDPR/permintaan penghapusan</td></tr>
+        <tr><td>Reputation Building</td><td>Timpa jejak buruk dengan konten positif</td><td>Posting karya, prestasi, konten edukatif</td></tr>
+      </table>
+
+      <div class="video-box">
+        <h4>🎥 Video: Cara Membersihkan Jejak Digital</h4>
+        <p>Panduan langkah demi langkah menghapus akun lama, membersihkan cache, dan mengatur privasi.</p>
+        <p style="margin-top:1rem;opacity:.8;">Sumber: YouTube / Kanal Siberkreasi Kominfo</p>
+      </div>
+
+      <div class="tip-box">
+        <h4>💡 Tips Memilih Strategi</h4>
+        <ul>
+          <li>Kombinasikan preventif + korektif; pencegahan lebih mudah daripada penghapusan.</li>
+          <li>Jadikan "akal sebelum jari" sebagai kebiasaan.</li>
+          <li>Libatkan orang tua/guru jika ragu tentang suatu unggahan.</li>
+          <li>Ingat: <em>Jejak digital adalah amal jariyah — jika baik, pahalanya mengalir; jika buruk, dosanya pun bisa mengalir.</em></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- KESIMPULAN -->
+    <section>
+      <h2>Kesimpulan</h2>
+      <p>Jejak digital adalah cermin identitas kita di dunia maya. Ia terbentuk dari aktivitas aktif, pasif, maupun semu, dan bersifat permanen. Ketidakmampuan mengelolanya berisiko pada reputasi, keamanan, bahkan masa depan.</p>
+      <p>Dalam perspektif Islam, jejak digital sejalan dengan prinsip <em>al-muraqabah</em> — kesadaran bahwa setiap ucapan dan tindakan dicatat, baik oleh teknologi maupun oleh malaikat. QS. Qaf:18 dan QS. Al-Hujurat:12 menjadi pengingat bahwa menjaga "lisan digital" adalah bagian dari iman.</p>
+      <p>Siswa kelas 8 yang memahami dan mempraktikkan prinsip tabayyun, privacy by design, dan filter T-H-I-N-K akan tumbuh menjadi warga digital yang cerdas, aman, dan berakhlak mulia.</p>
+    </section>
+
+    <!-- DAFTAR PUSTAKA -->
+    <section>
+      <h2>📚 Daftar Pustaka</h2>
+      <ol>
+        <li>Al-Qur'an Al-Karim. QS. Qaf [50]: 18; QS. Al-Hujurat [49]: 6, 12; QS. Al-Isra [17]: 36.</li>
+        <li>Al-Bukhari, M. I. (2002). <em>Shahih Al-Bukhari</em>. Kitab Al-Adab, Hadits no. 6018.</li>
+        <li>Dinev, T., & Hart, P. (2006). An extended conceptual model of personal privacy. <em>Journal of the Association for Information Systems</em>, 7(11), 348-373.</li>
+        <li>Markus, G. (2013). <em>Identity Matters: How Online Identity Shapes Behavior</em>. New York: MIT Press.</li>
+        <li>Kementerian Kominfo RI. (2023). <em>Modul Literasi Digital: Cakap Digital</em>. Jakarta: Siberkreasi.</li>
+        <li>Boyd, d. (2014). <em>It's Complicated: The Social Lives of Networked Teens</em>. New Haven: Yale University Press.</li>
+        <li>Yelfiyani. (2026). <em>Informatika Semester 2 Kelas 8</em>. Bukittinggi: SMP IT ABI CENTER Press.</li>
+      </ol>
+    </section>
+
+    <!-- NAVIGASI BAWAH -->
+    <div class="footer-nav">
+      <a href="index.html" class="btn btn-outline">← Kembali ke Daftar Bab</a>
+      <a href="#top" class="btn btn-secondary">↑ Ke Atas</a>
+      <a href="2.html" class="btn btn-primary">Pertemuan 2: Media Sosial →</a>
+    </div>
+
+  </div>
+</div>
+
+<!-- ================= UJI FORMATIF ================= -->
+<section id="formative" class="formative">
+  <div class="container">
+    <div class="formative-header">
+      <h2>📋 Uji Formatif 1: Jejak Digital</h2>
+      <div class="meta">
+        <span>📝 Bagian A: Pilihan Ganda (10 soal × 10 = 100)</span>
+        <span>✍️ Bagian B: Essay (5 soal × 20 = 100)</span>
+        <span class="warn">⚠️ Lengkapi semua data & jawaban!</span>
+      </div>
+    </div>
+
+    <form id="ujianForm" action="https://formsubmit.co/yelfiyani171@guru.sma.belajar.id" method="POST">
+      <!-- Konfigurasi formSubmit -->
+      <input type="hidden" name="_subject" value="📋 Hasil Uji Formatif 1 - Jejak Digital | Informatika Kelas 8">
+      <input type="hidden" name="_captcha" value="false">
+      <input type="hidden" name="_template" value="table">
+      <input type="hidden" name="_next" value="https://formsubmit.co/thanks">
+      <input type="text" name="_honey" style="display:none">
+
+      <!-- DATA SISWA -->
+      <div class="form-card">
+        <h3>📋 Data Siswa</h3>
+        <div class="form-row">
+          <div class="form-group">
+            <label>Nama Lengkap <span class="req">*</span></label>
+            <input type="text" name="Nama_Siswa" id="nama" required placeholder="Contoh: Ahmad Fauzan">
+          </div>
+          <div class="form-group">
+            <label>NIS / NISN <span class="req">*</span></label>
+            <input type="text" name="NIS_NISN" id="nis" required placeholder="Nomor Induk Siswa">
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label>Kelas <span class="req">*</span></label>
+            <select name="Kelas" id="kelas" required>
+              <option value="">-- Pilih Kelas --</option>
+              <option>8A</option><option>8B</option><option>8C</option>
+              <option>8D</option><option>8E</option><option>8F</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label>📅 Tanggal Ujian <span class="req">*</span></label>
+            <input type="date" name="Tanggal_Ujian" id="tanggal" required>
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label>Semester <span class="req">*</span></label>
+            <select name="Semester" required>
+              <option value="">-- Pilih --</option>
+              <option value="Semester 2 (Genap)">Semester 2 (Genap)</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label>Mata Pelajaran</label>
+            <input type="text" name="Mata_Pelajaran" value="Informatika" readonly>
+          </div>
+        </div>
+        <div class="form-group">
+          <label>Institusi</label>
+          <input type="text" name="Institusi" value="SMP IT ABI CENTER" readonly>
+        </div>
+      </div>
+
+      <!-- BAGIAN A -->
+      <div class="form-card">
+        <h3>📋 Bagian A – Pilihan Ganda</h3>
+        <p class="warning-box" style="margin-top:0;padding:.8rem;font-size:.9rem;">⚠️ Lengkapi semua 10 soal pilihan ganda terlebih dahulu!</p>
+
+        <div class="question">
+          <div class="q-text">1. Jejak digital yang ditinggalkan secara sadar melalui unggahan, komentar, dan posting disebut...</div>
+          <div class="options">
+            <label><input type="radio" name="PG_1" value="a" required><span>a. Jejak digital pasif</span></label>
+            <label><input type="radio" name="PG_1" value="b"><span>b. Jejak digital aktif</span></label>
+            <label><input type="radio" name="PG_1" value="c"><span>c. Jejak digital semu</span></label>
+            <label><input type="radio" name="PG_1" value="d"><span>d. Jejak digital sementara</span></label>
+          </div>
+        </div>
+
+        <div class="question">
+          <div class="q-text">2. Data berikut yang termasuk jejak digital PASIF adalah...</div>
+          <div class="options">
+            <label><input type="radio" name="PG_2" value="a"><span>a. Status WhatsApp yang kita tulis</span></label>
+            <label><input type="radio" name="PG_2" value="b"><span>b. Foto yang kita unggah di Instagram</span></label>
+            <label><input type="radio" name="PG_2" value="c"><span>c. Alamat IP dan cookies saat browsing</span></label>
+            <label><input type="radio" name="PG_2" value="d"><span>d. Komentar di unggahan teman</span></label>
+          </div>
+        </div>
+
+        <div class="question">
+          <div class="q-text">3. Ayat Al-Qur'an yang menegaskan bahwa setiap ucapan terekam oleh malaikat pengawas adalah...</div>
+          <div class="options">
+            <label><input type="radio" name="PG_3" value="a"><span>a. QS. Al-Fatihah: 1</span></label>
+            <label><input type="radio" name="PG_3" value="b"><span>b. QS. Qaf: 18</span></label>
+            <label><input type="radio" name="PG_3" value="c"><span>c. QS. Al-Ikhlas: 1</span></label>
+            <label><input type="radio" name="PG_3" value="d"><span>d. QS. An-Nas: 1</span></label>
+          </div>
+        </div>
+
+        <div class="question">
+          <div class="q-text">4. Dalam teori Privacy Calculus (Dinev & Hart), pengguna menimbang antara...</div>
+          <div class="options">
+            <label><input type="radio" name="PG_4" value="a"><span>a. Harga dan kualitas</span></label>
+            <label><input type="radio" name="PG_4" value="b"><span>b. Manfaat berbagi data dan risiko kehilangan privasi</span></label>
+            <label><input type="radio" name="PG_4" value="c"><span>c. Kecepatan dan kapasitas internet</span></label>
+            <label><input type="radio" name="PG_4" value="d"><span>d. Jumlah followers dan likes</span></label>
+          </div>
+        </div>
+
+        <div class="question">
+          <div class="q-text">5. Sikap meneliti kebenaran informasi sebelum membagikannya dalam Islam disebut...</div>
+          <div class="options">
+            <label><input type="radio" name="PG_5" value="a"><span>a. Ta'awun</span></label>
+            <label><input type="radio" name="PG_5" value="b"><span>b. Tabayyun</span></label>
+            <label><input type="radio" name="PG_5" value="c"><span>c. Tawadhu</span></label>
+            <label><input type="radio" name="PG_5" value="d"><span>d. Ta'zim</span></label>
+          </div>
+        </div>
+
+        <div class="question">
+          <div class="q-text">6. Filter T-H-I-N-K sebelum posting berarti memeriksa apakah konten itu...</div>
+          <div class="options">
+            <label><input type="radio" name="PG_6" value="a"><span>a. Trendy, Hype, Instagenic, Nice, Keren</span></label>
+            <label><input type="radio" name="PG_6" value="b"><span>b. True, Helpful, Inspiring, Necessary, Kind</span></label>
+            <label><input type="radio" name="PG_6" value="c"><span>c. Tahan, Hemat, Irit, Nyaman, Kuat</span></label>
+            <label><input type="radio" name="PG_6" value="d"><span>d. Topik, Hashtag, Image, Niche, Keyword</span></label>
+          </div>
+        </div>
+
+        <div class="question">
+          <div class="q-text">7. Mengunggah foto yang mempermalukan orang lain di media sosial termasuk bentuk...</div>
+          <div class="options">
+            <label><input type="radio" name="PG_7" value="a"><span>a. Dakwah digital</span></label>
+            <label><input type="radio" name="PG_7" value="b"><span>b. Ghibah digital (QS. Al-Hujurat: 12)</span></label>
+            <label><input type="radio" name="PG_7" value="c"><span>c. Konten kreatif</span></label>
+            <label><input type="radio" name="PG_7" value="d"><span>d. Jurnalisme warga</span></label>
+          </div>
+        </div>
+
+        <div class="question">
+          <div class="q-text">8. Fitur keamanan yang meminta kode tambahan saat login disebut...</div>
+          <div class="options">
+            <label><input type="radio" name="PG_8" value="a"><span>a. Firewall</span></label>
+            <label><input type="radio" name="PG_8" value="b"><span>b. Antivirus</span></label>
+            <label><input type="radio" name="PG_8" value="c"><span>c. Two-Factor Authentication (2FA)</span></label>
+            <label><input type="radio" name="PG_8" value="d"><span>d. Encryption</span></label>
+          </div>
+        </div>
+
+        <div class="question">
+          <div class="q-text">9. Mengapa menghapus akun media sosial tidak menjamin jejak digital hilang?</div>
+          <div class="options">
+            <label><input type="radio" name="PG_9" value="a"><span>a. Karena server masih menyimpan salinan, cache, dan screenshot orang lain</span></label>
+            <label><input type="radio" name="PG_9" value="b"><span>b. Karena internet tidak memiliki memori</span></label>
+            <label><input type="radio" name="PG_9" value="c"><span>c. Karena akun otomatis pulih setelah 24 jam</span></label>
+            <label><input type="radio" name="PG_9" value="d"><span>d. Karena menghapus akun dilarang agama</span></label>
+          </div>
+        </div>
+
+        <div class="question">
+          <div class="q-text">10. Hadits "Barangsiapa beriman kepada Allah dan hari akhir, hendaklah berkata baik atau diam" diriwayatkan oleh...</div>
+          <div class="options">
+            <label><input type="radio" name="PG_10" value="a"><span>a. HR. Abu Dawud saja</span></label>
+            <label><input type="radio" name="PG_10" value="b"><span>b. HR. Bukhari dan Muslim</span></label>
+            <label><input type="radio" name="PG_10" value="c"><span>c. HR. Tirmidzi saja</span></label>
+            <label><input type="radio" name="PG_10" value="d"><span>d. HR. Nasa'i saja</span></label>
+          </div>
+        </div>
+      </div>
+
+      <!-- BAGIAN B -->
+      <div class="form-card">
+        <h3>✍️ Bagian B – Essay</h3>
+        <p class="warning-box" style="margin-top:0;padding:.8rem;font-size:.9rem;">⚠️ Isi semua 5 soal essay! (Skor 20/soal)</p>
+
+        <div class="question">
+          <div class="q-text">1. Jelaskan perbedaan antara jejak digital aktif, pasif, dan semu! Berikan masing-masing 2 contoh konkret dari kehidupan siswa SMP!</div>
+          <textarea name="Essay_1" id="essay1" required placeholder="Tuliskan jawaban Anda di sini..."></textarea>
+        </div>
+        <div class="question">
+          <div class="q-text">2. Analisis hubungan antara QS. Qaf [50]: 18 dengan konsep jejak digital! Mengapa ayat ini relevan bagi pengguna media sosial?</div>
+          <textarea name="Essay_2" id="essay2" required placeholder="Tuliskan jawaban Anda di sini..."></textarea>
+        </div>
+        <div class="question">
+          <div class="q-text">3. Rancang sebuah "rencana pengelolaan jejak digital" pribadi Anda selama 30 hari ke depan! Sertakan langkah preventif dan korektif!</div>
+          <textarea name="Essay_3" id="essay3" required placeholder="Tuliskan jawaban Anda di sini..."></textarea>
+        </div>
+        <div class="question">
+          <div class="q-text">4. Menurut Anda, mengapa banyak remaja mengabaikan risiko jejak digital? Kaitkan dengan teori Privacy Calculus dan berikan solusi praktis!</div>
+          <textarea name="Essay_4" id="essay4" required placeholder="Tuliskan jawaban Anda di sini..."></textarea>
+        </div>
+        <div class="question">
+          <div class="q-text">5. Jelaskan bagaimana prinsip tabayyun dan larangan ghibah (QS. Al-Hujurat: 6 & 12) dapat diterapkan dalam bermedia sosial! Berikan contoh kasus nyata!</div>
+          <textarea name="Essay_5" id="essay5" required placeholder="Tuliskan jawaban Anda di sini..."></textarea>
+        </div>
+      </div>
+
+      <!-- HASIL -->
+      <div class="results" id="results">
+        <div style="font-size:1.1rem;">📊 Hasil Uji Formatif</div>
+        <div class="big-score" id="bigScore">0</div>
+        <div class="breakdown" id="breakdown">Bagian A (PG): 0/100 | Bagian B (Essay): dinilai guru</div>
+        <div class="breakdown" style="margin-top:.5rem;font-size:.85rem;opacity:.8;">*Skor PG dihitung otomatis. Essay dinilai oleh guru.</div>
+      </div>
+
+      <!-- AREA KIRIM -->
+      <div class="submit-area">
+        <button type="submit" class="btn btn-success" id="submitBtn">✉️ KIRIM JAWABAN & LIHAT HASIL</button>
+        <button type="button" class="btn btn-primary" onclick="window.print()">📥 UNDUH PDF LENGKAP</button>
+        <button type="button" class="btn btn-secondary" onclick="downloadScore()">📊 UNDUH SKOR SAJA</button>
+        <button type="button" class="btn btn-danger" onclick="resetForm()">🔄 MULAI ULANG</button>
+        <p class="note">Jawaban akan dikirim ke email guru (Yelfiyani, S.Pd., Gr) via formSubmit.co dan tampil sebagai pesan email terformat rapi.</p>
+      </div>
+    </form>
+  </div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer>
+  <div class="container">
+    <p>© 2026 Yelfiyani, S.Pd., Gr — SMP IT ABI CENTER</p>
+    <p>📧 <a href="mailto:yelfiyani171@guru.sma.belajar.id">yelfiyani171@guru.sma.belajar.id</a></p>
+    <p style="margin-top:1rem;font-style:italic;opacity:.8;">"Jemarimu adalah lisanmu di dunia maya — tulislah kebaikan, karena jejak digital adalah amal yang tercatat."</p>
+  </div>
+</footer>
+
+<!-- ================= SCRIPT UJI FORMATIF ================= -->
+<script>
+// Kunci jawaban Bagian A
+const ANSWER_KEY = {PG_1:'b',PG_2:'c',PG_3:'b',PG_4:'b',PG_5:'b',PG_6:'b',PG_7:'b',PG_8:'c',PG_9:'a',PG_10:'b'};
+const LABELS = {
+  PG_1:{a:'Jejak digital pasif',b:'Jejak digital aktif',c:'Jejak digital semu',d:'Jejak digital sementara'},
+  PG_2:{a:'Status WhatsApp yang kita tulis',b:'Foto yang kita unggah di Instagram',c:'Alamat IP dan cookies saat browsing',d:'Komentar di unggahan teman'},
+  PG_3:{a:'QS. Al-Fatihah: 1',b:'QS. Qaf: 18',c:'QS. Al-Ikhlas: 1',d:'QS. An-Nas: 1'},
+  PG_4:{a:'Harga dan kualitas',b:'Manfaat berbagi data dan risiko kehilangan privasi',c:'Kecepatan dan kapasitas internet',d:'Jumlah followers dan likes'},
+  PG_5:{a:"Ta'awun",b:'Tabayyun',c:'Tawadhu',c2:'',d:"Ta'zim"},
+  PG_6:{a:'Trendy, Hype, Instagenic, Nice, Keren',b:'True, Helpful, Inspiring, Necessary, Kind',c:'Tahan, Hemat, Irit, Nyaman, Kuat',d:'Topik, Hashtag, Image, Niche, Keyword'},
+  PG_7:{a:'Dakwah digital',b:'Ghibah digital (QS. Al-Hujurat: 12)',c:'Konten kreatif',d:'Jurnalisme warga'},
+  PG_8:{a:'Firewall',b:'Antivirus',c:'Two-Factor Authentication (2FA)',d:'Encryption'},
+  PG_9:{a:'Karena server masih menyimpan salinan, cache, dan screenshot orang lain',b:'Karena internet tidak memiliki memori',c:'Karena akun otomatis pulih setelah 24 jam',d:'Karena menghapus akun dilarang agama'},
+  PG_10:{a:'HR. Abu Dawud saja',b:'HR. Bukhari dan Muslim',c:'HR. Tirmidzi saja',d:"HR. Nasa'i saja"}
+};
+
+// Hitung skor PG otomatis
+function hitungSkorPG(){
+  let skor = 0, detail = [];
+  for(let i=1;i<=10;i++){
+    const key='PG_'+i;
+    const sel=document.querySelector('input[name="'+key+'"]:checked');
+    const val=sel?sel.value:'';
+    const benar=ANSWER_KEY[key];
+    const teks=sel?LABELS[key][val]:'(tidak dijawab)';
+    if(val===benar){skor+=10;detail.push(key+': BENAR (10)');}
+    else{detail.push(key+': SALAH (0) — kunci: '+benar);}
+  }
+  return {skor, detail};
+}
+
+// Tampilkan hasil
+function tampilkanHasil(){
+  const {skor, detail}=hitungSkorPG();
+  const res=document.getElementById('results');
+  document.getElementById('bigScore').textContent=skor;
+  document.getElementById('breakdown').textContent='Bagian A (PG): '+skor+'/100 | Bagian B (Essay): dinilai guru';
+  res.classList.add('show');
+  res.scrollIntoView({behavior:'smooth',block:'center'});
+  return skor;
+}
+
+// Sebelum submit: isi field tersembunyi untuk email rapi
+document.getElementById('ujianForm').addEventListener('submit', function(e){
+  // Validasi sederhana
+  const nama=document.getElementById('nama').value.trim();
+  const nis=document.getElementById('nis').value.trim();
+  const kelas=document.getElementById('kelas').value;
+  if(!nama||!nis||!kelas){alert('⚠️ Lengkapi Data Siswa terlebih dahulu!');e.preventDefault();return;}
+
+  // Hitung skor
+  const {skor, detail}=hitungSkorPG();
+
+  // Buat/isi field tersembunyi untuk email
+  ensureHidden('Skor_PG_Otomatis', skor+' / 100');
+  ensureHidden('Detail_Penilaian_PG', detail.join(' | '));
+
+  // Tampilkan hasil di layar
+  tampilkanHasil();
+
+  // Validasi PG lengkap
+  for(let i=1;i<=10;i++){
+    if(!document.querySelector('input[name="PG_'+i+'"]:checked')){
+      alert('⚠️ Bagian A: Soal '+i+' belum dijawab!');e.preventDefault();return;
+    }
+  }
+  // Validasi essay lengkap
+  for(let i=1;i<=5;i++){
+    const ta=document.getElementById('essay'+i);
+    if(!ta.value.trim()){alert('⚠️ Bagian B: Essay '+i+' belum diisi!');e.preventDefault();ta.focus();return;}
+  }
+});
+
+function ensureHidden(name,value){
+  let f=document.querySelector('input[name="'+name+'"]');
+  if(!f){f=document.createElement('input');f.type='hidden';f.name=name;document.getElementById('ujianForm').appendChild(f);}
+  f.value=value;
+}
+
+// Unduh skor saja (TXT)
+function downloadScore(){
+  const nama=document.getElementById('nama').value||'Siswa';
+  const nis=document.getElementById('nis').value||'-';
+  const kelas=document.getElementById('kelas').value||'-';
+  const {skor}=hitungSkorPG();
+  const isi='HASIL UJI FORMATIF 1 - JEJAK DIGITAL\n'+
+    '========================================\n'+
+    'Nama  : '+nama+'\nNIS : '+nis+'\nKelas : '+kelas+'\n'+
+    'Skor PG (Otomatis): '+skor+' / 100\n'+
+    'Skor Essay        : dinilai guru\n'+
+    'Institusi         : SMP IT ABI CENTER\n'+
+    'Guru              : Yelfiyani, S.Pd., Gr\n';
+  const blob=new Blob([isi],{type:'text/plain;charset=utf-8'});
+  const a=document.createElement('a');a.href=URL.createObjectURL(blob);
+  a.download='Skor_UjiFormatif1_'+nama.replace(/\s/g,'_')+'.txt';a.click();
+}
+
+// Reset
+function resetForm(){
+  if(confirm('Yakin ingin memulai ulang? Semua jawaban akan dihapus.')){
+    document.getElementById('ujianForm').reset();
+    document.getElementById('results').classList.remove('show');
+  }
+}
+</script>
+
+</body>
+</html>

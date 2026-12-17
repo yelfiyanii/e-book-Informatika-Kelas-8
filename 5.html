@@ -1,0 +1,758 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pertemuan 5: Komponen Sistem Komputer - Informatika Semester 2 Kelas 8 | Yelfiyani, S.Pd., Gr</title>
+<meta name="description" content="Materi Pertemuan 5: Komponen Sistem Komputer - Informatika Semester 2 Kelas 8 SMP IT ABI CENTER. Memahami hardware, software, brainware, dan arsitektur komputer secara komprehensif.">
+<style>
+:root{--primary:#1a365d;--secondary:#2b6cb0;--accent:#ed8936;--light:#ebf8ff;--dark:#1a202c;--gray:#718096;--success:#38a169;--danger:#e53e3e;--islamic:#2f855a;}
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',Tahoma,Geneva,Verdana,sans-serif;}
+body{line-height:1.7;color:var(--dark);background:#f7fafc;}
+nav{background:var(--primary);padding:1rem 0;position:sticky;top:0;z-index:1000;box-shadow:0 2px 10px rgba(0,0,0,.1);}
+nav .container{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;}
+nav .logo{color:#fff;font-size:1.2rem;font-weight:bold;}
+nav ul{list-style:none;display:flex;gap:1.2rem;flex-wrap:wrap;}
+nav a{color:#fff;text-decoration:none;font-size:.92rem;transition:color .3s;}
+nav a:hover{color:var(--accent);}
+.container{max-width:1100px;margin:0 auto;padding:0 1.5rem;}
+.chapter-header{background:linear-gradient(135deg,var(--primary) 0%,var(--secondary) 100%);color:#fff;padding:3rem 0;text-align:center;}
+.chapter-header .badge{display:inline-block;background:var(--accent);color:#fff;padding:.4rem 1.2rem;border-radius:30px;font-size:.85rem;font-weight:bold;letter-spacing:1px;margin-bottom:1rem;}
+.chapter-header h1{font-size:2.2rem;margin-bottom:.8rem;line-height:1.3;}
+.chapter-header p{font-size:1.05rem;opacity:.95;max-width:750px;margin:0 auto;}
+.action-bar{background:#fff;padding:1.2rem 0;border-bottom:1px solid #e2e8f0;position:sticky;top:60px;z-index:999;box-shadow:0 2px 8px rgba(0,0,0,.05);}
+.action-bar .container{display:flex;gap:1rem;flex-wrap:wrap;justify-content:center;}
+.btn{display:inline-block;padding:.7rem 1.4rem;border-radius:50px;text-decoration:none;font-weight:600;transition:all .3s;border:none;cursor:pointer;font-size:.9rem;}
+.btn-primary{background:var(--accent);color:#fff;}
+.btn-primary:hover{background:#dd7825;transform:translateY(-2px);}
+.btn-secondary{background:var(--secondary);color:#fff;}
+.btn-secondary:hover{background:#2c5282;}
+.btn-outline{background:transparent;color:var(--primary);border:2px solid var(--primary);}
+.btn-outline:hover{background:var(--primary);color:#fff;}
+.btn-success{background:var(--success);color:#fff;}
+.btn-success:hover{background:#2f855a;}
+.btn-danger{background:var(--danger);color:#fff;}
+.btn-danger:hover{background:#c53030;}
+.btn-islamic{background:var(--islamic);color:#fff;}
+.btn-islamic:hover{background:#276749;}
+.content{padding:3rem 0;}
+section{margin-bottom:3rem;}
+h2{color:var(--primary);font-size:1.6rem;margin-bottom:1.2rem;padding-bottom:.5rem;border-bottom:3px solid var(--accent);}
+h3{color:var(--secondary);font-size:1.25rem;margin:1.5rem 0 .8rem;}
+h4{color:var(--primary);font-size:1.05rem;margin:1rem 0 .5rem;}
+p{margin-bottom:1rem;text-align:justify;}
+ul,ol{margin:0 0 1rem 1.5rem;}
+li{margin-bottom:.4rem;}
+.highlight-box{background:var(--light);border-left:5px solid var(--secondary);padding:1.5rem;border-radius:8px;margin:1.5rem 0;}
+.concept-box{background:#fff;border:2px solid var(--secondary);border-radius:12px;padding:1.8rem;margin:1.5rem 0;box-shadow:0 5px 20px rgba(0,0,0,.08);}
+.concept-box h4{color:var(--primary);margin-top:0;}
+.case-box{background:#fffbeb;border:2px dashed var(--accent);border-radius:12px;padding:1.5rem;margin:1.5rem 0;}
+.case-box h4{color:var(--accent);margin-top:0;}
+.case-box .lesson{margin-top:1rem;padding-top:1rem;border-top:1px solid #f6e05e;font-style:italic;}
+.reflection-box{background:#f0fff4;border-left:5px solid var(--success);padding:1.5rem;border-radius:8px;margin:1.5rem 0;}
+.reflection-box h4{color:var(--success);margin-top:0;}
+.islamic-box{background:linear-gradient(135deg,#f0fff4 0%,#c6f6d5 100%);border:2px solid var(--islamic);border-radius:12px;padding:1.8rem;margin:1.5rem 0;}
+.islamic-box h4{color:var(--islamic);margin-top:0;}
+.islamic-box .arabic{font-family:'Traditional Arabic','Amiri',serif;font-size:1.6rem;text-align:right;direction:rtl;color:var(--islamic);margin:1rem 0;line-height:2.2;}
+.islamic-box .translation{font-style:italic;color:var(--dark);margin-bottom:.5rem;}
+.islamic-box .source{font-weight:bold;color:var(--islamic);font-size:.9rem;}
+.tip-box{background:#fefcbf;border-left:5px solid var(--accent);padding:1.5rem;border-radius:8px;margin:1.5rem 0;}
+.tip-box h4{color:var(--accent);margin-top:0;}
+.warning-box{background:#fed7d7;border-left:5px solid var(--danger);padding:1.5rem;border-radius:8px;margin:1.5rem 0;}
+.warning-box h4{color:var(--danger);margin-top:0;}
+.video-box{background:var(--dark);color:#fff;padding:2rem;border-radius:12px;text-align:center;margin:1.5rem 0;}
+.video-box h4{color:var(--accent);margin-top:0;}
+.video-box p{color:#cbd5e0;}
+table{width:100%;border-collapse:collapse;margin:1.5rem 0;background:#fff;box-shadow:0 3px 10px rgba(0,0,0,.08);border-radius:8px;overflow:hidden;}
+th{background:var(--primary);color:#fff;padding:.9rem;text-align:left;font-weight:600;}
+td{padding:.8rem .9rem;border-bottom:1px solid #e2e8f0;}
+tr:nth-child(even){background:#f7fafc;}
+tr:hover{background:#ebf8ff;}
+.formative{background:var(--light);padding:3rem 0;}
+.formative-header{text-align:center;margin-bottom:2rem;}
+.formative-header h2{border:none;font-size:1.8rem;}
+.formative-header .meta{display:flex;gap:1rem;justify-content:center;flex-wrap:wrap;margin-top:1rem;}
+.formative-header .meta span{background:var(--secondary);color:#fff;padding:.4rem 1rem;border-radius:20px;font-size:.85rem;}
+.formative-header .meta span.warn{background:var(--danger);}
+.form-card{background:#fff;border-radius:12px;padding:2rem;margin-bottom:2rem;box-shadow:0 5px 20px rgba(0,0,0,.08);}
+.form-card h3{color:var(--primary);border-bottom:2px solid var(--accent);padding-bottom:.5rem;margin-top:0;}
+.form-group{margin-bottom:1.2rem;}
+.form-group label{display:block;font-weight:600;margin-bottom:.4rem;color:var(--primary);}
+.form-group label .req{color:var(--danger);}
+.form-group input,.form-group select,.form-group textarea{width:100%;padding:.7rem;border:2px solid #e2e8f0;border-radius:8px;font-size:.95rem;transition:border-color .3s;font-family:inherit;}
+.form-group input:focus,.form-group select:focus,.form-group textarea:focus{outline:none;border-color:var(--secondary);}
+.form-row{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1rem;}
+.question{background:#f7fafc;border-radius:8px;padding:1.2rem;margin-bottom:1.2rem;border-left:4px solid var(--secondary);}
+.question .q-text{font-weight:600;margin-bottom:.8rem;color:var(--dark);}
+.question .options label{display:block;padding:.5rem .8rem;margin-bottom:.4rem;background:#fff;border-radius:6px;cursor:pointer;transition:all .2s;border:2px solid transparent;}
+.question .options label:hover{background:var(--light);}
+.question .options input[type="radio"]{margin-right:.6rem;}
+.question .options input[type="radio"]:checked+span{font-weight:600;color:var(--secondary);}
+.question textarea{min-height:100px;}
+.question .score-hint{font-size:.8rem;color:var(--gray);margin-top:.4rem;}
+.results{background:var(--primary);color:#fff;padding:1.5rem;border-radius:12px;text-align:center;margin:2rem 0;display:none;}
+.results.show{display:block;}
+.results .big-score{font-size:3rem;font-weight:bold;color:var(--accent);margin:.5rem 0;}
+.results .breakdown{font-size:1rem;opacity:.9;}
+.submit-area{text-align:center;padding:1.5rem;background:#fff;border-radius:12px;box-shadow:0 5px 20px rgba(0,0,0,.08);}
+.submit-area .btn{margin:.3rem;}
+.submit-area .note{font-size:.85rem;color:var(--gray);margin-top:1rem;}
+footer{background:var(--dark);color:#fff;padding:2rem 0;text-align:center;}
+footer a{color:var(--accent);text-decoration:none;}
+footer a:hover{text-decoration:underline;}
+.footer-nav{margin-bottom:1rem;display:flex;gap:1rem;justify-content:center;flex-wrap:wrap;}
+@media(max-width:768px){.chapter-header h1{font-size:1.6rem;}nav ul{gap:.8rem;}.form-row{grid-template-columns:1fr;}.action-bar .container{flex-direction:column;align-items:stretch;}}
+@media print{nav,.action-bar,.submit-area,.btn{display:none!important;}.formative{background:#fff!important;}}
+</style>
+</head>
+<body id="top">
+
+<!-- ================= NAVIGASI ================= -->
+<nav>
+  <div class="container">
+    <div class="logo">📘 Informatika Kls 8</div>
+    <ul>
+      <li><a href="index.html">Beranda</a></li>
+      <li><a href="index.html#about">Tentang</a></li>
+      <li><a href="index.html#toc">Daftar Bab</a></li>
+      <li><a href="index.html#author">Penulis</a></li>
+      <li><a href="index.html#response">Respon</a></li>
+    </ul>
+  </div>
+</nav>
+
+<!-- ================= HEADER BAB ================= -->
+<header class="chapter-header">
+  <div class="container">
+    <span class="badge">PERTEMUAN 5</span>
+    <h1>Komponen Sistem Komputer</h1>
+    <p>Memahami arsitektur komputer secara komprehensif: hardware, software, brainware, serta cara kerja komponen-komponen utama dalam memproses informasi digital.</p>
+  </div>
+</header>
+
+<!-- ================= ACTION BAR ================= -->
+<div class="action-bar">
+  <div class="container">
+    <a href="index.html" class="btn btn-outline">← Kembali ke Daftar Bab</a>
+    <a href="4.html" class="btn btn-secondary">← Pertemuan 4</a>
+    <a href="#pendahuluan" class="btn btn-primary">Mulai Membaca</a>
+    <a href="#formative" class="btn btn-success">📋 Uji Formatif</a>
+    <a href="6.html" class="btn btn-secondary">Pertemuan 6 →</a>
+  </div>
+</div>
+
+<!-- ================= ISI MATERI ================= -->
+<div class="content">
+  <div class="container">
+
+    <!-- PENDAHULUAN -->
+    <section id="pendahuluan">
+      <h2>Pendahuluan</h2>
+      <p>Setelah mempelajari jejak digital, media sosial, etika bermedia digital, dan cyberbullying (Pertemuan 1-4), kini kita beralih ke fondasi teknis yang membuat semua itu mungkin: <strong>sistem komputer</strong>. Setiap kali Anda membuka smartphone, mengetik di laptop, atau bermain game di konsol, Anda sedang berinteraksi dengan sistem komputer yang kompleks namun dirancang untuk bekerja secara harmonis.</p>
+      <p>Sistem komputer terdiri dari tiga komponen utama yang tidak dapat dipisahkan: <strong>hardware (perangkat keras)</strong>, <strong>software (perangkat lunak)</strong>, dan <strong>brainware (pengguna/manusia)</strong>. Tanpa salah satu dari ketiganya, komputer tidak dapat berfungsi. Memahami cara kerja komponen-komponen ini bukan hanya penting untuk literasi digital, tetapi juga untuk membuat keputusan cerdas dalam memilih, menggunakan, dan merawat perangkat teknologi.</p>
+      <p>Dalam perspektif Islam, mempelajari ciptaan manusia yang kompleks ini adalah bentuk <em>tadabbur</em> (perenungan) terhadap kebesaran Allah yang telah memberikan akal kepada manusia untuk menciptakan alat-alat yang bermanfaat. Komputer adalah bukti kecerdasan manusia yang dianugerahkan oleh Allah SWT.</p>
+
+      <div class="islamic-box">
+        <h4>🕌 Landasan Spiritual: Akal sebagai Anugerah Allah</h4>
+        <div class="arabic">إِنَّ فِي ذَٰلِكَ لَآيَاتٍ لِّقَوْمٍ يَتَفَكَّرُونَ</div>
+        <p class="translation">"Sesungguhnya pada yang demikian itu terdapat tanda-tanda (kebesaran Allah) bagi kaum yang berpikir."</p>
+        <p class="source">— QS. Ar-Rum [30]: 21</p>
+        <p style="margin-top:1rem;">Ayat ini mengajak kita untuk <strong>berpikir dan merenung</strong> tentang ciptaan Allah, termasuk kemampuan akal manusia yang menciptakan teknologi seperti komputer. Memahami sistem komputer adalah bentuk syukur terhadap anugerah akal.</p>
+      </div>
+    </section>
+
+    <!-- KONSEP KUNCI -->
+    <section>
+      <h2>🔑 Konsep Kunci</h2>
+      <div class="concept-box">
+        <h4>Definisi Sistem Komputer</h4>
+        <p><strong>Sistem komputer</strong> adalah kumpulan perangkat keras (hardware), perangkat lunak (software), dan pengguna (brainware) yang saling berinteraksi untuk mengolah data menjadi informasi yang bermanfaat (Stallings, 2010).</p>
+        <ul>
+          <li><strong>Hardware:</strong> Komponen fisik komputer yang dapat dilihat dan disentuh (CPU, RAM, hard disk, monitor, keyboard).</li>
+          <li><strong>Software:</strong> Program atau instruksi yang mengontrol hardware untuk melakukan tugas tertentu (sistem operasi, aplikasi).</li>
+          <li><strong>Brainware:</strong> Manusia yang mengoperasikan dan menggunakan komputer (user, programmer, administrator).</li>
+          <li><strong>Arsitektur Von Neumann:</strong> Model dasar komputer modern yang terdiri dari CPU, memori, input/output, dan bus.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- STUDI KASUS 1 -->
+    <section>
+      <div class="case-box">
+        <h4>📖 Studi Kasus 1: "Komputer Lambat yang Mengganggu Produktivitas"</h4>
+        <p>Ahmad (14 tahun) mengeluh komputernya sangat lambat saat mengerjakan tugas sekolah. Ia membuka banyak aplikasi sekaligus (browser dengan 20 tab, Microsoft Word, Spotify, dan game launcher). Komputer sering hang dan membutuhkan waktu lama untuk merespons. Setelah diperiksa, ternyata RAM komputernya hanya 4 GB, sementara aplikasi yang berjalan membutuhkan lebih dari 6 GB. Solusinya: upgrade RAM menjadi 8 GB atau menutup aplikasi yang tidak diperlukan.</p>
+        <p class="lesson"><strong>Pelajaran:</strong> Memahami spesifikasi hardware (terutama RAM) membantu kita mengoptimalkan penggunaan komputer dan membuat keputusan upgrade yang tepat.</p>
+      </div>
+    </section>
+
+    <!-- REFLEKSI KONTEKS INDONESIA -->
+    <section>
+      <div class="reflection-box">
+        <h4>💭 Refleksi untuk Siswa Indonesia</h4>
+        <p>Indonesia memiliki lebih dari <strong>200 juta pengguna internet</strong> dengan mayoritas mengakses melalui smartphone. Namun, banyak siswa yang tidak memahami spesifikasi perangkat yang mereka gunakan. Memahami komponen sistem komputer membantu siswa membuat keputusan cerdas saat membeli gadget, mengoptimalkan performa perangkat, dan troubleshooting masalah dasar tanpa harus langsung ke tempat servis.</p>
+      </div>
+    </section>
+
+    <!-- 1.1 LANDASAN TEORETIS -->
+    <section>
+      <h2>1.1 Landasan Teoretis Sistem Komputer</h2>
+
+      <h3>1.1.1 Arsitektur Von Neumann (1945)</h3>
+      <p>John von Neumann merancang arsitektur komputer modern yang masih digunakan hingga saat ini. Model ini terdiri dari empat komponen utama:</p>
+      <table>
+        <tr><th>Komponen</th><th>Fungsi</th><th>Contoh Fisik</th></tr>
+        <tr><td><strong>CPU (Central Processing Unit)</strong></td><td>Memproses data dan menjalankan instruksi</td><td>Processor Intel Core i5, AMD Ryzen 5</td></tr>
+        <tr><td><strong>Memory (RAM)</strong></td><td>Menyimpan data dan instruksi sementara saat diproses</td><td>RAM DDR4 8GB</td></tr>
+        <tr><td><strong>Input/Output (I/O)</strong></td><td>Menerima input dan menampilkan output</td><td>Keyboard, mouse, monitor, printer</td></tr>
+        <tr><td><strong>Storage</strong></td><td>Menyimpan data secara permanen</td><td>Hard disk, SSD, flash drive</td></tr>
+      </table>
+
+      <h3>1.1.2 Model IPO (Input-Process-Output)</h3>
+      <p>Model sederhana yang menjelaskan cara kerja komputer: data masuk melalui input, diproses oleh CPU, dan hasil ditampilkan melalui output. Model ini membantu memahami alur kerja komputer secara fundamental.</p>
+
+      <h3>1.1.3 Perspektif Islam: Teknologi sebagai Amanah</h3>
+      <p>Dalam Islam, teknologi adalah amanah yang harus digunakan untuk kebaikan. Rasulullah ﷺ bersabda:</p>
+      <div class="islamic-box">
+        <div class="arabic">خَيْرُ النَّاسِ أَنْفَعُهُمْ لِلنَّاسِ</div>
+        <p class="translation">"Sebaik-baik manusia adalah yang paling bermanfaat bagi manusia lainnya."</p>
+        <p class="source">— HR. Ahmad, Thabrani, dan Daruqutni</p>
+        <p style="margin-top:.8rem;"><strong>Relevansi digital:</strong> Komputer dan teknologi harus digunakan untuk manfaat, bukan untuk kejahatan. Memahami cara kerjanya membantu kita menggunakan teknologi dengan bijak dan bertanggung jawab.</p>
+      </div>
+
+      <div class="video-box">
+        <h4>🎥 Video: Cara Kerja Komputer</h4>
+        <p>Simak video berikut untuk memahami bagaimana komponen-komponen komputer bekerja bersama.</p>
+        <p style="margin-top:1rem;opacity:.8;">Sumber: YouTube / Kanal Teknologi & Informatika</p>
+      </div>
+    </section>
+
+    <!-- 1.2 HARDWARE -->
+    <section>
+      <h2>1.2 Hardware (Perangkat Keras)</h2>
+      <p>Hardware adalah komponen fisik komputer yang dapat dilihat dan disentuh. Hardware dibagi menjadi beberapa kategori berdasarkan fungsinya:</p>
+
+      <h3>1.2.1 Perangkat Input</h3>
+      <table>
+        <tr><th>Perangkat</th><th>Fungsi</th><th>Contoh Penggunaan</th></tr>
+        <tr><td><strong>Keyboard</strong></td><td>Memasukkan teks dan perintah</td><td>Mengetik dokumen, coding</td></tr>
+        <tr><td><strong>Mouse</strong></td><td>Mengontrol kursor dan memilih objek</td><td>Navigasi GUI, gaming</td></tr>
+        <tr><td><strong>Scanner</strong></td><td>Mengubah dokumen fisik menjadi digital</td><td>Digitalisasi foto, dokumen</td></tr>
+        <tr><td><strong>Microphone</strong></td><td>Merekam suara</td><td>Podcast, video call, voice recording</td></tr>
+        <tr><td><strong>Webcam</strong></td><td>Merekam video</td><td>Video conference, streaming</td></tr>
+        <tr><td><strong>Touchscreen</strong></td><td>Input melalui sentuhan layar</td><td>Smartphone, tablet, kiosk</td></tr>
+      </table>
+
+      <h3>1.2.2 Perangkat Output</h3>
+      <table>
+        <tr><th>Perangkat</th><th>Fungsi</th><th>Contoh Penggunaan</th></tr>
+        <tr><td><strong>Monitor</strong></td><td>Menampilkan visual</td><td>Menonton video, bekerja, gaming</td></tr>
+        <tr><td><strong>Printer</strong></td><td>Mencetak dokumen ke kertas</td><td>Mencetak tugas, foto</td></tr>
+        <tr><td><strong>Speaker</strong></td><td>Menghasilkan suara</td><td>Mendengarkan musik, video</td></tr>
+        <tr><td><strong>Projector</strong></td><td>Menampilkan visual ke layar besar</td><td>Presentasi, bioskop</td></tr>
+      </table>
+
+      <h3>1.2.3 Perangkat Pemrosesan (Processing)</h3>
+      <table>
+        <tr><th>Komponen</th><th>Fungsi</th><th>Spesifikasi Umum</th></tr>
+        <tr><td><strong>CPU (Processor)</strong></td><td>Memproses data dan menjalankan instruksi</td><td>Intel Core i3/i5/i7, AMD Ryzen 3/5/7</td></tr>
+        <tr><td><strong>RAM</strong></td><td>Menyimpan data sementara saat diproses</td><td>4GB, 8GB, 16GB, 32GB</td></tr>
+        <tr><td><strong>Motherboard</strong></td><td>Papan sirkuit utama yang menghubungkan semua komponen</td><td>ATX, Micro-ATX, Mini-ITX</td></tr>
+        <tr><td><strong>GPU (Graphics Card)</strong></td><td>Memproses grafis dan visual</td><td>NVIDIA RTX 3060, AMD Radeon RX 6600</td></tr>
+      </table>
+
+      <h3>1.2.4 Perangkat Penyimpanan (Storage)</h3>
+      <table>
+        <tr><th>Jenis</th><th>Karakteristik</th><th>Kapasitas Umum</th><th>Kecepatan</th></tr>
+        <tr><td><strong>HDD (Hard Disk Drive)</strong></td><td>Menggunakan piringan magnetik, lebih murah per GB</td><td>500GB - 4TB</td><td>100-200 MB/s</td></tr>
+        <tr><td><strong>SSD (Solid State Drive)</strong></td><td>Menggunakan chip flash, lebih cepat dan tahan goncangan</td><td>256GB - 2TB</td><td>500-7000 MB/s</td></tr>
+        <tr><td><strong>Flash Drive</strong></td><td>Portabel, mudah dibawa</td><td>16GB - 512GB</td><td>50-400 MB/s</td></tr>
+        <tr><td><strong>Memory Card</strong></td><td>Untuk smartphone, kamera</td><td>32GB - 1TB</td><td>30-300 MB/s</td></tr>
+      </table>
+
+      <div class="tip-box">
+        <h4>💡 Tips Memilih Hardware</h4>
+        <ul>
+          <li><strong>Untuk sekolah:</strong> RAM minimal 8GB, SSD 256GB, processor Intel i3/Ryzen 3.</li>
+          <li><strong>Untuk gaming:</strong> RAM 16GB+, SSD 512GB+, GPU dedicated (RTX 3060+).</li>
+          <li><strong>Untuk editing video:</strong> RAM 32GB+, SSD 1TB+, GPU powerful.</li>
+          <li><strong>Selalu cek kompatibilitas</strong> antar komponen sebelum membeli.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 1.3 SOFTWARE -->
+    <section>
+      <h2>1.3 Software (Perangkat Lunak)</h2>
+      <p>Software adalah program atau instruksi yang mengontrol hardware untuk melakukan tugas tertentu. Software dibagi menjadi dua kategori utama:</p>
+
+      <h3>1.3.1 Sistem Operasi (Operating System)</h3>
+      <p>Sistem operasi adalah software utama yang mengelola hardware dan menyediakan platform untuk aplikasi lain berjalan.</p>
+      <table>
+        <tr><th>Sistem Operasi</th><th>Pengembang</th><th>Platform</th><th>Kelebihan</th></tr>
+        <tr><td><strong>Windows</strong></td><td>Microsoft</td><td>PC, Laptop</td><td>Kompatibilitas tinggi, banyak aplikasi</td></tr>
+        <tr><td><strong>macOS</strong></td><td>Apple</td><td>MacBook, iMac</td><td>Stabil, ekosistem terintegrasi</td></tr>
+        <tr><td><strong>Linux</strong></td><td>Open Source</td><td>PC, Server</td><td>Gratis, kustomisasi tinggi, aman</td></tr>
+        <tr><td><strong>Android</strong></td><td>Google</td><td>Smartphone, Tablet</td><td>Open source, banyak aplikasi</td></tr>
+        <tr><td><strong>iOS</strong></td><td>Apple</td><td>iPhone, iPad</td><td>Stabil, aman, ekosistem terintegrasi</td></tr>
+      </table>
+
+      <h3>1.3.2 Aplikasi (Application Software)</h3>
+      <table>
+        <tr><th>Kategori</th><th>Contoh Aplikasi</th><th>Fungsi</th></tr>
+        <tr><td><strong>Produktivitas</strong></td><td>Microsoft Office, Google Workspace</td><td>Mengetik, spreadsheet, presentasi</td></tr>
+        <tr><td><strong>Browsing</strong></td><td>Chrome, Firefox, Safari</td><td>Mengakses internet</td></tr>
+        <tr><td><strong>Multimedia</strong></td><td>VLC, Spotify, Adobe Premiere</td><td>Memutar/mengedit video & audio</td></tr>
+        <tr><td><strong>Gaming</strong></td><td>Steam, Epic Games</td><td>Bermain game</td></tr>
+        <tr><td><strong>Desain</strong></td><td>Photoshop, Canva, Figma</td><td>Mendesain grafis</td></tr>
+        <tr><td><strong>Programming</strong></td><td>VS Code, PyCharm</td><td>Menulis kode program</td></tr>
+      </table>
+
+      <div class="warning-box">
+        <h4>⚠️ Pentingnya Lisensi Software</h4>
+        <ul>
+          <li><strong>Software berlisensi:</strong> Legal, mendapat update, dukungan teknis.</li>
+          <li><strong>Software bajakan:</strong> Ilegal, rentan malware, tidak mendapat update.</li>
+          <li><strong>Open source:</strong> Gratis, legal, bisa dimodifikasi (contoh: Linux, LibreOffice).</li>
+          <li><strong>Selalu gunakan software legal</strong> untuk keamanan dan etika.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 1.4 BRAINWARE -->
+    <section>
+      <h2>1.4 Brainware (Pengguna)</h2>
+      <p>Brainware adalah manusia yang mengoperasikan dan menggunakan komputer. Tanpa brainware, hardware dan software tidak dapat berfungsi. Brainware dibagi menjadi beberapa peran:</p>
+      <table>
+        <tr><th>Peran</th><th>Tugas</th><th>Contoh</th></tr>
+        <tr><td><strong>User (Pengguna)</strong></td><td>Menggunakan komputer untuk tugas sehari-hari</td><td>Siswa, karyawan, gamer</td></tr>
+        <tr><td><strong>Programmer</strong></td><td>Membuat dan mengembangkan software</td><td>Software developer, web developer</td></tr>
+        <tr><td><strong>Administrator</strong></td><td>Mengelola dan memelihara sistem komputer</td><td>IT support, network admin</td></tr>
+        <tr><td><strong>Designer</strong></td><td>Membuat desain grafis dan UI/UX</td><td>Graphic designer, UI/UX designer</td></tr>
+        <tr><td><strong>Data Analyst</strong></td><td>Menganalisis data untuk pengambilan keputusan</td><td>Data scientist, business analyst</td></tr>
+      </table>
+
+      <div class="islamic-box">
+        <h4>🕌 Dalil: Manusia sebagai Khalifah (Pemimpin) di Bumi</h4>
+        <div class="arabic">وَإِذْ قَالَ رَبُّكَ لِلْمَلَائِكَةِ إِنِّي جَاعِلٌ فِي الْأَرْضِ خَلِيفَةً</div>
+        <p class="translation">"Dan (ingatlah) ketika Tuhanmu berfirman kepada para malaikat, 'Aku hendak menjadikan khalifah di bumi.'"</p>
+        <p class="source">— QS. Al-Baqarah [2]: 30</p>
+        <p style="margin-top:.8rem;"><strong>Relevansi digital:</strong> Sebagai khalifah, manusia bertanggung jawab menggunakan teknologi (termasuk komputer) untuk kebaikan, bukan kerusakan. Brainware harus menggunakan komputer dengan etika dan tanggung jawab.</p>
+      </div>
+    </section>
+
+    <!-- 1.5 CARA KERJA KOMPUTER -->
+    <section>
+      <h2>1.5 Cara Kerja Komputer (Siklus Pemrosesan)</h2>
+      <p>Komputer bekerja melalui siklus Input-Process-Output-Storage (IPOS):</p>
+      <ol>
+        <li><strong>Input:</strong> Data masuk melalui perangkat input (keyboard, mouse, scanner).</li>
+        <li><strong>Process:</strong> CPU memproses data dengan bantuan RAM.</li>
+        <li><strong>Output:</strong> Hasil ditampilkan melalui perangkat output (monitor, printer, speaker).</li>
+        <li><strong>Storage:</strong> Data disimpan secara permanen di storage (HDD, SSD).</li>
+      </ol>
+
+      <div class="case-box">
+        <h4>📖 Studi Kasus 2: "Mengetik Dokumen di Microsoft Word"</h4>
+        <p>Saat Anda mengetik "Halo" di keyboard:</p>
+        <ol>
+          <li><strong>Input:</strong> Keyboard mengirim sinyal huruf H-a-l-o ke CPU.</li>
+          <li><strong>Process:</strong> CPU memproses sinyal dan RAM menyimpan data sementara.</li>
+          <li><strong>Output:</strong> Monitor menampilkan teks "Halo" di layar.</li>
+          <li><strong>Storage:</strong> Saat Anda menekan Ctrl+S, data disimpan ke SSD/HDD.</li>
+        </ol>
+        <p class="lesson"><strong>Pelajaran:</strong> Setiap tindakan sederhana di komputer melibatkan kerja sama semua komponen sistem.</p>
+      </div>
+
+      <div class="video-box">
+        <h4>🎥 Video: Siklus Pemrosesan Komputer</h4>
+        <p>Animasi yang menjelaskan bagaimana data mengalir dari input ke output.</p>
+        <p style="margin-top:1rem;opacity:.8;">Sumber: YouTube / Kanal Informatika Dasar</p>
+      </div>
+    </section>
+
+    <!-- 1.6 SPESIFIKASI KOMPUTER -->
+    <section>
+      <h2>1.6 Membaca Spesifikasi Komputer</h2>
+      <p>Memahami spesifikasi komputer membantu Anda membuat keputusan cerdas saat membeli atau upgrade perangkat.</p>
+      <table>
+        <tr><th>Komponen</th><th>Spesifikasi</th><th>Pengaruh terhadap Performa</th></tr>
+        <tr><td><strong>CPU</strong></td><td>Intel Core i5-12400, 6 core, 2.5 GHz</td><td>Semakin tinggi GHz dan core, semakin cepat pemrosesan</td></tr>
+        <tr><td><strong>RAM</strong></td><td>DDR4 16GB 3200MHz</td><td>Semakin besar RAM, semakin banyak aplikasi bisa berjalan bersamaan</td></tr>
+        <tr><td><strong>Storage</strong></td><td>SSD NVMe 512GB</td><td>SSD lebih cepat dari HDD, NVMe lebih cepat dari SATA</td></tr>
+        <tr><td><strong>GPU</strong></td><td>NVIDIA RTX 3060 12GB</td><td>Penting untuk gaming dan editing video</td></tr>
+        <tr><td><strong>Monitor</strong></td><td>24 inch, 1920x1080, 144Hz</td><td>Resolusi dan refresh rate mempengaruhi kualitas visual</td></tr>
+      </table>
+
+      <div class="tip-box">
+        <h4>💡 Tips Membaca Spesifikasi</h4>
+        <ul>
+          <li><strong>CPU:</strong> Lihat generasi (i5-12400 = generasi 12), core count, dan clock speed.</li>
+          <li><strong>RAM:</strong> Minimal 8GB untuk penggunaan normal, 16GB+ untuk gaming/editing.</li>
+          <li><strong>Storage:</strong> SSD wajib untuk booting cepat, HDD untuk penyimpanan massal.</li>
+          <li><strong>GPU:</strong> Penting untuk gaming dan desain, kurang penting untuk office work.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- KESIMPULAN -->
+    <section>
+      <h2>Kesimpulan</h2>
+      <p>Sistem komputer terdiri dari tiga komponen utama: <strong>hardware</strong> (perangkat keras), <strong>software</strong> (perangkat lunak), dan <strong>brainware</strong> (pengguna). Ketiganya saling berinteraksi dalam siklus Input-Process-Output-Storage (IPOS) untuk mengolah data menjadi informasi yang bermanfaat.</p>
+      <p>Hardware mencakup perangkat input (keyboard, mouse), output (monitor, printer), pemrosesan (CPU, RAM), dan penyimpanan (HDD, SSD). Software terdiri dari sistem operasi (Windows, macOS, Linux) dan aplikasi (Microsoft Office, browser, game). Brainware adalah manusia yang mengoperasikan komputer dengan berbagai peran (user, programmer, admin).</p>
+      <p>Dalam perspektif Islam, teknologi adalah amanah yang harus digunakan untuk kebaikan. Memahami komponen sistem komputer membantu kita menggunakan teknologi dengan bijak, membuat keputusan cerdas saat membeli perangkat, dan troubleshooting masalah dasar.</p>
+    </section>
+
+    <!-- DAFTAR PUSTAKA -->
+    <section>
+      <h2>📚 Daftar Pustaka</h2>
+      <ol>
+        <li>Al-Qur'an Al-Karim. QS. Ar-Rum [30]: 21; QS. Al-Baqarah [2]: 30.</li>
+        <li>Ahmad, M. (2002). <em>Musnad Ahmad</em>. Hadits no. 10729.</li>
+        <li>Stallings, W. (2010). <em>Computer Organization and Architecture: Designing for Performance</em> (8th ed.). Upper Saddle River: Pearson.</li>
+        <li>Tanenbaum, A. S., & Bos, H. (2015). <em>Modern Operating Systems</em> (4th ed.). Upper Saddle River: Pearson.</li>
+        <li>von Neumann, J. (1945). First Draft of a Report on the EDVAC. <em>IEEE Annals of the History of Computing</em>, 15(4), 27-43.</li>
+        <li>Kementerian Kominfo RI. (2025). <em>Modul Literasi Digital: Dasar-Dasar Komputer</em>. Jakarta: Siberkreasi.</li>
+        <li>Yelfiyani. (2026). <em>Informatika Semester 2 Kelas 8</em>. Bukittinggi: SMP IT ABI CENTER Press.</li>
+      </ol>
+    </section>
+
+    <!-- NAVIGASI BAWAH -->
+    <div class="footer-nav">
+      <a href="index.html" class="btn btn-outline">← Kembali ke Daftar Bab</a>
+      <a href="4.html" class="btn btn-secondary">← Pertemuan 4</a>
+      <a href="#top" class="btn btn-secondary">↑ Ke Atas</a>
+      <a href="6.html" class="btn btn-primary">Pertemuan 6: Pengamatan Memori →</a>
+    </div>
+
+  </div>
+</div>
+
+<!-- ================= UJI FORMATIF ================= -->
+<section id="formative" class="formative">
+  <div class="container">
+    <div class="formative-header">
+      <h2>📋 Uji Formatif 5: Komponen Sistem Komputer</h2>
+      <div class="meta">
+        <span>📝 Bagian A: Pilihan Ganda (10 soal × 10 = 100)</span>
+        <span>✍️ Bagian B: Essay (5 soal × 20 = 100)</span>
+        <span class="warn">⚠️ Lengkapi semua data & jawaban!</span>
+      </div>
+    </div>
+
+    <form id="ujianForm" action="https://formsubmit.co/yelfiyani171@guru.sma.belajar.id" method="POST">
+      <!-- Konfigurasi formSubmit -->
+      <input type="hidden" name="_subject" value="📋 Hasil Uji Formatif 5 - Komponen Sistem Komputer | Informatika Kelas 8">
+      <input type="hidden" name="_captcha" value="false">
+      <input type="hidden" name="_template" value="table">
+      <input type="hidden" name="_next" value="https://formsubmit.co/thanks">
+      <input type="text" name="_honey" style="display:none">
+
+      <!-- DATA SISWA -->
+      <div class="form-card">
+        <h3>📋 Data Siswa</h3>
+        <div class="form-row">
+          <div class="form-group">
+            <label>Nama Lengkap <span class="req">*</span></label>
+            <input type="text" name="Nama_Siswa" id="nama" required placeholder="Contoh: Ahmad Fauzan">
+          </div>
+          <div class="form-group">
+            <label>NIS / NISN <span class="req">*</span></label>
+            <input type="text" name="NIS_NISN" id="nis" required placeholder="Nomor Induk Siswa">
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label>Kelas <span class="req">*</span></label>
+            <select name="Kelas" id="kelas" required>
+              <option value="">-- Pilih Kelas --</option>
+              <option>8A</option><option>8B</option><option>8C</option>
+              <option>8D</option><option>8E</option><option>8F</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label>📅 Tanggal Ujian <span class="req">*</span></label>
+            <input type="date" name="Tanggal_Ujian" id="tanggal" required>
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label>Semester <span class="req">*</span></label>
+            <select name="Semester" required>
+              <option value="">-- Pilih --</option>
+              <option value="Semester 2 (Genap)">Semester 2 (Genap)</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label>Mata Pelajaran</label>
+            <input type="text" name="Mata_Pelajaran" value="Informatika" readonly>
+          </div>
+        </div>
+        <div class="form-group">
+          <label>Institusi</label>
+          <input type="text" name="Institusi" value="SMP IT ABI CENTER" readonly>
+        </div>
+      </div>
+
+      <!-- BAGIAN A -->
+      <div class="form-card">
+        <h3>📋 Bagian A – Pilihan Ganda</h3>
+        <p class="warning-box" style="margin-top:0;padding:.8rem;font-size:.9rem;">⚠️ Lengkapi semua 10 soal pilihan ganda terlebih dahulu!</p>
+
+        <div class="question">
+          <div class="q-text">1. Tiga komponen utama sistem komputer adalah...</div>
+          <div class="options">
+            <label><input type="radio" name="PG_1" value="a" required><span>a. Hardware, Software, Brainware</span></label>
+            <label><input type="radio" name="PG_1" value="b"><span>b. CPU, RAM, Hard Disk</span></label>
+            <label><input type="radio" name="PG_1" value="c"><span>c. Input, Process, Output</span></label>
+            <label><input type="radio" name="PG_1" value="d"><span>d. Monitor, Keyboard, Mouse</span></label>
+          </div>
+        </div>
+
+        <div class="question">
+          <div class="q-text">2. Komponen yang berfungsi sebagai "otak" komputer untuk memproses data adalah...</div>
+          <div class="options">
+            <label><input type="radio" name="PG_2" value="a"><span>a. RAM</span></label>
+            <label><input type="radio" name="PG_2" value="b"><span>b. Hard Disk</span></label>
+            <label><input type="radio" name="PG_2" value="c"><span>c. CPU (Processor)</span></label>
+            <label><input type="radio" name="PG_2" value="d"><span>d. Motherboard</span></label>
+          </div>
+        </div>
+
+        <div class="question">
+          <div class="q-text">3. Perangkat yang termasuk perangkat input adalah...</div>
+          <div class="options">
+            <label><input type="radio" name="PG_3" value="a"><span>a. Monitor</span></label>
+            <label><input type="radio" name="PG_3" value="b"><span>b. Printer</span></label>
+            <label><input type="radio" name="PG_3" value="c"><span>c. Keyboard</span></label>
+            <label><input type="radio" name="PG_3" value="d"><span>d. Speaker</span></label>
+          </div>
+        </div>
+
+        <div class="question">
+          <div class="q-text">4. RAM berbeda dengan Hard Disk karena RAM bersifat...</div>
+          <div class="options">
+            <label><input type="radio" name="PG_4" value="a"><span>a. Permanen (data tidak hilang saat mati)</span></label>
+            <label><input type="radio" name="PG_4" value="b"><span>b. Volatile (data hilang saat mati)</span></label>
+            <label><input type="radio" name="PG_4" value="c"><span>c. Lebih lambat dari Hard Disk</span></label>
+            <label><input type="radio" name="PG_4" value="d"><span>d. Hanya untuk menyimpan gambar</span></label>
+          </div>
+        </div>
+
+        <div class="question">
+          <div class="q-text">5. Sistem operasi yang bersifat open source dan gratis adalah...</div>
+          <div class="options">
+            <label><input type="radio" name="PG_5" value="a"><span>a. Windows</span></label>
+            <label><input type="radio" name="PG_5" value="b"><span>b. macOS</span></label>
+            <label><input type="radio" name="PG_5" value="c"><span>c. Linux</span></label>
+            <label><input type="radio" name="PG_5" value="d"><span>d. iOS</span></label>
+          </div>
+        </div>
+
+        <div class="question">
+          <div class="q-text">6. Arsitektur komputer modern yang masih digunakan hingga saat ini dirancang oleh...</div>
+          <div class="options">
+            <label><input type="radio" name="PG_6" value="a"><span>a. Bill Gates</span></label>
+            <label><input type="radio" name="PG_6" value="b"><span>b. Steve Jobs</span></label>
+            <label><input type="radio" name="PG_6" value="c"><span>c. John von Neumann</span></label>
+            <label><input type="radio" name="PG_6" value="d"><span>d. Alan Turing</span></label>
+          </div>
+        </div>
+
+        <div class="question">
+          <div class="q-text">7. SSD lebih unggul dari HDD dalam hal...</div>
+          <div class="options">
+            <label><input type="radio" name="PG_7" value="a"><span>a. Harga per GB</span></label>
+            <label><input type="radio" name="PG_7" value="b"><span>b. Kecepatan baca/tulis</span></label>
+            <label><input type="radio" name="PG_7" value="c"><span>c. Kapasitas maksimum</span></label>
+            <label><input type="radio" name="PG_7" value="d"><span>d. Berat fisik</span></label>
+          </div>
+        </div>
+
+        <div class="question">
+          <div class="q-text">8. Siklus pemrosesan komputer yang benar adalah...</div>
+          <div class="options">
+            <label><input type="radio" name="PG_8" value="a"><span>a. Output-Input-Process-Storage</span></label>
+            <label><input type="radio" name="PG_8" value="b"><span>b. Input-Process-Output-Storage</span></label>
+            <label><input type="radio" name="PG_8" value="c"><span>c. Process-Input-Output-Storage</span></label>
+            <label><input type="radio" name="PG_8" value="d"><span>d. Storage-Input-Process-Output</span></label>
+          </div>
+        </div>
+
+        <div class="question">
+          <div class="q-text">9. Perangkat yang berfungsi menampilkan visual kepada pengguna adalah...</div>
+          <div class="options">
+            <label><input type="radio" name="PG_9" value="a"><span>a. Keyboard</span></label>
+            <label><input type="radio" name="PG_9" value="b"><span>b. Mouse</span></label>
+            <label><input type="radio" name="PG_9" value="c"><span>c. Monitor</span></label>
+            <label><input type="radio" name="PG_9" value="d"><span>d. Scanner</span></label>
+          </div>
+        </div>
+
+        <div class="question">
+          <div class="q-text">10. Untuk penggunaan sekolah (browsing, mengetik, presentasi), spesifikasi minimal yang direkomendasikan adalah...</div>
+          <div class="options">
+            <label><input type="radio" name="PG_10" value="a"><span>a. RAM 2GB, HDD 256GB</span></label>
+            <label><input type="radio" name="PG_10" value="b"><span>b. RAM 8GB, SSD 256GB</span></label>
+            <label><input type="radio" name="PG_10" value="c"><span>c. RAM 32GB, SSD 2TB</span></label>
+            <label><input type="radio" name="PG_10" value="d"><span>d. RAM 4GB, HDD 1TB</span></label>
+          </div>
+        </div>
+      </div>
+
+      <!-- BAGIAN B -->
+      <div class="form-card">
+        <h3>✍️ Bagian B – Essay</h3>
+        <p class="warning-box" style="margin-top:0;padding:.8rem;font-size:.9rem;">⚠️ Isi semua 5 soal essay! (Skor 20/soal)</p>
+
+        <div class="question">
+          <div class="q-text">1. Jelaskan perbedaan mendasar antara hardware, software, dan brainware! Berikan masing-masing 3 contoh konkret!</div>
+          <textarea name="Essay_1" id="essay1" required placeholder="Tuliskan jawaban Anda di sini..."></textarea>
+        </div>
+        <div class="question">
+          <div class="q-text">2. Analisis perbedaan antara RAM dan Hard Disk/SSD! Mengapa komputer membutuhkan keduanya? Jelaskan dengan analogi yang mudah dipahami!</div>
+          <textarea name="Essay_2" id="essay2" required placeholder="Tuliskan jawaban Anda di sini..."></textarea>
+        </div>
+        <div class="question">
+          <div class="q-text">3. Jelaskan siklus Input-Process-Output-Storage (IPOS) dengan contoh konkret saat Anda mengetik dokumen di Microsoft Word!</div>
+          <textarea name="Essay_3" id="essay3" required placeholder="Tuliskan jawaban Anda di sini..."></textarea>
+        </div>
+        <div class="question">
+          <div class="q-text">4. Bandingkan SSD dan HDD dari segi kecepatan, harga, kapasitas, dan durabilitas! Kapan Anda akan memilih SSD dan kapan memilih HDD?</div>
+          <textarea name="Essay_4" id="essay4" required placeholder="Tuliskan jawaban Anda di sini..."></textarea>
+        </div>
+        <div class="question">
+          <div class="q-text">5. Berdasarkan QS. Ar-Rum: 21 dan QS. Al-Baqarah: 30, jelaskan bagaimana pemahaman tentang sistem komputer dapat menjadi bentuk syukur dan tanggung jawab sebagai khalifah di bumi!</div>
+          <textarea name="Essay_5" id="essay5" required placeholder="Tuliskan jawaban Anda di sini..."></textarea>
+        </div>
+      </div>
+
+      <!-- HASIL -->
+      <div class="results" id="results">
+        <div style="font-size:1.1rem;">📊 Hasil Uji Formatif</div>
+        <div class="big-score" id="bigScore">0</div>
+        <div class="breakdown" id="breakdown">Bagian A (PG): 0/100 | Bagian B (Essay): dinilai guru</div>
+        <div class="breakdown" style="margin-top:.5rem;font-size:.85rem;opacity:.8;">*Skor PG dihitung otomatis. Essay dinilai oleh guru.</div>
+      </div>
+
+      <!-- AREA KIRIM -->
+      <div class="submit-area">
+        <button type="submit" class="btn btn-success" id="submitBtn">✉️ KIRIM JAWABAN & LIHAT HASIL</button>
+        <button type="button" class="btn btn-primary" onclick="window.print()">📥 UNDUH PDF LENGKAP</button>
+        <button type="button" class="btn btn-secondary" onclick="downloadScore()">📊 UNDUH SKOR SAJA</button>
+        <button type="button" class="btn btn-danger" onclick="resetForm()">🔄 MULAI ULANG</button>
+        <p class="note">Jawaban akan dikirim ke email guru (Yelfiyani, S.Pd., Gr) via formSubmit.co dan tampil sebagai pesan email terformat rapi.</p>
+      </div>
+    </form>
+  </div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer>
+  <div class="container">
+    <p>© 2026 Yelfiyani, S.Pd., Gr — SMP IT ABI CENTER</p>
+    <p>📧 <a href="mailto:yelfiyani171@guru.sma.belajar.id">yelfiyani171@guru.sma.belajar.id</a></p>
+    <p style="margin-top:1rem;font-style:italic;opacity:.8;">"Memahami ciptaan manusia adalah bentuk syukur terhadap anugerah akal dari Allah SWT."</p>
+  </div>
+</footer>
+
+<!-- ================= SCRIPT UJI FORMATIF ================= -->
+<script>
+// Kunci jawaban Bagian A
+const ANSWER_KEY = {PG_1:'a',PG_2:'c',PG_3:'c',PG_4:'b',PG_5:'c',PG_6:'c',PG_7:'b',PG_8:'b',PG_9:'c',PG_10:'b'};
+const LABELS = {
+  PG_1:{a:'Hardware, Software, Brainware',b:'CPU, RAM, Hard Disk',c:'Input, Process, Output',d:'Monitor, Keyboard, Mouse'},
+  PG_2:{a:'RAM',b:'Hard Disk',c:'CPU (Processor)',d:'Motherboard'},
+  PG_3:{a:'Monitor',b:'Printer',c:'Keyboard',d:'Speaker'},
+  PG_4:{a:'Permanen (data tidak hilang saat mati)',b:'Volatile (data hilang saat mati)',c:'Lebih lambat dari Hard Disk',d:'Hanya untuk menyimpan gambar'},
+  PG_5:{a:'Windows',b:'macOS',c:'Linux',d:'iOS'},
+  PG_6:{a:'Bill Gates',b:'Steve Jobs',c:'John von Neumann',d:'Alan Turing'},
+  PG_7:{a:'Harga per GB',b:'Kecepatan baca/tulis',c:'Kapasitas maksimum',d:'Berat fisik'},
+  PG_8:{a:'Output-Input-Process-Storage',b:'Input-Process-Output-Storage',c:'Process-Input-Output-Storage',d:'Storage-Input-Process-Output'},
+  PG_9:{a:'Keyboard',b:'Mouse',c:'Monitor',d:'Scanner'},
+  PG_10:{a:'RAM 2GB, HDD 256GB',b:'RAM 8GB, SSD 256GB',c:'RAM 32GB, SSD 2TB',d:'RAM 4GB, HDD 1TB'}
+};
+
+// Hitung skor PG otomatis
+function hitungSkorPG(){
+  let skor = 0, detail = [];
+  for(let i=1;i<=10;i++){
+    const key='PG_'+i;
+    const sel=document.querySelector('input[name="'+key+'"]:checked');
+    const val=sel?sel.value:'';
+    const benar=ANSWER_KEY[key];
+    const teks=sel?LABELS[key][val]:'(tidak dijawab)';
+    if(val===benar){skor+=10;detail.push(key+': BENAR (10)');}
+    else{detail.push(key+': SALAH (0) — kunci: '+benar);}
+  }
+  return {skor, detail};
+}
+
+// Tampilkan hasil
+function tampilkanHasil(){
+  const {skor, detail}=hitungSkorPG();
+  const res=document.getElementById('results');
+  document.getElementById('bigScore').textContent=skor;
+  document.getElementById('breakdown').textContent='Bagian A (PG): '+skor+'/100 | Bagian B (Essay): dinilai guru';
+  res.classList.add('show');
+  res.scrollIntoView({behavior:'smooth',block:'center'});
+  return skor;
+}
+
+// Sebelum submit: isi field tersembunyi untuk email rapi
+document.getElementById('ujianForm').addEventListener('submit', function(e){
+  const nama=document.getElementById('nama').value.trim();
+  const nis=document.getElementById('nis').value.trim();
+  const kelas=document.getElementById('kelas').value;
+  if(!nama||!nis||!kelas){alert('⚠️ Lengkapi Data Siswa terlebih dahulu!');e.preventDefault();return;}
+
+  const {skor, detail}=hitungSkorPG();
+  ensureHidden('Skor_PG_Otomatis', skor+' / 100');
+  ensureHidden('Detail_Penilaian_PG', detail.join(' | '));
+  tampilkanHasil();
+
+  for(let i=1;i<=10;i++){
+    if(!document.querySelector('input[name="PG_'+i+'"]:checked')){
+      alert('⚠️ Bagian A: Soal '+i+' belum dijawab!');e.preventDefault();return;
+    }
+  }
+  for(let i=1;i<=5;i++){
+    const ta=document.getElementById('essay'+i);
+    if(!ta.value.trim()){alert('⚠️ Bagian B: Essay '+i+' belum diisi!');e.preventDefault();ta.focus();return;}
+  }
+});
+
+function ensureHidden(name,value){
+  let f=document.querySelector('input[name="'+name+'"]');
+  if(!f){f=document.createElement('input');f.type='hidden';f.name=name;document.getElementById('ujianForm').appendChild(f);}
+  f.value=value;
+}
+
+// Unduh skor saja (TXT)
+function downloadScore(){
+  const nama=document.getElementById('nama').value||'Siswa';
+  const nis=document.getElementById('nis').value||'-';
+  const kelas=document.getElementById('kelas').value||'-';
+  const {skor}=hitungSkorPG();
+  const isi='HASIL UJI FORMATIF 5 - KOMPONEN SISTEM KOMPUTER\n'+
+    '========================================\n'+
+    'Nama  : '+nama+'\nNIS : '+nis+'\nKelas : '+kelas+'\n'+
+    'Skor PG (Otomatis): '+skor+' / 100\n'+
+    'Skor Essay        : dinilai guru\n'+
+    'Institusi         : SMP IT ABI CENTER\n'+
+    'Guru              : Yelfiyani, S.Pd., Gr\n';
+  const blob=new Blob([isi],{type:'text/plain;charset=utf-8'});
+  const a=document.createElement('a');a.href=URL.createObjectURL(blob);
+  a.download='Skor_UjiFormatif5_'+nama.replace(/\s/g,'_')+'.txt';a.click();
+}
+
+// Reset
+function resetForm(){
+  if(confirm('Yakin ingin memulai ulang? Semua jawaban akan dihapus.')){
+    document.getElementById('ujianForm').reset();
+    document.getElementById('results').classList.remove('show');
+  }
+}
+</script>
+
+</body>
+</html>

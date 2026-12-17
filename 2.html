@@ -1,0 +1,749 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pertemuan 2: Media Sosial - Informatika Semester 2 Kelas 8 | Yelfiyani, S.Pd., Gr</title>
+<meta name="description" content="Materi Pertemuan 2: Media Sosial - Informatika Semester 2 Kelas 8 SMP IT ABI CENTER. Memahami jenis, fitur, algoritma, dampak, dan etika bermedia sosial secara bijak dan islami.">
+<style>
+:root{--primary:#1a365d;--secondary:#2b6cb0;--accent:#ed8936;--light:#ebf8ff;--dark:#1a202c;--gray:#718096;--success:#38a169;--danger:#e53e3e;--islamic:#2f855a;}
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',Tahoma,Geneva,Verdana,sans-serif;}
+body{line-height:1.7;color:var(--dark);background:#f7fafc;}
+nav{background:var(--primary);padding:1rem 0;position:sticky;top:0;z-index:1000;box-shadow:0 2px 10px rgba(0,0,0,.1);}
+nav .container{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;}
+nav .logo{color:#fff;font-size:1.2rem;font-weight:bold;}
+nav ul{list-style:none;display:flex;gap:1.2rem;flex-wrap:wrap;}
+nav a{color:#fff;text-decoration:none;font-size:.92rem;transition:color .3s;}
+nav a:hover{color:var(--accent);}
+.container{max-width:1100px;margin:0 auto;padding:0 1.5rem;}
+.chapter-header{background:linear-gradient(135deg,var(--primary) 0%,var(--secondary) 100%);color:#fff;padding:3rem 0;text-align:center;}
+.chapter-header .badge{display:inline-block;background:var(--accent);color:#fff;padding:.4rem 1.2rem;border-radius:30px;font-size:.85rem;font-weight:bold;letter-spacing:1px;margin-bottom:1rem;}
+.chapter-header h1{font-size:2.2rem;margin-bottom:.8rem;line-height:1.3;}
+.chapter-header p{font-size:1.05rem;opacity:.95;max-width:750px;margin:0 auto;}
+.action-bar{background:#fff;padding:1.2rem 0;border-bottom:1px solid #e2e8f0;position:sticky;top:60px;z-index:999;box-shadow:0 2px 8px rgba(0,0,0,.05);}
+.action-bar .container{display:flex;gap:1rem;flex-wrap:wrap;justify-content:center;}
+.btn{display:inline-block;padding:.7rem 1.4rem;border-radius:50px;text-decoration:none;font-weight:600;transition:all .3s;border:none;cursor:pointer;font-size:.9rem;}
+.btn-primary{background:var(--accent);color:#fff;}
+.btn-primary:hover{background:#dd7825;transform:translateY(-2px);}
+.btn-secondary{background:var(--secondary);color:#fff;}
+.btn-secondary:hover{background:#2c5282;}
+.btn-outline{background:transparent;color:var(--primary);border:2px solid var(--primary);}
+.btn-outline:hover{background:var(--primary);color:#fff;}
+.btn-success{background:var(--success);color:#fff;}
+.btn-success:hover{background:#2f855a;}
+.btn-danger{background:var(--danger);color:#fff;}
+.btn-danger:hover{background:#c53030;}
+.btn-islamic{background:var(--islamic);color:#fff;}
+.btn-islamic:hover{background:#276749;}
+.content{padding:3rem 0;}
+section{margin-bottom:3rem;}
+h2{color:var(--primary);font-size:1.6rem;margin-bottom:1.2rem;padding-bottom:.5rem;border-bottom:3px solid var(--accent);}
+h3{color:var(--secondary);font-size:1.25rem;margin:1.5rem 0 .8rem;}
+h4{color:var(--primary);font-size:1.05rem;margin:1rem 0 .5rem;}
+p{margin-bottom:1rem;text-align:justify;}
+ul,ol{margin:0 0 1rem 1.5rem;}
+li{margin-bottom:.4rem;}
+.highlight-box{background:var(--light);border-left:5px solid var(--secondary);padding:1.5rem;border-radius:8px;margin:1.5rem 0;}
+.concept-box{background:#fff;border:2px solid var(--secondary);border-radius:12px;padding:1.8rem;margin:1.5rem 0;box-shadow:0 5px 20px rgba(0,0,0,.08);}
+.concept-box h4{color:var(--primary);margin-top:0;}
+.case-box{background:#fffbeb;border:2px dashed var(--accent);border-radius:12px;padding:1.5rem;margin:1.5rem 0;}
+.case-box h4{color:var(--accent);margin-top:0;}
+.case-box .lesson{margin-top:1rem;padding-top:1rem;border-top:1px solid #f6e05e;font-style:italic;}
+.reflection-box{background:#f0fff4;border-left:5px solid var(--success);padding:1.5rem;border-radius:8px;margin:1.5rem 0;}
+.reflection-box h4{color:var(--success);margin-top:0;}
+.islamic-box{background:linear-gradient(135deg,#f0fff4 0%,#c6f6d5 100%);border:2px solid var(--islamic);border-radius:12px;padding:1.8rem;margin:1.5rem 0;}
+.islamic-box h4{color:var(--islamic);margin-top:0;}
+.islamic-box .arabic{font-family:'Traditional Arabic','Amiri',serif;font-size:1.6rem;text-align:right;direction:rtl;color:var(--islamic);margin:1rem 0;line-height:2.2;}
+.islamic-box .translation{font-style:italic;color:var(--dark);margin-bottom:.5rem;}
+.islamic-box .source{font-weight:bold;color:var(--islamic);font-size:.9rem;}
+.tip-box{background:#fefcbf;border-left:5px solid var(--accent);padding:1.5rem;border-radius:8px;margin:1.5rem 0;}
+.tip-box h4{color:var(--accent);margin-top:0;}
+.warning-box{background:#fed7d7;border-left:5px solid var(--danger);padding:1.5rem;border-radius:8px;margin:1.5rem 0;}
+.warning-box h4{color:var(--danger);margin-top:0;}
+.video-box{background:var(--dark);color:#fff;padding:2rem;border-radius:12px;text-align:center;margin:1.5rem 0;}
+.video-box h4{color:var(--accent);margin-top:0;}
+.video-box p{color:#cbd5e0;}
+table{width:100%;border-collapse:collapse;margin:1.5rem 0;background:#fff;box-shadow:0 3px 10px rgba(0,0,0,.08);border-radius:8px;overflow:hidden;}
+th{background:var(--primary);color:#fff;padding:.9rem;text-align:left;font-weight:600;}
+td{padding:.8rem .9rem;border-bottom:1px solid #e2e8f0;}
+tr:nth-child(even){background:#f7fafc;}
+tr:hover{background:#ebf8ff;}
+.formative{background:var(--light);padding:3rem 0;}
+.formative-header{text-align:center;margin-bottom:2rem;}
+.formative-header h2{border:none;font-size:1.8rem;}
+.formative-header .meta{display:flex;gap:1rem;justify-content:center;flex-wrap:wrap;margin-top:1rem;}
+.formative-header .meta span{background:var(--secondary);color:#fff;padding:.4rem 1rem;border-radius:20px;font-size:.85rem;}
+.formative-header .meta span.warn{background:var(--danger);}
+.form-card{background:#fff;border-radius:12px;padding:2rem;margin-bottom:2rem;box-shadow:0 5px 20px rgba(0,0,0,.08);}
+.form-card h3{color:var(--primary);border-bottom:2px solid var(--accent);padding-bottom:.5rem;margin-top:0;}
+.form-group{margin-bottom:1.2rem;}
+.form-group label{display:block;font-weight:600;margin-bottom:.4rem;color:var(--primary);}
+.form-group label .req{color:var(--danger);}
+.form-group input,.form-group select,.form-group textarea{width:100%;padding:.7rem;border:2px solid #e2e8f0;border-radius:8px;font-size:.95rem;transition:border-color .3s;font-family:inherit;}
+.form-group input:focus,.form-group select:focus,.form-group textarea:focus{outline:none;border-color:var(--secondary);}
+.form-row{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1rem;}
+.question{background:#f7fafc;border-radius:8px;padding:1.2rem;margin-bottom:1.2rem;border-left:4px solid var(--secondary);}
+.question .q-text{font-weight:600;margin-bottom:.8rem;color:var(--dark);}
+.question .options label{display:block;padding:.5rem .8rem;margin-bottom:.4rem;background:#fff;border-radius:6px;cursor:pointer;transition:all .2s;border:2px solid transparent;}
+.question .options label:hover{background:var(--light);}
+.question .options input[type="radio"]{margin-right:.6rem;}
+.question .options input[type="radio"]:checked+span{font-weight:600;color:var(--secondary);}
+.question textarea{min-height:100px;}
+.question .score-hint{font-size:.8rem;color:var(--gray);margin-top:.4rem;}
+.results{background:var(--primary);color:#fff;padding:1.5rem;border-radius:12px;text-align:center;margin:2rem 0;display:none;}
+.results.show{display:block;}
+.results .big-score{font-size:3rem;font-weight:bold;color:var(--accent);margin:.5rem 0;}
+.results .breakdown{font-size:1rem;opacity:.9;}
+.submit-area{text-align:center;padding:1.5rem;background:#fff;border-radius:12px;box-shadow:0 5px 20px rgba(0,0,0,.08);}
+.submit-area .btn{margin:.3rem;}
+.submit-area .note{font-size:.85rem;color:var(--gray);margin-top:1rem;}
+footer{background:var(--dark);color:#fff;padding:2rem 0;text-align:center;}
+footer a{color:var(--accent);text-decoration:none;}
+footer a:hover{text-decoration:underline;}
+.footer-nav{margin-bottom:1rem;display:flex;gap:1rem;justify-content:center;flex-wrap:wrap;}
+@media(max-width:768px){.chapter-header h1{font-size:1.6rem;}nav ul{gap:.8rem;}.form-row{grid-template-columns:1fr;}.action-bar .container{flex-direction:column;align-items:stretch;}}
+@media print{nav,.action-bar,.submit-area,.btn{display:none!important;}.formative{background:#fff!important;}}
+</style>
+</head>
+<body id="top">
+
+<!-- ================= NAVIGASI ================= -->
+<nav>
+  <div class="container">
+    <div class="logo">📘 Informatika Kls 8</div>
+    <ul>
+      <li><a href="index.html">Beranda</a></li>
+      <li><a href="index.html#about">Tentang</a></li>
+      <li><a href="index.html#toc">Daftar Bab</a></li>
+      <li><a href="index.html#author">Penulis</a></li>
+      <li><a href="index.html#response">Respon</a></li>
+    </ul>
+  </div>
+</nav>
+
+<!-- ================= HEADER BAB ================= -->
+<header class="chapter-header">
+  <div class="container">
+    <span class="badge">PERTEMUAN 2</span>
+    <h1>Media Sosial (Social Media)</h1>
+    <p>Memahami jenis, fitur, algoritma, dampak positif-negatif, serta etika bermedia sosial secara bijak, sehat, dan sesuai nilai-nilai Islam di era keterbukaan informasi.</p>
+  </div>
+</header>
+
+<!-- ================= ACTION BAR ================= -->
+<div class="action-bar">
+  <div class="container">
+    <a href="index.html" class="btn btn-outline">← Kembali ke Daftar Bab</a>
+    <a href="1.html" class="btn btn-secondary">← Pertemuan 1</a>
+    <a href="#pendahuluan" class="btn btn-primary">Mulai Membaca</a>
+    <a href="#formative" class="btn btn-success">📋 Uji Formatif</a>
+    <a href="3.html" class="btn btn-secondary">Pertemuan 3 →</a>
+  </div>
+</div>
+
+<!-- ================= ISI MATERI ================= -->
+<div class="content">
+  <div class="container">
+
+    <!-- PENDAHULUAN -->
+    <section id="pendahuluan">
+      <h2>Pendahuluan</h2>
+      <p>Media sosial telah menjadi bagian tak terpisahkan dari kehidupan remaja Indonesia. Berdasarkan data <strong>We Are Social & Meltwater (2025)</strong>, Indonesia memiliki lebih dari <strong>167 juta pengguna media sosial aktif</strong>, dengan rata-rata waktu penggunaan mencapai <strong>3 jam 14 menit per hari</strong>. Untuk siswa SMP kelas 8 yang berada pada fase remaja awal, media sosial bukan sekadar alat komunikasi, melainkan <strong>ruang identitas, ekspresi, dan sosialisasi</strong>.</p>
+      <p>Namun, di balik kemudahan dan keseruan bermedia sosial, tersimpan risiko serius: <em>adiksi, cyberbullying, FOMO (Fear of Missing Out), echo chamber, hoaks, hingga eksploitasi data pribadi</em>. Tanpa pemahaman yang memadai, siswa dapat terjebak dalam pola penggunaan yang merusak kesehatan mental, prestasi belajar, dan akhlak.</p>
+      <p>Dalam perspektif Islam, media sosial adalah "amplifier" dari apa yang ada di hati. Jika hati penuh kebaikan, media sosial menjadi ladang pahala jariyah. Jika hati lemah, media sosial menjadi ladang dosa yang menyebar luas. Oleh karena itu, materi ini dirancang untuk membekali siswa dengan <strong>literasi media sosial yang utuh</strong>: teknis, psikologis, dan spiritual.</p>
+
+      <div class="islamic-box">
+        <h4>🕌 Landasan Spiritual: Menjaga Apa yang Kita Sebarkan</h4>
+        <div class="arabic">يَا أَيُّهَا الَّذِينَ آمَنُوا إِنْ جَاءَكُمْ فَاسِقٌ بِنَبَإٍ فَتَبَيَّنُوا أَنْ تُصِيبُوا قَوْمًا بِجَهَالَةٍ فَتُصْبِحُوا عَلَىٰ مَا فَعَلْتُمْ نَادِمِينَ</div>
+        <p class="translation">"Wahai orang-orang yang beriman! Jika seseorang yang fasik datang kepadamu membawa suatu berita, maka telitilah (tabayyun) kebenarannya, agar kamu tidak mencelakakan suatu kaum karena kebodohan (kekurangcermatan), yang akhirnya kamu menyesali perbuatanmu itu."</p>
+        <p class="source">— QS. Al-Hujurat [49]: 6</p>
+        <p style="margin-top:1rem;">Ayat ini adalah <strong>landasan utama etika bermedia sosial</strong> dalam Islam. Setiap berita, gambar, atau video yang kita <em>share</em> tanpa verifikasi dapat mencelakakan orang lain — dan penyesalan datang setelah viral.</p>
+      </div>
+    </section>
+
+    <!-- KONSEP KUNCI -->
+    <section>
+      <h2>🔑 Konsep Kunci</h2>
+      <div class="concept-box">
+        <h4>Definisi Media Sosial</h4>
+        <p><strong>Media sosial</strong> adalah platform digital berbasis internet yang memungkinkan pengguna membuat, berbagi, dan bertukar konten (teks, gambar, video, audio) serta berinteraksi satu sama lain dalam jaringan sosial virtual (Kaplan & Haenlein, 2010).</p>
+        <ul>
+          <li><strong>Konten Buatan Pengguna (User-Generated Content / UGC):</strong> Konten yang dibuat dan diunggah oleh pengguna, bukan oleh platform.</li>
+          <li><strong>Algoritma Feed:</strong> Sistem otomatis yang menentukan konten mana yang muncul di beranda berdasarkan minat, interaksi, dan demografi pengguna.</li>
+          <li><strong>Jejaring Sosial (Social Network):</strong> Kumpulan hubungan antar pengguna yang terbentuk melalui pertemanan, pengikut, atau interaksi.</li>
+          <li><strong>Engagement:</strong> Tingkat interaksi pengguna terhadap konten (like, komentar, share, save, watch time).</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- STUDI KASUS 1 -->
+    <section>
+      <div class="case-box">
+        <h4>📖 Studi Kasus 1: "Viral karena Marah"</h4>
+        <p>Seorang siswi SMP di Jawa Tengah merekam video dirinya marah-marah kepada guru karena ditegur di kelas. Video itu diunggah ke TikTok dengan caption provokatif. Dalam 6 jam, video ditonton 2 juta kali, dikomentari ribuan netizen — sebagian mendukung, sebagian mengecam. Sekolah mendapat sorotan negatif, guru merasa terhina, dan siswi tersebut akhirnya dipindahkan sekolahnya karena tekanan sosial.</p>
+        <p class="lesson"><strong>Pelajaran:</strong> Emosi sesaat di media sosial dapat menghancurkan reputasi jangka panjang. Sebelum mengunggah, tanyakan: "Apakah saya rela jika video ini dilihat oleh calon mertua, calon atasan, atau anak saya kelak?"</p>
+      </div>
+    </section>
+
+    <!-- REFLEKSI KONTEKS INDONESIA -->
+    <section>
+      <div class="reflection-box">
+        <h4>💭 Refleksi untuk Siswa Indonesia</h4>
+        <p>Indonesia adalah negara dengan <strong>pengguna TikTok, Instagram, dan WhatsApp terbesar di Asia Tenggara</strong>. Budaya <em>ngopi, nongkrong, dan eksis</em> berpadu dengan kemudahan gawai membuat media sosial menjadi "rumah kedua" remaja. Namun, keragaman suku, agama, dan budaya juga membuat konten mudah dipelintir menjadi SARA. Siswa Indonesia perlu membiasakan <em>tabayyun, adab, dan empati digital</em> sebelum berkomentar atau membagikan konten.</p>
+      </div>
+    </section>
+
+    <!-- 1.1 LANDASAN TEORETIS -->
+    <section>
+      <h2>1.1 Landasan Teoretis Media Sosial</h2>
+
+      <h3>1.1.1 Uses and Gratifications Theory (Katz, Blumler & Gurevitch, 1973)</h3>
+      <p>Teori ini menjelaskan bahwa pengguna <strong>aktif memilih media</strong> untuk memenuhi kebutuhan tertentu. Lima kebutuhan utama yang dipenuhi media sosial:</p>
+      <table>
+        <tr><th>Kebutuhan</th><th>Penjelasan</th><th>Contoh pada Siswa SMP</th></tr>
+        <tr><td>Informasi</td><td>Mencari berita, tutorial, pengetahuan</td><td>Menonton video belajar matematika di YouTube</td></tr>
+        <tr><td>Identitas Pribadi</td><td>Membangun citra diri dan eksistensi</td><td>Posting foto OOTD untuk mendapat validasi</td></tr>
+        <tr><td>Integrasi Sosial</td><td>Merasa bagian dari komunitas</td><td>Ikut grup WhatsApp kelas atau fandom K-Pop</td></tr>
+        <tr><td>Hiburan</td><td>Mengisi waktu luang, melepas stres</td><td>Scrolling TikTok sebelum tidur</td></tr>
+        <tr><td>Eskapisme</td><td>Melarikan diri dari tekanan dunia nyata</td><td>Main game online saat stres ujian</td></tr>
+      </table>
+
+      <h3>1.1.2 Social Presence Theory (Short, Williams & Christie, 1976)</h3>
+      <p>Teori ini mengukur sejauh mana media sosial mampu menghadirkan "rasa kehadiran" orang lain. Media dengan <em>social presence</em> tinggi (video call, live streaming) terasa lebih intim dan personal dibanding media dengan <em>social presence</em> rendah (teks, komentar). Pemahaman ini membantu siswa memilih media yang tepat untuk konteks komunikasi yang berbeda.</p>
+
+      <h3>1.1.3 Media Richness Theory (Daft & Lengel, 1986)</h3>
+      <p>Teori ini menjelaskan bahwa setiap media memiliki "kekayaan" berbeda dalam menyampaikan pesan. Pesan kompleks (misalnya meminta maaf, menjelaskan konflik) membutuhkan media "kaya" seperti tatap muka atau video call, bukan teks singkat yang rawan disalahpahami.</p>
+
+      <h3>1.1.4 Perspektif Islam: Media sebagai Amanah</h3>
+      <p>Dalam Islam, lisan dan tulisan adalah <strong>amanah</strong> yang akan dipertanggungjawabkan di akhirat. Media sosial memperluas jangkauan "lisan" tersebut ke ribuan bahkan jutaan orang. Rasulullah ﷺ bersabda:</p>
+      <div class="islamic-box">
+        <div class="arabic">كَفَى بِالْمَرْءِ كَذِبًا أَنْ يُحَدِّثَ بِكُلِّ مَا سَمِعَ</div>
+        <p class="translation">"Cukuplah seseorang dikatakan pendusta apabila ia menceritakan setiap yang ia dengar (tanpa verifikasi)."</p>
+        <p class="source">— HR. Muslim no. 5</p>
+        <p style="margin-top:.8rem;"><strong>Relevansi digital:</strong> Forward berita tanpa cek fakta = berdosa. Share konten hoaks = ikut menyebarkan kebohongan.</p>
+      </div>
+
+      <div class="video-box">
+        <h4>🎥 Video: Bagaimana Algoritma Media Sosial Bekerja?</h4>
+        <p>Simak video berikut untuk memahami mengapa beranda TikTok dan Instagram Anda "tahu" apa yang Anda suka.</p>
+        <p style="margin-top:1rem;opacity:.8;">Sumber: YouTube / Kanal Siberkreasi Kominfo</p>
+      </div>
+    </section>
+
+    <!-- 1.2 JENIS & PLATFORM -->
+    <section>
+      <h2>1.2 Jenis-Jenis Platform Media Sosial</h2>
+      <table>
+        <tr><th>Platform</th><th>Jenis Utama</th><th>Fitur Khas</th><th>Demografi Dominan</th><th>Risiko Utama</th></tr>
+        <tr><td><strong>Instagram</strong></td><td>Foto & Video Pendek</td><td>Feed, Story, Reels, DM</td><td>Remaja & Dewasa Muda (13-34 th)</td><td>Body image, FOMO, cyberbullying</td></tr>
+        <tr><td><strong>TikTok</strong></td><td>Video Pendek Vertikal</td><td>For You Page, Duet, Stitch</td><td>Gen Z & Alpha (10-24 th)</td><td>Adiksi, konten berbahaya, tantangan viral</td></tr>
+        <tr><td><strong>YouTube</strong></td><td>Video Panjang</td><td>Subscribe, Shorts, Live</td><td>Semua Usia</td><td>Konten tidak pantas, komentar toxic</td></tr>
+        <tr><td><strong>WhatsApp</strong></td><td>Pesan Instan</td><td>Chat, Grup, Status, Channel</td><td>Semua Usia (dominan dewasa)</td><td>Hoaks berantai, privasi grup</td></tr>
+        <tr><td><strong>X (Twitter)</strong></td><td>Mikroblog</td><td>Tweet, Thread, Spaces</td><td>Dewasa, Jurnalis, Aktivis</td><td>Ujaran kebencian, cancel culture</td></tr>
+        <tr><td><strong>Facebook</strong></td><td>Jejaring Sosial</td><td>Feed, Grup, Marketplace</td><td>Dewasa & Orang Tua (30+ th)</td><td>Privasi, penipuan, hoaks politik</td></tr>
+        <tr><td><strong>Snapchat</strong></td><td>Pesan Sementara</td><td>Snap, Story, Filter AR</td><td>Remaja (13-24 th)</td><td>Sexting, screenshot diam-diam</td></tr>
+        <tr><td><strong>Discord</strong></td><td>Komunitas & Gaming</td><td>Server, Voice Channel</td><td>Gamer & Komunitas Niche</td><td>Kontak dengan orang asing, grooming</td></tr>
+      </table>
+
+      <div class="tip-box">
+        <h4>💡 Tips Memilih Platform yang Tepat</h4>
+        <ul>
+          <li><strong>Untuk belajar:</strong> YouTube, LinkedIn Learning, Ruangguru.</li>
+          <li><strong>Untuk silaturahmi keluarga:</strong> WhatsApp Grup Keluarga.</li>
+          <li><strong>Untuk kreativitas:</strong> Instagram, TikTok (dengan batasan waktu).</li>
+          <li><strong>Untuk diskusi serius:</strong> Forum, Discord server terkurasi.</li>
+          <li><strong>Hindari:</strong> Platform yang tidak sesuai usia (17+ untuk di bawah umur).</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 1.3 FITUR & ALGORITMA -->
+    <section>
+      <h2>1.3 Fitur Utama & Cara Kerja Algoritma</h2>
+
+      <h3>1.3.1 Fitur-Fitur Umum Media Sosial</h3>
+      <table>
+        <tr><th>Fitur</th><th>Fungsi</th><th>Dampak Positif</th><th>Dampak Negatif</th></tr>
+        <tr><td><strong>Feed / Beranda</strong></td><td>Menampilkan konten dari akun yang diikuti</td><td>Update informasi teman</td><td>Scrolling tanpa akhir (doomscrolling)</td></tr>
+        <tr><td><strong>Story</strong></td><td>Konten 24 jam yang hilang otomatis</td><td>Update harian ringan</td><td>Tekanan untuk selalu eksis</td></tr>
+        <tr><td><strong>Reels / Short Video</strong></td><td>Video pendek vertikal</td><td>Kreativitas, hiburan</td><td>Adiksi, konten dangkal</td></tr>
+        <tr><td><strong>Live Streaming</strong></td><td>Siaran langsung</td><td>Interaksi real-time</td><td>Konten tidak terfilter, risiko eksploitasi</td></tr>
+        <tr><td><strong>Direct Message (DM)</strong></td><td>Pesan pribadi</td><td>Komunikasi privat</td><td>Grooming, pelecehan siber</td></tr>
+        <tr><td><strong>Like / Reaction</strong></td><td>Memberi apresiasi</td><td>Validasi sosial</td><td>Ketergantungan pada likes</td></tr>
+        <tr><td><strong>Comment</strong></td><td>Berinteraksi di konten</td><td>Diskusi, feedback</td><td>Cyberbullying, hate speech</td></tr>
+        <tr><td><strong>Share / Repost</strong></td><td>Menyebarkan konten</td><td>Amplifikasi informasi</td><td>Penyebaran hoaks cepat</td></tr>
+      </table>
+
+      <h3>1.3.2 Cara Kerja Algoritma (Sederhana)</h3>
+      <p>Algoritma media sosial bekerja dengan <strong>mempelajari perilaku pengguna</strong> untuk menampilkan konten yang paling mungkin membuat pengguna <em>betah berlama-lama</em>. Faktor utama:</p>
+      <ol>
+        <li><strong>Interaksi:</strong> Like, komentar, share, save, watch time.</li>
+        <li><strong>Relevansi:</strong> Kesamaan topik dengan minat pengguna.</li>
+        <li><strong>Recency:</strong> Konten baru lebih diprioritaskan.</li>
+        <li><strong>Relationship:</strong> Konten dari akun yang sering berinteraksi dengan Anda.</li>
+        <li><strong>Engagement Rate:</strong> Seberapa banyak orang lain berinteraksi dengan konten tersebut.</li>
+      </ol>
+
+      <div class="warning-box">
+        <h4>⚠️ Bahaya "Filter Bubble" & "Echo Chamber"</h4>
+        <ul>
+          <li><strong>Filter Bubble:</strong> Algoritma hanya menampilkan konten yang sesuai minat Anda, sehingga Anda tidak pernah melihat perspektif lain.</li>
+          <li><strong>Echo Chamber:</strong> Anda hanya berinteraksi dengan orang yang sepemikiran, sehingga opini Anda semakin ekstrem tanpa koreksi.</li>
+          <li><strong>Dampak:</strong> Polarisasi, intoleransi, mudah percaya hoaks yang "mengonfirmasi" keyakinan Anda.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 1.4 DAMPAK -->
+    <section>
+      <h2>1.4 Dampak Positif & Negatif Media Sosial</h2>
+      <table>
+        <tr><th>Aspek</th><th>Dampak Positif</th><th>Dampak Negatif</th></tr>
+        <tr><td><strong>Pendidikan</strong></td><td>Akses tutorial, kelas online, diskusi akademik</td><td>Distraksi belajar, mencontek, plagiarisme</td></tr>
+        <tr><td><strong>Sosial</strong></td><td>Menjaga silaturahmi, menemukan komunitas</td><td>Isolasi sosial nyata, FOMO, perbandingan sosial</td></tr>
+        <tr><td><strong>Ekonomi</strong></td><td>Usaha online, affiliate marketing, konten kreator</td><td>Konsumerisme, judi online, penipuan</td></tr>
+        <tr><td><strong>Kesehatan Mental</strong></td><td>Dukungan emosional, ruang curhat</td><td>Depresi, kecemasan, body dysmorphia, adiksi</td></tr>
+        <tr><td><strong>Identitas</strong></td><td>Eksplorasi diri, ekspresi kreativitas</td><td>Krisis identitas, tekanan untuk "perfect"</td></tr>
+        <tr><td><strong>Informasi</strong></td><td>Berita cepat, literasi digital</td><td>Hoaks, misinformasi, disinformasi</td></tr>
+      </table>
+
+      <div class="case-box">
+        <h4>📖 Studi Kasus 2: FOMO yang Merusak Prestasi</h4>
+        <p>Raka (14 tahun) dulunya siswa berprestasi. Setelah mendapat smartphone, ia mulai aktif di TikTok dan Instagram. Ia takut ketinggalan tren, sehingga selalu mengecek HP setiap 5 menit — bahkan saat belajar dan di kelas. Nilai rapornya turun drastis dari 85 menjadi 62. Ia juga mulai sulit tidur karena scrolling hingga pukul 2 pagi.</p>
+        <p class="lesson"><strong>Diagnosis:</strong> Raka mengalami <em>FOMO (Fear of Missing Out)</em> dan <em>sleep deprivation</em> akibat penggunaan media sosial berlebihan. Solusi: digital detox, batasan waktu layar, dan penggantian kebiasaan dengan aktivitas fisik.</p>
+      </div>
+    </section>
+
+    <!-- 1.5 PRINSIP ETIKA -->
+    <section>
+      <h2>1.5 Prinsip Etika Bermedia Sosial (Netiquette + Adab Islami)</h2>
+      <table>
+        <tr><th>Prinsip</th><th>Penjelasan</th><th>Landasan</th><th>Contoh Penerapan</th></tr>
+        <tr><td><strong>Tabayyun</strong></td><td>Verifikasi sebelum share</td><td>QS. Al-Hujurat: 6</td><td>Cek sumber berita sebelum forward</td></tr>
+        <tr><td><strong>Hifzh al-'Irdh</strong></td><td>Menjaga kehormatan diri & orang lain</td><td>QS. Al-Hujurat: 12</td><td>Tidak mengunggah aib teman</td></tr>
+        <tr><td><strong>Hifzh al-'Aurath</strong></td><td>Menjaga aurat & privasi</td><td>QS. An-Nur: 30-31</td><td>Tidak posting foto tanpa hijab/aurat tertutup</td></tr>
+        <tr><td><strong>Qaulan Sadida</strong></td><td>Berkata benar & jujur</td><td>QS. Al-Ahzab: 70</td><td>Tidak membuat caption menipu (clickbait)</td></tr>
+        <tr><td><strong>Qaulan Ma'rufa</strong></td><td>Berkata baik & sopan</td><td>QS. Al-Baqarah: 235</td><td>Komentar positif, tidak hate speech</td></tr>
+        <tr><td><strong>Tidak Ghibah</strong></td><td>Tidak membicarakan keburukan orang</td><td>QS. Al-Hujurat: 12</td><td>Tidak ikut grup "spill" atau gosip</td></tr>
+        <tr><td><strong>Adab Bertanya</strong></td><td>Sopan dalam DM/komentar</td><td>QS. An-Nur: 27-28</td><td>Ucapkan salam, perkenalkan diri</td></tr>
+      </table>
+
+      <div class="islamic-box">
+        <h4>🕌 Dalil Pendukung: Larangan Mengikuti Tanpa Ilmu</h4>
+        <div class="arabic">وَلَا تَقْفُ مَا لَيْسَ لَكَ بِهِ عِلْمٌ ۚ إِنَّ السَّمْعَ وَالْبَصَرَ وَالْفُؤَادَ كُلُّ أُولَٰئِكَ كَانَ عَنْهُ مَسْئُولًا</div>
+        <p class="translation">"Dan janganlah kamu mengikuti apa yang kamu tidak mempunyai pengetahuan tentangnya. Sesungguhnya pendengaran, penglihatan dan hati, semuanya itu akan diminta pertanggungjawabannya."</p>
+        <p class="source">— QS. Al-Isra [17]: 36</p>
+        <p style="margin-top:.8rem;"><strong>Relevansi digital:</strong> Jangan asal like, share, atau komentar jika tidak paham konteksnya. Setiap jari yang mengetik akan dimintai pertanggungjawaban.</p>
+      </div>
+    </section>
+
+    <!-- 1.6 STRATEGI PENGELOLAAN -->
+    <section>
+      <h2>1.6 Strategi & Teknik Pengelolaan Media Sosial Sehat</h2>
+
+      <h3>1.6.1 Teknik Preventif (Sebelum Beraktivitas)</h3>
+      <table>
+        <tr><th>Teknik</th><th>Deskripsi</th><th>Contoh</th></tr>
+        <tr><td><strong>Digital Wellbeing</strong></td><td>Atur batas waktu harian per aplikasi</td><td>Instagram max 30 menit/hari via Screen Time</td></tr>
+        <tr><td><strong>Curate Your Feed</strong></td><td>Unfollow akun yang tidak bermanfaat</td><td>Unfollow akun toxic, follow akun edukasi</td></tr>
+        <tr><td><strong>Privacy Check-up</strong></td><td>Periksa pengaturan privasi rutin</td><td>Akun di-set private, DM hanya dari teman</td></tr>
+        <tr><td><strong>Mindful Scrolling</strong></td><td>Sadar mengapa membuka aplikasi</td><td>Tanya diri: "Saya buka IG untuk apa?"</td></tr>
+      </table>
+
+      <h3>1.6.2 Teknik Korektif (Setelah Terlanjur Berlebihan)</h3>
+      <table>
+        <tr><th>Teknik</th><th>Deskripsi</th><th>Contoh</th></tr>
+        <tr><td><strong>Digital Detox</strong></td><td>Istirahat total dari media sosial</td><td>1 minggu tanpa TikTok, ganti dengan baca buku</td></tr>
+        <tr><td><strong>Notification Audit</strong></td><td>Matikan notifikasi yang tidak penting</td><td>Matikan notifikasi "likes", hanya aktifkan DM</td></tr>
+        <tr><td><strong>Content Audit</strong></td><td>Hapus unggahan yang tidak sesuai nilai</td><td>Hapus foto lama yang memalukan</td></tr>
+        <tr><td><strong>Replacement Activity</strong></td><td>Ganti kebiasaan scroll dengan aktivitas positif</td><td>Olahraga, mengaji, les, hobby</td></tr>
+      </table>
+
+      <div class="video-box">
+        <h4>🎥 Video: Cara Mengatur Screen Time di Android & iPhone</h4>
+        <p>Panduan langkah demi langkah membatasi waktu layar dan mengatur fokus belajar.</p>
+        <p style="margin-top:1rem;opacity:.8;">Sumber: YouTube / Kanal Digital Wellbeing</p>
+      </div>
+
+      <div class="tip-box">
+        <h4>💡 Tips Praktis: Aturan 3T Bermedia Sosial</h4>
+        <ul>
+          <li><strong>TABAYYUN</strong> — Cek kebenaran sebelum share.</li>
+          <li><strong>TADABBUR</strong> — Renungkan dampak sebelum posting.</li>
+          <li><strong>TAWAKKAL</strong> — Serahkan hasil kepada Allah setelah berusaha baik.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- KESIMPULAN -->
+    <section>
+      <h2>Kesimpulan</h2>
+      <p>Media sosial adalah alat netral yang dampaknya ditentukan oleh cara penggunaannya. Platform seperti Instagram, TikTok, YouTube, dan WhatsApp menawarkan peluang besar untuk belajar, berkarya, dan bersilaturahmi — namun juga menyimpan risiko adiksi, cyberbullying, FOMO, dan penyebaran hoaks.</p>
+      <p>Dalam perspektif Islam, media sosial adalah <strong>amplifier amal</strong>: kebaikan yang dishare menjadi jariyah, keburukan yang viral menjadi dosa yang terus mengalir. Prinsip tabayyun (QS. Al-Hujurat: 6), menjaga aurat (QS. An-Nur: 30-31), dan tidak ghibah (QS. Al-Hujurat: 12) adalah kompas etika yang harus dipegang setiap muslim di ruang digital.</p>
+      <p>Siswa kelas 8 yang menguasai literasi media sosial — memahami algoritma, mengenali dampak, dan menerapkan adab islami — akan tumbuh menjadi <strong>warga digital yang cerdas, sehat, dan berakhlak mulia</strong>.</p>
+    </section>
+
+    <!-- DAFTAR PUSTAKA -->
+    <section>
+      <h2>📚 Daftar Pustaka</h2>
+      <ol>
+        <li>Al-Qur'an Al-Karim. QS. Al-Hujurat [49]: 6, 12; QS. An-Nur [24]: 27-28, 30-31; QS. Al-Isra [17]: 36; QS. Al-Ahzab [33]: 70; QS. Al-Baqarah [2]: 235.</li>
+        <li>Muslim, I. (2002). <em>Shahih Muslim</em>. Kitab Al-Muqaddimah, Hadits no. 5.</li>
+        <li>Kaplan, A. M., & Haenlein, M. (2010). Users of the world, unite! The challenges and opportunities of Social Media. <em>Business Horizons</em>, 53(1), 59-68.</li>
+        <li>Katz, E., Blumler, J. G., & Gurevitch, M. (1973). Uses and gratifications research. <em>The Public Opinion Quarterly</em>, 37(4), 509-523.</li>
+        <li>Short, J., Williams, E., & Christie, B. (1976). <em>The Social Psychology of Telecommunications</em>. London: Wiley.</li>
+        <li>Daft, R. L., & Lengel, R. H. (1986). Organizational information requirements, media richness and structural design. <em>Management Science</em>, 32(5), 554-571.</li>
+        <li>Kementerian Kominfo RI. (2025). <em>Modul Literasi Digital: Media Sosial Sehat</em>. Jakarta: Siberkreasi.</li>
+        <li>We Are Social & Meltwater. (2025). <em>Digital 2025: Indonesia Report</em>.</li>
+        <li>Yelfiyani. (2026). <em>Informatika Semester 2 Kelas 8</em>. Bukittinggi: SMP IT ABI CENTER Press.</li>
+      </ol>
+    </section>
+
+    <!-- NAVIGASI BAWAH -->
+    <div class="footer-nav">
+      <a href="index.html" class="btn btn-outline">← Kembali ke Daftar Bab</a>
+      <a href="1.html" class="btn btn-secondary">← Pertemuan 1</a>
+      <a href="#top" class="btn btn-secondary">↑ Ke Atas</a>
+      <a href="3.html" class="btn btn-primary">Pertemuan 3: Etika Bermedia Digital →</a>
+    </div>
+
+  </div>
+</div>
+
+<!-- ================= UJI FORMATIF ================= -->
+<section id="formative" class="formative">
+  <div class="container">
+    <div class="formative-header">
+      <h2>📋 Uji Formatif 2: Media Sosial</h2>
+      <div class="meta">
+        <span>📝 Bagian A: Pilihan Ganda (10 soal × 10 = 100)</span>
+        <span>✍️ Bagian B: Essay (5 soal × 20 = 100)</span>
+        <span class="warn">⚠️ Lengkapi semua data & jawaban!</span>
+      </div>
+    </div>
+
+    <form id="ujianForm" action="https://formsubmit.co/yelfiyani171@guru.sma.belajar.id" method="POST">
+      <!-- Konfigurasi formSubmit -->
+      <input type="hidden" name="_subject" value="📋 Hasil Uji Formatif 2 - Media Sosial | Informatika Kelas 8">
+      <input type="hidden" name="_captcha" value="false">
+      <input type="hidden" name="_template" value="table">
+      <input type="hidden" name="_next" value="https://formsubmit.co/thanks">
+      <input type="text" name="_honey" style="display:none">
+
+      <!-- DATA SISWA -->
+      <div class="form-card">
+        <h3>📋 Data Siswa</h3>
+        <div class="form-row">
+          <div class="form-group">
+            <label>Nama Lengkap <span class="req">*</span></label>
+            <input type="text" name="Nama_Siswa" id="nama" required placeholder="Contoh: Ahmad Fauzan">
+          </div>
+          <div class="form-group">
+            <label>NIS / NISN <span class="req">*</span></label>
+            <input type="text" name="NIS_NISN" id="nis" required placeholder="Nomor Induk Siswa">
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label>Kelas <span class="req">*</span></label>
+            <select name="Kelas" id="kelas" required>
+              <option value="">-- Pilih Kelas --</option>
+              <option>8A</option><option>8B</option><option>8C</option>
+              <option>8D</option><option>8E</option><option>8F</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label>📅 Tanggal Ujian <span class="req">*</span></label>
+            <input type="date" name="Tanggal_Ujian" id="tanggal" required>
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label>Semester <span class="req">*</span></label>
+            <select name="Semester" required>
+              <option value="">-- Pilih --</option>
+              <option value="Semester 2 (Genap)">Semester 2 (Genap)</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label>Mata Pelajaran</label>
+            <input type="text" name="Mata_Pelajaran" value="Informatika" readonly>
+          </div>
+        </div>
+        <div class="form-group">
+          <label>Institusi</label>
+          <input type="text" name="Institusi" value="SMP IT ABI CENTER" readonly>
+        </div>
+      </div>
+
+      <!-- BAGIAN A -->
+      <div class="form-card">
+        <h3>📋 Bagian A – Pilihan Ganda</h3>
+        <p class="warning-box" style="margin-top:0;padding:.8rem;font-size:.9rem;">⚠️ Lengkapi semua 10 soal pilihan ganda terlebih dahulu!</p>
+
+        <div class="question">
+          <div class="q-text">1. Media sosial didefinisikan sebagai platform digital yang memungkinkan pengguna membuat, berbagi, dan bertukar konten. Definisi ini dikemukakan oleh...</div>
+          <div class="options">
+            <label><input type="radio" name="PG_1" value="a" required><span>a. Katz, Blumler & Gurevitch</span></label>
+            <label><input type="radio" name="PG_1" value="b"><span>b. Kaplan & Haenlein</span></label>
+            <label><input type="radio" name="PG_1" value="c"><span>c. Short, Williams & Christie</span></label>
+            <label><input type="radio" name="PG_1" value="d"><span>d. Daft & Lengel</span></label>
+          </div>
+        </div>
+
+        <div class="question">
+          <div class="q-text">2. Teori yang menjelaskan bahwa pengguna aktif memilih media untuk memenuhi kebutuhan tertentu (informasi, identitas, integrasi sosial, hiburan, eskapisme) adalah...</div>
+          <div class="options">
+            <label><input type="radio" name="PG_2" value="a"><span>a. Social Presence Theory</span></label>
+            <label><input type="radio" name="PG_2" value="b"><span>b. Media Richness Theory</span></label>
+            <label><input type="radio" name="PG_2" value="c"><span>c. Uses and Gratifications Theory</span></label>
+            <label><input type="radio" name="PG_2" value="d"><span>d. Theory of Planned Behavior</span></label>
+          </div>
+        </div>
+
+        <div class="question">
+          <div class="q-text">3. Ayat Al-Qur'an yang menjadi landasan utama etika bermedia sosial (tabayyun/verifikasi sebelum share) adalah...</div>
+          <div class="options">
+            <label><input type="radio" name="PG_3" value="a"><span>a. QS. Al-Fatihah: 1</span></label>
+            <label><input type="radio" name="PG_3" value="b"><span>b. QS. Al-Hujurat: 6</span></label>
+            <label><input type="radio" name="PG_3" value="c"><span>c. QS. Al-Ikhlas: 1</span></label>
+            <label><input type="radio" name="PG_3" value="d"><span>d. QS. An-Nas: 1</span></label>
+          </div>
+        </div>
+
+        <div class="question">
+          <div class="q-text">4. Kondisi di mana algoritma hanya menampilkan konten yang sesuai minat pengguna, sehingga pengguna tidak pernah melihat perspektif lain, disebut...</div>
+          <div class="options">
+            <label><input type="radio" name="PG_4" value="a"><span>a. Echo Chamber</span></label>
+            <label><input type="radio" name="PG_4" value="b"><span>b. Filter Bubble</span></label>
+            <label><input type="radio" name="PG_4" value="c"><span>c. Viral Loop</span></label>
+            <label><input type="radio" name="PG_4" value="d"><span>d. Engagement Rate</span></label>
+          </div>
+        </div>
+
+        <div class="question">
+          <div class="q-text">5. FOMO (Fear of Missing Out) adalah...</div>
+          <div class="options">
+            <label><input type="radio" name="PG_5" value="a"><span>a. Rasa takut ketinggalan tren atau informasi di media sosial</span></label>
+            <label><input type="radio" name="PG_5" value="b"><span>b. Rasa takut kehilangan password akun</span></label>
+            <label><input type="radio" name="PG_5" value="c"><span>c. Rasa takut ditipu saat belanja online</span></label>
+            <label><input type="radio" name="PG_5" value="d"><span>d. Rasa takut berbicara di depan umum</span></label>
+          </div>
+        </div>
+
+        <div class="question">
+          <div class="q-text">6. Hadits "Cukuplah seseorang dikatakan pendusta apabila ia menceritakan setiap yang ia dengar" diriwayatkan oleh...</div>
+          <div class="options">
+            <label><input type="radio" name="PG_6" value="a"><span>a. HR. Bukhari saja</span></label>
+            <label><input type="radio" name="PG_6" value="b"><span>b. HR. Muslim no. 5</span></label>
+            <label><input type="radio" name="PG_6" value="c"><span>c. HR. Abu Dawud saja</span></label>
+            <label><input type="radio" name="PG_6" value="d"><span>d. HR. Tirmidzi saja</span></label>
+          </div>
+        </div>
+
+        <div class="question">
+          <div class="q-text">7. Platform media sosial yang dominan digunakan oleh Gen Z & Alpha (10-24 tahun) dengan fitur video pendek vertikal adalah...</div>
+          <div class="options">
+            <label><input type="radio" name="PG_7" value="a"><span>a. Facebook</span></label>
+            <label><input type="radio" name="PG_7" value="b"><span>b. LinkedIn</span></label>
+            <label><input type="radio" name="PG_7" value="c"><span>c. TikTok</span></label>
+            <label><input type="radio" name="PG_7" value="d"><span>d. X (Twitter)</span></label>
+          </div>
+        </div>
+
+        <div class="question">
+          <div class="q-text">8. Prinsip "Aturan 3T" dalam bermedia sosial yang diajarkan dalam materi ini adalah...</div>
+          <div class="options">
+            <label><input type="radio" name="PG_8" value="a"><span>a. Trendy, Top, Trust</span></label>
+            <label><input type="radio" name="PG_8" value="b"><span>b. Tabayyun, Tadabbur, Tawakkal</span></label>
+            <label><input type="radio" name="PG_8" value="c"><span>c. Tahan, Teliti, Tuntas</span></label>
+            <label><input type="radio" name="PG_8" value="d"><span>d. Think, Type, Transmit</span></label>
+          </div>
+        </div>
+
+        <div class="question">
+          <div class="q-text">9. Teknik pengelolaan media sosial dengan cara mengatur batas waktu harian per aplikasi disebut...</div>
+          <div class="options">
+            <label><input type="radio" name="PG_9" value="a"><span>a. Digital Detox</span></label>
+            <label><input type="radio" name="PG_9" value="b"><span>b. Digital Wellbeing</span></label>
+            <label><input type="radio" name="PG_9" value="c"><span>c. Content Audit</span></label>
+            <label><input type="radio" name="PG_9" value="d"><span>d. Privacy Check-up</span></label>
+          </div>
+        </div>
+
+        <div class="question">
+          <div class="q-text">10. QS. An-Nur: 30-31 yang berkaitan dengan media sosial mengajarkan tentang...</div>
+          <div class="options">
+            <label><input type="radio" name="PG_10" value="a"><span>a. Larangan berdagang di media sosial</span></label>
+            <label><input type="radio" name="PG_10" value="b"><span>b. Kewajiban menjaga aurat dan privasi</span></label>
+            <label><input type="radio" name="PG_10" value="c"><span>c. Anjuran membuat konten viral</span></label>
+            <label><input type="radio" name="PG_10" value="d"><span>d. Perintah mengikuti semua tren</span></label>
+          </div>
+        </div>
+      </div>
+
+      <!-- BAGIAN B -->
+      <div class="form-card">
+        <h3>✍️ Bagian B – Essay</h3>
+        <p class="warning-box" style="margin-top:0;padding:.8rem;font-size:.9rem;">⚠️ Isi semua 5 soal essay! (Skor 20/soal)</p>
+
+        <div class="question">
+          <div class="q-text">1. Jelaskan perbedaan antara Filter Bubble dan Echo Chamber! Berikan contoh konkret dari pengalaman Anda atau orang di sekitar Anda!</div>
+          <textarea name="Essay_1" id="essay1" required placeholder="Tuliskan jawaban Anda di sini..."></textarea>
+        </div>
+        <div class="question">
+          <div class="q-text">2. Analisis hubungan antara QS. Al-Hujurat: 6 (tabayyun) dengan fenomena penyebaran hoaks di WhatsApp Grup! Berikan solusi praktis untuk mengatasinya!</div>
+          <textarea name="Essay_2" id="essay2" required placeholder="Tuliskan jawaban Anda di sini..."></textarea>
+        </div>
+        <div class="question">
+          <div class="q-text">3. Rancang "Rencana Digital Wellbeing" pribadi Anda selama 7 hari! Sertakan batasan waktu, aplikasi yang dibatasi, dan aktivitas pengganti!</div>
+          <textarea name="Essay_3" id="essay3" required placeholder="Tuliskan jawaban Anda di sini..."></textarea>
+        </div>
+        <div class="question">
+          <div class="q-text">4. Menurut Anda, mengapa remaja lebih rentan mengalami FOMO dan adiksi media sosial? Kaitkan dengan teori Uses and Gratifications dan berikan solusi!</div>
+          <textarea name="Essay_4" id="essay4" required placeholder="Tuliskan jawaban Anda di sini..."></textarea>
+        </div>
+        <div class="question">
+          <div class="q-text">5. Jelaskan bagaimana prinsip "Hifzh al-'Aurath" (menjaga aurat) dan "Hifzh al-'Irdh" (menjaga kehormatan) dapat diterapkan dalam ber-Instagram dan ber-TikTok! Berikan contoh kasus nyata!</div>
+          <textarea name="Essay_5" id="essay5" required placeholder="Tuliskan jawaban Anda di sini..."></textarea>
+        </div>
+      </div>
+
+      <!-- HASIL -->
+      <div class="results" id="results">
+        <div style="font-size:1.1rem;">📊 Hasil Uji Formatif</div>
+        <div class="big-score" id="bigScore">0</div>
+        <div class="breakdown" id="breakdown">Bagian A (PG): 0/100 | Bagian B (Essay): dinilai guru</div>
+        <div class="breakdown" style="margin-top:.5rem;font-size:.85rem;opacity:.8;">*Skor PG dihitung otomatis. Essay dinilai oleh guru.</div>
+      </div>
+
+      <!-- AREA KIRIM -->
+      <div class="submit-area">
+        <button type="submit" class="btn btn-success" id="submitBtn">✉️ KIRIM JAWABAN & LIHAT HASIL</button>
+        <button type="button" class="btn btn-primary" onclick="window.print()">📥 UNDUH PDF LENGKAP</button>
+        <button type="button" class="btn btn-secondary" onclick="downloadScore()">📊 UNDUH SKOR SAJA</button>
+        <button type="button" class="btn btn-danger" onclick="resetForm()">🔄 MULAI ULANG</button>
+        <p class="note">Jawaban akan dikirim ke email guru (Yelfiyani, S.Pd., Gr) via formSubmit.co dan tampil sebagai pesan email terformat rapi.</p>
+      </div>
+    </form>
+  </div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer>
+  <div class="container">
+    <p>© 2026 Yelfiyani, S.Pd., Gr — SMP IT ABI CENTER</p>
+    <p>📧 <a href="mailto:yelfiyani171@guru.sma.belajar.id">yelfiyani171@guru.sma.belajar.id</a></p>
+    <p style="margin-top:1rem;font-style:italic;opacity:.8;">"Jari-jarimu di media sosial adalah lisanmu yang diperluas — gunakan untuk kebaikan, karena setiap share adalah amal yang tercatat."</p>
+  </div>
+</footer>
+
+<!-- ================= SCRIPT UJI FORMATIF ================= -->
+<script>
+// Kunci jawaban Bagian A
+const ANSWER_KEY = {PG_1:'b',PG_2:'c',PG_3:'b',PG_4:'b',PG_5:'a',PG_6:'b',PG_7:'c',PG_8:'b',PG_9:'b',PG_10:'b'};
+const LABELS = {
+  PG_1:{a:'Katz, Blumler & Gurevitch',b:'Kaplan & Haenlein',c:'Short, Williams & Christie',d:'Daft & Lengel'},
+  PG_2:{a:'Social Presence Theory',b:'Media Richness Theory',c:'Uses and Gratifications Theory',d:'Theory of Planned Behavior'},
+  PG_3:{a:'QS. Al-Fatihah: 1',b:'QS. Al-Hujurat: 6',c:'QS. Al-Ikhlas: 1',d:'QS. An-Nas: 1'},
+  PG_4:{a:'Echo Chamber',b:'Filter Bubble',c:'Viral Loop',d:'Engagement Rate'},
+  PG_5:{a:'Rasa takut ketinggalan tren atau informasi di media sosial',b:'Rasa takut kehilangan password akun',c:'Rasa takut ditipu saat belanja online',d:'Rasa takut berbicara di depan umum'},
+  PG_6:{a:'HR. Bukhari saja',b:'HR. Muslim no. 5',c:'HR. Abu Dawud saja',d:'HR. Tirmidzi saja'},
+  PG_7:{a:'Facebook',b:'LinkedIn',c:'TikTok',d:'X (Twitter)'},
+  PG_8:{a:'Trendy, Top, Trust',b:'Tabayyun, Tadabbur, Tawakkal',c:'Tahan, Teliti, Tuntas',d:'Think, Type, Transmit'},
+  PG_9:{a:'Digital Detox',b:'Digital Wellbeing',c:'Content Audit',d:'Privacy Check-up'},
+  PG_10:{a:'Larangan berdagang di media sosial',b:'Kewajiban menjaga aurat dan privasi',c:'Anjuran membuat konten viral',d:'Perintah mengikuti semua tren'}
+};
+
+// Hitung skor PG otomatis
+function hitungSkorPG(){
+  let skor = 0, detail = [];
+  for(let i=1;i<=10;i++){
+    const key='PG_'+i;
+    const sel=document.querySelector('input[name="'+key+'"]:checked');
+    const val=sel?sel.value:'';
+    const benar=ANSWER_KEY[key];
+    const teks=sel?LABELS[key][val]:'(tidak dijawab)';
+    if(val===benar){skor+=10;detail.push(key+': BENAR (10)');}
+    else{detail.push(key+': SALAH (0) — kunci: '+benar);}
+  }
+  return {skor, detail};
+}
+
+// Tampilkan hasil
+function tampilkanHasil(){
+  const {skor, detail}=hitungSkorPG();
+  const res=document.getElementById('results');
+  document.getElementById('bigScore').textContent=skor;
+  document.getElementById('breakdown').textContent='Bagian A (PG): '+skor+'/100 | Bagian B (Essay): dinilai guru';
+  res.classList.add('show');
+  res.scrollIntoView({behavior:'smooth',block:'center'});
+  return skor;
+}
+
+// Sebelum submit: isi field tersembunyi untuk email rapi
+document.getElementById('ujianForm').addEventListener('submit', function(e){
+  // Validasi sederhana
+  const nama=document.getElementById('nama').value.trim();
+  const nis=document.getElementById('nis').value.trim();
+  const kelas=document.getElementById('kelas').value;
+  if(!nama||!nis||!kelas){alert('⚠️ Lengkapi Data Siswa terlebih dahulu!');e.preventDefault();return;}
+
+  // Hitung skor
+  const {skor, detail}=hitungSkorPG();
+
+  // Buat/isi field tersembunyi untuk email
+  ensureHidden('Skor_PG_Otomatis', skor+' / 100');
+  ensureHidden('Detail_Penilaian_PG', detail.join(' | '));
+
+  // Tampilkan hasil di layar
+  tampilkanHasil();
+
+  // Validasi PG lengkap
+  for(let i=1;i<=10;i++){
+    if(!document.querySelector('input[name="PG_'+i+'"]:checked')){
+      alert('⚠️ Bagian A: Soal '+i+' belum dijawab!');e.preventDefault();return;
+    }
+  }
+  // Validasi essay lengkap
+  for(let i=1;i<=5;i++){
+    const ta=document.getElementById('essay'+i);
+    if(!ta.value.trim()){alert('⚠️ Bagian B: Essay '+i+' belum diisi!');e.preventDefault();ta.focus();return;}
+  }
+});
+
+function ensureHidden(name,value){
+  let f=document.querySelector('input[name="'+name+'"]');
+  if(!f){f=document.createElement('input');f.type='hidden';f.name=name;document.getElementById('ujianForm').appendChild(f);}
+  f.value=value;
+}
+
+// Unduh skor saja (TXT)
+function downloadScore(){
+  const nama=document.getElementById('nama').value||'Siswa';
+  const nis=document.getElementById('nis').value||'-';
+  const kelas=document.getElementById('kelas').value||'-';
+  const {skor}=hitungSkorPG();
+  const isi='HASIL UJI FORMATIF 2 - MEDIA SOSIAL\n'+
+    '========================================\n'+
+    'Nama  : '+nama+'\nNIS : '+nis+'\nKelas : '+kelas+'\n'+
+    'Skor PG (Otomatis): '+skor+' / 100\n'+
+    'Skor Essay        : dinilai guru\n'+
+    'Institusi         : SMP IT ABI CENTER\n'+
+    'Guru              : Yelfiyani, S.Pd., Gr\n';
+  const blob=new Blob([isi],{type:'text/plain;charset=utf-8'});
+  const a=document.createElement('a');a.href=URL.createObjectURL(blob);
+  a.download='Skor_UjiFormatif2_'+nama.replace(/\s/g,'_')+'.txt';a.click();
+}
+
+// Reset
+function resetForm(){
+  if(confirm('Yakin ingin memulai ulang? Semua jawaban akan dihapus.')){
+    document.getElementById('ujianForm').reset();
+    document.getElementById('results').classList.remove('show');
+  }
+}
+</script>
+
+</body>
+</html>
